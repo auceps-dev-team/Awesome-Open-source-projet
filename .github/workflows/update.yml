@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       full:
-        description: "Reparcourir toutes les pages des deux sites"
+        description: "Reparcourir toutes les pages des sites (le sitemap complète de toute façon)"
         type: boolean
         default: false
 
@@ -31,7 +31,9 @@ jobs:
       - name: Tests (pages figées)
         run: python -m unittest discover -s tests
 
-      - name: Collecte
+      - name: Collecte (pages, sitemaps, liste awesome, topics GitHub)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m aosp scrape ${{ inputs.full && '--full' || '' }}
 
       - name: Fusion

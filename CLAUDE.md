@@ -33,11 +33,12 @@ Usages : `noyau` = forker et vendre (licences non libres et dépôts sans licenc
 ## Travailler sur ce dépôt
 
 - Python 3.10+, **bibliothèque standard uniquement**. N'ajoute pas de dépendance.
-- Pipeline : `scrape` → `build` → `enrich` → `build` → `readme` → `eval`. `data/index.sqlite` est régénéré, jamais versionné.
+- Pipeline : `scrape` → `build` → `enrich` → `build` → `readme` → `eval`. Sources : `aosp/sources/` (deux sites, une liste awesome, topics GitHub par besoin). `data/index.sqlite` est régénéré, jamais versionné.
 - Données : `data/raw/*.jsonl` (fiches brutes, ajout seulement), `data/enrichment.jsonl` (licence, commit, étoiles), `data/projects.jsonl` (catalogue fusionné, généré). Ne modifie pas `projects.jsonl` à la main : corrige la source, la taxonomie (`aosp/taxonomy.py`, `data/besoins.json`) ou la détection de licence (`aosp/licenses.py`).
 - Toute modification du classement passe par `python -m aosp eval` (seuil dans `eval/golden.json`) et `python -m unittest discover -s tests`. N'ajuste pas `eval/golden.json` pour faire passer un changement : ajoute des cas, n'en retire pas.
 - Si un site change de structure : enregistre la nouvelle page dans `tests/fixtures/`, adapte `aosp/sources/<site>.py`, puis relance les tests.
-- Respecte les `robots.txt` des deux sites et le délai entre requêtes (`aosp/fetch.py`). Ne collecte pas les pages interdites.
+- Respecte les `robots.txt` des sites et le délai entre requêtes (`aosp/fetch.py`). Ne collecte pas les pages interdites.
+- Couverture : `data/couverture.json` compare, à chaque collecte, les fiches listées dans le sitemap de chaque site aux fiches lues. Un écart durable signale un collecteur à réparer.
 
 ## Utiliser ce dépôt depuis un autre projet
 

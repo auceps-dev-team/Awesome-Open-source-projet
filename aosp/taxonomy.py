@@ -9,9 +9,12 @@ from .store import DATA
 TREE = [
     # En tête : une appli de budget écrit souvent « expense », qui l'enverrait sinon en facturation.
     ("Commerce & finance", "Finances personnelles, budget", r"personal.financ|\bbudget(s|ing)? ?(app|tracker|manager|planner)|manage (a|your)( \w+)? budget|\bbudget your\b|money.?manag|financ\w* (manager|tracker)|expenses?.?track|net.?worth|wealth.?(manag|track)|savings? goals?|subscriptions? track|(share|split)\w* (the )?(expenses|bills|costs)|splitwise"),
-    ("Commerce & finance", "Facturation, comptabilité, ERP", r"invoic|accounting|bookkeep|\berp\b|ledger|expense|\btax(es)?\b|payroll"),
+    # « expense tracker », « split expenses » : dépenses personnelles ou partagées, pas de la comptabilité.
+    ("Commerce & finance", "Facturation, comptabilité, ERP", r"invoic|accounting|bookkeep|\berp\b|ledger|expense(?!s?[ -]?(track|shar|split))|\btax(es)?\b|payroll"),
     ("Commerce & finance", "Paiement & fintech", r"payment|\bpos\b|point of sale|\bwallets?\b(?! card)|stripe|mobile money|checkout|billing|\bcrypto(currenc\w+)?\b|bitcoin|blockchain|\bdefi\b|ethereum"),
-    ("Commerce & finance", "E-commerce & boutique", r"e-?commerce|\bshop(ping|s)?\b|storefront|online store|marketplace|\bcart\b|shopify|woocommerce|inventory management|product catalog"),
+    # Avant l'e-commerce : une liste de courses ou un carnet de recettes n'est pas une boutique (« shopping list »).
+    ("Productivité & collaboration", "Maison, cuisine, courses", r"recipe (manager|book|keeper|organi[sz]er|app)|managing recipes|meal.?plan|grocer(y|ies)|shopping.?lists?"),
+    ("Commerce & finance", "E-commerce & boutique", r"e-?commerce|\bshops?\b|online shopping|shopping[ -](cart|mall|site|platform|experience)|storefront|online store|marketplace|\bcart\b|shopify|woocommerce|inventory management|product catalog"),
     ("Commerce & finance", "Trading & marchés", r"trading|\bstock (market|analysis|trading)|\bquant(itative)?\b|backtest|market data|forex"),
     ("Éducation & savoirs", "Apprentissage, LMS, école", r"\blms\b|e-?learning|online course|\bcourses?\b|education|\bteach|student|school|classroom|\bquiz|flashcard|\bexams?\b|curriculum|university"),
     ("Relation client & ventes", "CRM, support, prise de RDV", r"\bcrm\b|customer support|helpdesk|help desk|ticket|booking|appointment|scheduling|reservation|live chat|chatwoot"),

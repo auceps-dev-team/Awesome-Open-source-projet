@@ -1,8 +1,8 @@
 # Awesome Open Source Projet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Ne jamais commencer un projet de zéro. 4207 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev) et [bestgithubrepositories.com](https://bestgithubrepositories.com), classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
+> Ne jamais commencer un projet de zéro. 4922 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le 2026-12-05 · 4207 dépôts vérifiés (licence, dernier commit) · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le 2026-12-05 · 4922 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 1 955/1 955 sur bestgithubrepositories.com et 3 205/3 205 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -21,7 +21,7 @@ Python 3.10+ et rien d'autre : pas de dépendance à installer. Options utiles :
 | Activité | Date du dernier commit, archivage | 15 % |
 | Popularité | Étoiles GitHub | 10 % |
 | Technologie | Langage principal et fichiers racine (composer.json, artisan, go.mod…) comparés au profil d'équipe | 10 % |
-| Consensus | Présent sur les deux sites | 5 % |
+| Consensus | Retenu par au moins deux sélections (les deux sites, la liste awesome) | 5 % |
 
 Les **usages** : `noyau` (forker et vendre : licences non libres et dépôts sans licence exclus), `pile` (dépendance), `reference` (s'inspirer sans copier : tout est permis à la lecture).
 
@@ -32,24 +32,46 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 ## Sommaire
 
 - [Par besoin](liste/par-besoin.md)
-- [Commerce & finance](#commerce--finance) (102)
-- [Relation client & ventes](#relation-client--ventes) (209)
-- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (75)
-- [Éducation & savoirs](#éducation--savoirs) (284)
-- [Contenu & médias](#contenu--médias) (526)
-- [Productivité & collaboration](#productivité--collaboration) (183)
-- [Données & infrastructure](#données--infrastructure) (498)
-- [Sécurité](#sécurité) (93)
-- [IA & agents](#ia--agents) (1229)
-- [Développement logiciel](#développement-logiciel) (681)
-- [Divers & expérimental](#divers--expérimental) (238)
+- [Commerce & finance](#commerce--finance) (185)
+- [Relation client & ventes](#relation-client--ventes) (317)
+- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (104)
+- [Éducation & savoirs](#éducation--savoirs) (326)
+- [Contenu & médias](#contenu--médias) (616)
+- [Productivité & collaboration](#productivité--collaboration) (235)
+- [Données & infrastructure](#données--infrastructure) (590)
+- [Sécurité](#sécurité) (115)
+- [IA & agents](#ia--agents) (1325)
+- [Développement logiciel](#développement-logiciel) (737)
+- [Divers & expérimental](#divers--expérimental) (264)
 - [Méthode et limites](docs/METHODE.md)
 - [Contribuer](CONTRIBUTING.md)
 
 
 ## Commerce & finance
 
-102 projets · [liste complète](liste/commerce-finance.md)
+185 projets · [liste complète](liste/commerce-finance.md)
+
+### Facturation, comptabilité, ERP
+
+- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、C… `MIT` · Java/Maven · ★40.8k · 2026-12
+- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
+- [odoo/odoo](https://github.com/odoo/odoo) - Odoo. Open Source Apps To Grow Your Business. `LGPL-2.1` · Python · ★56.3k · 2026-12
+- [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) - Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories. `MIT` · JavaScript/TypeScript/Next.js · ★6.9k · 2026-11
+- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.8k · 2026-12
+- [ledger/ledger](https://github.com/ledger/ledger) - Double-entry accounting system with a command-line reporting interface. `BSD-3-Clause` · C/C++ · ★6.1k · 2026-12
+- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-12
+- [Django-CRM/Django-CRM](https://github.com/Django-CRM/Django-CRM) - BottleCRM: free, open-source (MIT) Django CRM with sales, support tickets and invoicing in one app. Unlimited users; self-host or use the hosted app. `MIT` · Python · ★2.5k · 2026-12
+
+### Paiement & fintech
+
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★91.1k · 2026-12
+- [juspay/hyperswitch](https://github.com/juspay/hyperswitch) - Open source, composable payments platform  PCI compliant  SaaS and Self-host options  Enables connectivity to multiple payment, payout, fraud, vault and toke… `Apache-2.0` · Rust · ★46k · 2026-12
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landi… `MIT` · JavaScript/TypeScript · ★16.5k · 2026-12
+- [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era. `Apache-2.0` · Python · ★10.5k · 2026-12
+- [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework. `MIT` · JavaScript/TypeScript · ★8.5k · 2026-12
+- [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) - Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor. `MIT` · C#/.NET · ★7.9k · 2026-12
+- [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) - The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, 1ms local routing, USDC payments on Base & Solana via x402. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
+- [unicity-sphere/sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) - The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-… `MIT` · JavaScript/TypeScript · ★5.4k · 2026-11
 
 ### Trading & marchés
 
@@ -62,27 +84,16 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents. `Apache-2.0` · Python · ★76.1k · 2026-11
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free sche… `MIT` · Python · ★76k · 2026-12
 
-### Paiement & fintech
+### Finances personnelles, budget
 
-- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★91.1k · 2026-12
-- [juspay/hyperswitch](https://github.com/juspay/hyperswitch) - Hyperswitch: open-source payments infrastructure that routes across Stripe, Adyen and 120+ processors. `Apache-2.0` · Rust · ★46k · 2026-12
-- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landi… `MIT` · JavaScript/TypeScript · ★16.5k · 2026-12
-- [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era. `Apache-2.0` · Python · ★10.5k · 2026-12
-- [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework. `MIT` · JavaScript/TypeScript · ★8.5k · 2026-12
-- [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) - Accept Bitcoin payments. Free, open-source self-hosted, Bitcoin payment processor. `MIT` · C#/.NET · ★7.9k · 2026-12
-- [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) - The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, 1ms local routing, USDC payments on Base & Solana via x402. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
-- [unicity-sphere/sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) - The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-… `MIT` · JavaScript/TypeScript · ★5.4k · 2026-11
-
-### Facturation, comptabilité, ERP
-
-- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、C… `MIT` · Java/Maven · ★40.8k · 2026-12
-- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
-- [odoo/odoo](https://github.com/odoo/odoo) - Odoo. Open Source Apps To Grow Your Business. `LGPL-2.1` · Python · ★56.3k · 2026-12
-- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.8k · 2026-12
-- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-12
-- [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manage, and export invoices and quotes easi… `MIT` · JavaScript/TypeScript · ★1.7k · 2026-12
-- [al1abb/invoify](https://github.com/al1abb/invoify) - An invoice generator app built using Next.js, Typescript, and Shadcn. `MIT` · JavaScript/TypeScript/Next.js · ★6.4k · 2026-08
-- [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP). `GPL-3.0` · Python · ★41.9k · 2026-12
+- [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app. `MIT` · JavaScript/TypeScript · ★30.7k · 2026-12
+- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
+- [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) - Your web application for managing personal data. `MIT` · PHP/Symfony · ★4.2k · 2026-12
+- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Free and Open Source Alternative to Splitwise. Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★3.1k · 2026-12
+- [kevinschaich/mintable](https://github.com/kevinschaich/mintable) - 🍃 Automate your personal finances – for free, with no ads, and no data collection. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-10
+- [oss-apps/split-pro](https://github.com/oss-apps/split-pro) - Open source alternative to Splitwise. `MIT` · JavaScript/TypeScript/Next.js · ★1.5k · 2026-12
+- [RIP-Comm/sossoldi](https://github.com/RIP-Comm/sossoldi) - "Sossoldi" is a wealth management / personal finance / Net Worth tracking app, made with Flutter. `MIT` · Dart/Flutter/Flutter · ★1.4k · 2026-11
+- [surajverma/homehub](https://github.com/surajverma/homehub) - Self-hosted family dashboard with shared notes, shopping lists, chore tracker, expense tracker, media downloader, and more — all on your local network. `MIT` · Python · ★1.3k · 2026-11
 
 ### E-commerce & boutique
 
@@ -95,31 +106,20 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
 
-### Finances personnelles, budget
-
-- [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app. `MIT` · JavaScript/TypeScript · ★30.7k · 2026-12
-- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
-- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Free and Open Source Alternative to Splitwise. Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★3.1k · 2026-12
-- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★9k · 2026-12
-- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - Firefly III: a personal finances manager. `AGPL-3.0` · PHP/Laravel · ★25.4k · 2026-12
-- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone). `AGPL-3.0` · Ruby/Rails · ★19.1k · 2026-12
-- [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. `AGPL-3.0` · Rust · ★9.9k · 2026-12
-- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍. `AGPL-3.0` · JavaScript/TypeScript · ★9.8k · 2026-12
-
 ## Relation client & ventes
 
-209 projets · [liste complète](liste/relation-client-ventes.md)
+317 projets · [liste complète](liste/relation-client-ventes.md)
 
 ### Messagerie (WhatsApp, SMS, e-mail)
 
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) - Open-source personal AI assistant that runs locally across messaging platforms, voice interfaces, live canvas workspaces, and self-hosted automation tools. `MIT` · JavaScript/TypeScript · ★395.7k · 2026-12
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message… `MIT` · Python · ★86.1k · 2026-12
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - 65+ marketing skills for AI coding agents, from cold email to CRO. `MIT` · JavaScript/TypeScript · ★64.4k · 2026-12
 - [appwrite/appwrite](https://github.com/appwrite/appwrite) - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more. `BSD-3-Clause` · JavaScript/TypeScript · ★58.9k · 2026-12
-- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) - Independent technology for modern publishing, memberships, subscriptions and newsletters. `MIT` · JavaScript/TypeScript · ★56k · 2026-12
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) - Open-source publishing platform and headless CMS for blogs, newsletters, memberships, and professional content publishing. `MIT` · JavaScript/TypeScript · ★56k · 2026-12
 - [mattermost/mattermost](https://github.com/mattermost/mattermost) - Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. `MIT` · JavaScript/TypeScript · ★39.8k · 2026-12
 - [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) - Bluetooth mesh chat, IRC vibes. `Unlicense` · Swift/iOS · ★37.3k · 2026-12
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Clau… `MIT` · JavaScript/TypeScript · ★31.2k · 2026-12
-- [wechaty/wechaty](https://github.com/wechaty/wechaty) - Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt. `Apache-2.0` · JavaScript/TypeScript · ★23.6k · 2026-12
 
 ### Marketing, SEO, réseaux sociaux
 
@@ -135,43 +135,43 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 ### CRM, support, prise de RDV
 
 - [calcom/cal.diy](https://github.com/calcom/cal.diy) - Scheduling infrastructure for absolutely everyone. `MIT` · JavaScript/TypeScript · ★50.6k · 2026-11
-- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. `MIT` · Ruby/Rails · ★41k · 2026-12
+- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬. `MIT` · Ruby/Rails · ★41k · 2026-12
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... `MIT` · Rust · ★33.9k · 2026-12
 - [krayin/laravel-crm](https://github.com/krayin/laravel-crm) - Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. `MIT` · PHP/Laravel · ★24.3k · 2026-12
 - [trycompai/crm](https://github.com/trycompai/crm) - Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. `MIT` · JavaScript/TypeScript · ★12.4k · 2026-11
 - [clearml/clearml](https://github.com/clearml/clearml) - ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLO… `Apache-2.0` · Python · ★7k · 2026-12
-- [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - A simple wake on lan web app written with SvelteKit, Go and PocketBase. `MIT` · Go · ★6.5k · 2026-11
+- [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - Open-source self-hosted Wake-on-LAN web app with one-click device wake-up, cron automation, network scanning, and multi-user access control. `MIT` · Go · ★6.5k · 2026-11
 - [pixlcore/xyops](https://github.com/pixlcore/xyops) - The next generation of Cronicle: open-source job scheduling, visual workflows, server monitoring, alerting, and incident response. `BSD-3-Clause` · JavaScript/TypeScript · ★6.4k · 2026-12
 
 ## Santé, agriculture & secteurs
 
-75 projets · [liste complète](liste/sante-agriculture-secteurs.md)
+104 projets · [liste complète](liste/sante-agriculture-secteurs.md)
 
 ### Santé, agriculture, géo, énergie
 
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26)  Open Computer History  Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agen… `MIT` · Rust · ★22.7k · 2026-12
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - ECCV 2026 Best Paper Award Candidate LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction. `Apache-2.0` · Python · ★19.5k · 2026-12
+- [CesiumGS/cesium](https://github.com/CesiumGS/cesium) - An open-source JavaScript library for world-class 3D globes and maps :earthamericas:. `Apache-2.0` · JavaScript/TypeScript · ★16k · 2026-12
 - [visgl/deck.gl](https://github.com/visgl/deck.gl) - WebGL2 powered visualization framework. `MIT` · JavaScript/TypeScript · ★14.9k · 2026-12
 - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - OOMWOO is an open-source home robot vacuum you can build yourself, built using Raspberry Pi, 3D-printing, Home Assistant, Arduino and ROS2. It uses an afford… `Apache-2.0` · Python · ★13.3k · 2026-12
+- [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Real-time OSINT intelligence platform for monitoring flights, maritime activity, CCTV networks, earthquakes, conflicts, weather, cyber threats, and global news. `MIT` · JavaScript/TypeScript/Next.js · ★12.1k · 2026-12
 - [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) - Open-source cron job and background task monitoring service, written in Python & Django. `BSD-3-Clause` · Python/Django · ★10.6k · 2026-12
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
-- [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples.… `MIT` · Python · ★9.1k · 2026-12
-- [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) - 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database. `MIT` · JavaScript/TypeScript/Next.js · ★8.7k · 2026-11
 
 ## Éducation & savoirs
 
-284 projets · [liste complète](liste/education-savoirs.md)
+326 projets · [liste complète](liste/education-savoirs.md)
 
 ### Ressources, guides, listes
 
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview.… `MIT` · Python · ★50.8k · 2026-12
 - [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) - Collection of Summer, Fall, Spring 2027 tech internships! `MIT` · Non précisé · ★9.2k · 2026-12
-- [Jieyab89/OSINT-Cheat-sheet](https://github.com/Jieyab89/OSINT-Cheat-sheet) - OSINT cheat sheet, list OSINT tools, wiki, dataset, article, book , red team OSINT for hackers and OSINT tips and OSINT branch. This repository will grow eve… `MIT` · JavaScript/TypeScript · ★2.3k · 2026-11
-- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) - Free domain registration and practical DNS learning resources for everyone. `AGPL-3.0` · Non précisé · ★210.1k · 2026-08
-- [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) - End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment. `NOASSERTION` · Python · ★22k · 2026-11
-- [krahets/hello-algo](https://github.com/krahets/hello-algo) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现. `CC-BY-NC` · Python · ★133.1k · 2026-12
 - [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) - A collection of (mostly) technical things every software developer should know about. `CC-BY-4.0` · Non précisé · ★100.7k · 2025-12
-- [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) - Programmer's guide about how to cook at home. `Unlicense` · JavaScript/TypeScript · ★104.5k · 2026-11
+- [Jieyab89/OSINT-Cheat-sheet](https://github.com/Jieyab89/OSINT-Cheat-sheet) - OSINT cheat sheet, list OSINT tools, wiki, dataset, article, book , red team OSINT for hackers and OSINT tips and OSINT branch. This repository will grow eve… `MIT` · JavaScript/TypeScript · ★2.3k · 2026-11
+- [ishanvyas22/awesome-open-source-systems](https://github.com/ishanvyas22/awesome-open-source-systems) - :sunglasses: A curated list of awesome Free Open Source Softwares(FOSS). `WTFPL` · Non précisé · ★690 · 2026-06
+- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) - Free domain registration and practical DNS learning resources for everyone. `AGPL-3.0` · Non précisé · ★210.1k · 2026-08
+- [krahets/hello-algo](https://github.com/krahets/hello-algo) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现. `CC-BY-NC` · Python · ★133.1k · 2026-12
+- [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) - End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment. `LicenseRef-NoSale` · Python · ★22k · 2026-11
 
 ### Apprentissage, LMS, école
 
@@ -186,7 +186,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Contenu & médias
 
-526 projets · [liste complète](liste/contenu-medias.md)
+616 projets · [liste complète](liste/contenu-medias.md)
 
 ### Vidéo, audio, image
 
@@ -194,7 +194,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader. `Unlicense` · Python · ★213k · 2026-12
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - OpenCut, the open-source CapCut alternative. `MIT` · JavaScript/TypeScript · ★99.9k · 2026-09
+- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - Free and open-source privacy-focused video editor for web, desktop, and mobile platforms. `MIT` · JavaScript/TypeScript · ★99.9k · 2026-09
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. `MIT` · JavaScript/TypeScript/Gradle · ★98.1k · 2026-12
 - [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos. `MIT` · Python · ★97.3k · 2026-09
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HyperFrames: write HTML, render video, no React needed. `Apache-2.0` · JavaScript/TypeScript · ★95.9k · 2026-12
@@ -206,28 +206,35 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping. `Apache-2.0` · Rust · ★38.9k · 2026-12
 - [refinedev/refine](https://github.com/refinedev/refine) - A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. `MIT` · JavaScript/TypeScript · ★36.1k · 2026-09
 - [4ian/GDevelop](https://github.com/4ian/GDevelop) - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. `MIT` · JavaScript/TypeScript · ★29.6k · 2026-12
+- [apify/crawlee](https://github.com/apify/crawlee) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, o… `Apache-2.0` · JavaScript/TypeScript · ★26.7k · 2026-12
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) - NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides t… `Apache-2.0` · JavaScript/TypeScript · ★25.1k · 2026-12
 - [lexmount/moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust. `Apache-2.0` · Rust · ★24.9k · 2026-12
-- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - A full-stack TypeScript CMS built on Astro. EmDash takes the ideas that made WordPress dominant -- extensibility, admin UX, a plugin ecosystem -- and rebuild… `MIT` · JavaScript/TypeScript · ★14.7k · 2026-12
 
 ## Productivité & collaboration
 
-183 projets · [liste complète](liste/productivite-collaboration.md)
+235 projets · [liste complète](liste/productivite-collaboration.md)
 
 ### Notes, docs, gestion de projet
 
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Open source virtual whiteboard for creating hand-drawn style diagrams and wireframes, collaborative, end-to-end encrypted, and works in the browser. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) - There can be more than Notion and Miro. AFFiNE(pronounced ə‘fain) is a next-gen knowledge base that brings planning, sorting and creating all together. Priva… `MIT` · JavaScript/TypeScript · ★82.4k · 2026-12
 - [usememos/memos](https://github.com/usememos/memos) - Memos is a timeline for your notes, and it belongs to you. Write in Markdown, post in seconds, and choose who sees each memo: just you, the people you invite… `MIT` · JavaScript/TypeScript · ★64.9k · 2026-12
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git h… `MIT` · Go · ★59.5k · 2026-12
-- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
+- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - Advanced, open-source todo list app with timeboxing, time tracking, and issue-tracker integrations for Jira, GitHub, GitLab, and more — no account required. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
 - [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your… `MIT` · JavaScript/TypeScript · ★17k · 2026-12
 - [plait-board/drawnix](https://github.com/plait-board/drawnix) - 开源白板工具（SaaS），一体化白板，包含思维导图、流程图、自由画等。All in one open-source whiteboard tool with mind, flowchart, freehand and etc. `MIT` · JavaScript/TypeScript · ★15.1k · 2026-09
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo) - ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud. `MIT` · JavaScript/TypeScript · ★10k · 2026-12
 
+### Maison, cuisine, courses
+
+- [karlomikus/bar-assistant](https://github.com/karlomikus/bar-assistant) - Self-hosted API server for managing your home bar, with cocktail-specific features like ingredient substitutes, ABV calculations, and shopping list generation. `MIT` · PHP/Laravel · ★1.1k · 2026-12
+- [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) - Mealie is a self hosted recipe manager, meal planner and shopping list with a RestAPI backend and a reactive frontend built in Vue for a pleasant user experi… `AGPL-3.0` · Python · ★14.1k · 2026-12
+- [TomBursch/kitchenowl](https://github.com/TomBursch/kitchenowl) - KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping… `AGPL-3.0` · Dart/Flutter · ★3.9k · 2026-11
+- [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much much more! `Commons-Clause` · JavaScript/TypeScript/Django · ★8.8k · 2026-12
+
 ## Données & infrastructure
 
-498 projets · [liste complète](liste/donnees-infrastructure.md)
+590 projets · [liste complète](liste/donnees-infrastructure.md)
 
 ### Auto-hébergement, DevOps, réseau
 
@@ -253,37 +260,37 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Sécurité
 
-93 projets · [liste complète](liste/securite.md)
+115 projets · [liste complète](liste/securite.md)
 
 ### Cybersécurité, vie privée
 
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) - Ghidra is a software reverse engineering (SRE) framework. `Apache-2.0` · Java/Gradle · ★102.2k · 2026-12
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser. `BSD-2-Clause` · Rust · ★70.5k · 2026-12
+- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - WinUtil removes bloatware, disables telemetry, and applies sensible privacy defaults using a transparent open-source PowerShell interface. `MIT` · Shell · ★67.1k · 2026-12
 - [schollz/croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another :crocodile: :package:. `MIT` · Go · ★41.1k · 2026-12
 - [istio/istio](https://github.com/istio/istio) - Connect, secure, control, and observe services. `Apache-2.0` · Go · ★38.6k · 2026-12
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management. `Apache-2.0` · Java/Maven · ★38.2k · 2026-12
 - [gchq/CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis. `Apache-2.0` · JavaScript/TypeScript · ★36.7k · 2026-12
 - [lissy93/web-check](https://github.com/lissy93/web-check) - 🕵️‍♂️ All-in-one OSINT tool for analysing any website. `MIT` · JavaScript/TypeScript/SvelteKit · ★35.7k · 2026-12
-- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) - Gitleaks: catch passwords, API keys and tokens in your git repos before someone else does. `MIT` · Go · ★31.6k · 2026-11
+- [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Open-source stealth Chromium browser for Playwright and Puppeteer automation with source-level fingerprint protection and anti-bot evasion capabilities. `MIT` · Python · ★35.5k · 2026-12
 
 ## IA & agents
 
-1229 projets · [liste complète](liste/ia-agents.md)
+1325 projets · [liste complète](liste/ia-agents.md)
 
 ### Agents, assistants, LLM
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Agent Skills: Addy Osmani packaged a senior engineer's workflow so your AI coding agent stops winging it. `MIT` · JavaScript/TypeScript · ★122.7k · 2026-12
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - ECC: the agent performance optimization system that blew up overnight. `MIT` · JavaScript/TypeScript · ★316.7k · 2026-12
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure. `MIT` · Python · ★122.8k · 2026-12
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. `MIT` · JavaScript/TypeScript · ★291k · 2026-11
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Ponytail makes your AI agent think like the laziest senior dev in the room. `MIT` · JavaScript/TypeScript · ★205k · 2026-11
 - [earendil-works/pi](https://github.com/earendil-works/pi) - Pi is the AI agent toolkit that unifies everything into one CLI. `MIT` · JavaScript/TypeScript · ★125.6k · 2026-12
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi & MiniMax Code. `MIT` · Rust · ★159.2k · 2026-12
 - [garrytan/gstack](https://github.com/garrytan/gstack) - Garry Tan open-sourced his entire Claude Code setup, 23 tools included. `MIT` · JavaScript/TypeScript · ★142.5k · 2026-12
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gem… `Apache-2.0` · Python · ★157.2k · 2026-12
 
 ## Développement logiciel
 
-681 projets · [liste complète](liste/developpement-logiciel.md)
+737 projets · [liste complète](liste/developpement-logiciel.md)
 
 ### Outils dev, CLI, frameworks
 
@@ -291,30 +298,30 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. `MIT` · JavaScript/TypeScript · ★120.3k · 2026-12
 - [twbs/bootstrap](https://github.com/twbs/bootstrap) - The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. `MIT` · JavaScript/TypeScript · ★175.1k · 2026-12
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutte… `MIT` · Shell · ★64.4k · 2026-12
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. `MIT` · Python · ★63.1k · 2026-12
 - [skylot/jadx](https://github.com/skylot/jadx) - Jadx - Dex to Java decompiler. `Apache-2.0` · Java/Gradle · ★52.2k · 2026-11
 - [usebruno/bruno](https://github.com/usebruno/bruno) - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia). `MIT` · JavaScript/TypeScript · ★48.7k · 2026-12
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O. `MIT` · Rust · ★43.9k · 2026-12
+- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering. `MIT` · JavaScript/TypeScript · ★41k · 2026-12
 
 ## Divers & expérimental
 
-238 projets · [liste complète](liste/divers-experimental.md)
+264 projets · [liste complète](liste/divers-experimental.md)
 
 ### Divers
 
 - [golang/go](https://github.com/golang/go) - The Go programming language: the boring, fast, single-binary language behind half your infrastructure. `BSD-3-Clause` · Go · ★139.5k · 2026-12
 - [astral-sh/uv](https://github.com/astral-sh/uv) - An extremely fast Python package and project manager, written in Rust. `Apache-2.0` · Rust · ★93k · 2026-12
 - [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) - Protocol Buffers - Google's data interchange format. `BSD-3-Clause` · C/C++ · ★72.2k · 2026-12
-- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates. `MIT` · Shell · ★67.1k · 2026-12
 - [rust-lang/rustlings](https://github.com/rust-lang/rustlings) - :crab: Small exercises to get you used to reading and writing Rust code! `MIT` · Rust · ★64.9k · 2026-12
 - [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) - No fortress, purely open ground.  OpenManus is Coming. `MIT` · Python · ★59.1k · 2026-11
 - [nvm-windows/nvm](https://github.com/nvm-windows/nvm) - The Node.js version manager for Windows. `MIT` · JavaScript/TypeScript · ★48.3k · 2026-12
 - [omacom/omarchy](https://github.com/omacom/omarchy) - Beautiful, Modern & Opinionated Linux. `MIT` · Shell · ★48.1k · 2026-12
+- [nwjs/nw.js](https://github.com/nwjs/nw.js) - Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies. `MIT` · JavaScript/TypeScript · ★41.1k · 2026-11
 
 
 ## Sources et attribution
 
-Les sélections viennent de [opensourceprojects.dev](https://www.opensourceprojects.dev) et de [bestgithubrepositories.com](https://bestgithubrepositories.com) ; chaque fiche de `data/projects.jsonl` garde le lien vers la page source. Les descriptions sont celles des sites ou des dépôts. La collecte respecte les `robots.txt` des deux sites, s'identifie par son User-Agent et attend une seconde entre deux pages. Les informations de licence sont indicatives : vérifiez la licence du commit que vous forkez.
+Les sélections viennent de [opensourceprojects.dev](https://www.opensourceprojects.dev), de [bestgithubrepositories.com](https://bestgithubrepositories.com) et de la liste [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools) (licence MIT, outils présentés sur [digitalescapetools.com](https://digitalescapetools.com)) ; s'y ajoutent les dépôts trouvés par l'API de recherche GitHub sur des topics choisis besoin par besoin (au moins 500 étoiles, le 5e centile des sélections éditoriales ; actifs depuis moins de 18 mois). Chaque fiche de `data/projects.jsonl` garde le lien vers sa page source. Les descriptions sont celles des sources ou des dépôts. La collecte respecte les `robots.txt`, s'identifie par son User-Agent et attend une seconde entre deux pages ; le sitemap de chaque site sert à vérifier qu'aucune fiche n'est oubliée ([data/couverture.json](data/couverture.json)). Les informations de licence sont indicatives : vérifiez la licence du commit que vous forkez.
 
 ## Licence
 

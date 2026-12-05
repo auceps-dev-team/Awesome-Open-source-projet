@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre et le nom des projets ; un topic GitHub compte s'il commence par un motif, sauf s'il figure dans 'topics_exclus' (étiquettes trop générales, relevées le 2026-12-05 sur le catalogue enrichi). Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin.",
+ "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre et le nom des projets ; un topic GitHub compte s'il commence par un motif, sauf s'il figure dans 'topics_exclus' (étiquettes trop générales, relevées le 2026-12-05 sur le catalogue enrichi). Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin. « topics_github » : topics GitHub choisis à la main pour la source github-topics (aosp/sources/ghtopics.py), en évitant les topics ambigus (« pos », « survey », « data-collection ») et ceux que dominent les bibliothèques pour développeurs quand le besoin est un logiciel fini (« form-builder » : 15 dépôts sur 20 au-dessus de 500 étoiles, relevé le 2026-12-05).",
  "besoins": [
   {
    "id": "facturation",
@@ -26,10 +26,16 @@
     "accounting",
     "bookkeep",
     "ledger",
-    "expense",
+    "expense(?!s?[ -]?(track|shar|split))",
     "\\berp\\b",
     "payroll",
     "receipt"
+   ],
+   "topics_github": [
+    "invoicing",
+    "invoice-generator",
+    "accounting",
+    "bookkeeping"
    ]
   },
   {
@@ -59,6 +65,10 @@
     "fintech",
     "\\bloan",
     "microfinance"
+   ],
+   "topics_github": [
+    "payment-gateway",
+    "mobile-money"
    ]
   },
   {
@@ -102,6 +112,15 @@
     "wealth",
     "net worth",
     "money manager"
+   ],
+   "topics_github": [
+    "personal-finance",
+    "expense-tracker",
+    "budget-tracker",
+    "budget-app",
+    "budget-manager",
+    "money-manager",
+    "expense-manager"
    ]
   },
   {
@@ -121,7 +140,8 @@
    ],
    "en": [
     "e-?commerce",
-    "\\bshop",
+    "\\bshop(?!ping\\b)",
+    "online shopping|shopping[ -](cart|mall|site|platform|experience)",
     "storefront",
     "marketplace",
     "\\bcart\\b",
@@ -154,6 +174,11 @@
     "warehouse",
     "barcode",
     "retail"
+   ],
+   "topics_github": [
+    "point-of-sale",
+    "pos-system",
+    "inventory-management"
    ]
   },
   {
@@ -182,6 +207,9 @@
     "contacts? management",
     "\\bdeals?\\b",
     "loyalty"
+   ],
+   "topics_github": [
+    "crm"
    ]
   },
   {
@@ -206,6 +234,11 @@
     "shared inbox",
     "omnichannel",
     "chatwoot"
+   ],
+   "topics_github": [
+    "helpdesk",
+    "help-desk",
+    "customer-support"
    ]
   },
   {
@@ -237,6 +270,11 @@
    ],
    "topics_exclus": [
     "calendar"
+   ],
+   "topics_github": [
+    "appointment-booking",
+    "appointment-scheduling",
+    "booking-system"
    ]
   },
   {
@@ -274,6 +312,10 @@
     "chatbot",
     "bot-detection",
     "telegram-proxy"
+   ],
+   "topics_github": [
+    "whatsapp-api",
+    "sms-gateway"
    ]
   },
   {
@@ -372,6 +414,11 @@
     "data collection",
     "odk",
     "kobotoolbox"
+   ],
+   "topics_github": [
+    "odk",
+    "kobotoolbox",
+    "xlsform"
    ]
   },
   {
@@ -477,6 +524,11 @@
     "education",
     "university",
     "\\bquiz"
+   ],
+   "topics_github": [
+    "school-management",
+    "school-management-system",
+    "learning-management-system"
    ]
   },
   {
@@ -506,6 +558,12 @@
     "pharmac",
     "laborator",
     "telemedicine"
+   ],
+   "topics_github": [
+    "hospital-management",
+    "electronic-health-record",
+    "ehr",
+    "emr"
    ]
   },
   {
@@ -539,6 +597,10 @@
    ],
    "topics_exclus": [
     "crop"
+   ],
+   "topics_github": [
+    "agriculture",
+    "farm-management"
    ]
   },
   {
@@ -570,6 +632,9 @@
     "parcel",
     "\\broutes? planning",
     "last-mile"
+   ],
+   "topics_github": [
+    "fleet-management"
    ]
   },
   {
@@ -598,6 +663,10 @@
    ],
    "topics_exclus": [
     "tenant"
+   ],
+   "topics_github": [
+    "real-estate",
+    "property-management"
    ]
   },
   {
@@ -622,6 +691,9 @@
     "concert",
     "event registration",
     "eventbrite"
+   ],
+   "topics_github": [
+    "event-management"
    ]
   },
   {
@@ -651,6 +723,10 @@
     "donation",
     "\\bngo\\b",
     "dues"
+   ],
+   "topics_github": [
+    "nonprofit",
+    "church-management"
    ]
   },
   {
@@ -678,6 +754,10 @@
     "recruit",
     "payroll",
     "\\bats\\b"
+   ],
+   "topics_github": [
+    "hrms",
+    "payroll"
    ]
   },
   {

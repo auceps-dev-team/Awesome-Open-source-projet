@@ -13,11 +13,14 @@ from .store import DATA, ENRICHMENT, PROJECTS, RAW, raw_path, read_jsonl, utf8_s
 def merge_sources():
     repos = {}
     files = [raw_path(name) for name in SOURCES] + sorted(f for f in RAW.glob("*.jsonl") if f not in {raw_path(n) for n in SOURCES})
-    for path in files:  # les deux sites, puis les ajouts manuels (data/raw/manuel.jsonl…)
+    for path in files:  # les sources, puis les ajouts manuels (data/raw/manuel.jsonl…)
         for x in read_jsonl(path):
+            if not x.get("repo"):
+                continue  # article lu mais sans dépôt GitHub : gardé dans data/raw pour le relevé de couverture
             k = x["repo"].lower()
             r = repos.setdefault(k, {"repo": x["repo"], "description": "", "title": "", "tags": set(), "categories": set(),
-                                     "language": "", "stars": None, "sources": set(), "source_urls": set(), "dates": [], "views": None})
+                                     "language": "", "stars": None, "sources": set(), "source_urls": set(), "dates": [], "views": None,
+                                     "besoins": set()})
             if x.get("description") and len(x["description"]) > len(r["description"]):
                 r["description"] = x["description"]
             if x.get("title") and not r["title"]:
@@ -31,6 +34,7 @@ def merge_sources():
             if x.get("views"):
                 r["views"] = max(r["views"] or 0, x["views"])
             r["sources"].add(x["source"])
+            r["besoins"] |= set(x.get("besoins") or [])  # besoin qui a fait entrer le dépôt (source par topics)
             if x.get("source_url"):
                 r["source_urls"].add(x["source_url"])
             if x.get("selected_at"):
@@ -95,7 +99,7 @@ def build_project(r, e):
         "open_core": licenses.open_core_flags(files),
         "domaine": domaine,
         "sous_domaine": sous,
-        "besoins": taxonomy.needs_for(prose, topics),
+        "besoins": taxonomy.needs_for(prose, topics) + sorted(set(r.get("besoins") or ()) - set(taxonomy.needs_for(prose, topics))),
         "techno": family,
         "frameworks": frameworks,
         "deploiement": deploy,

@@ -16,9 +16,9 @@ Ajoutez un cas dans `eval/golden.json` **avant** de toucher au classement, avec 
 2. Adaptez `aosp/sources/<site>.py` jusqu'à ce que `python -m unittest discover -s tests` passe.
 3. Lancez `python -m aosp scrape --max-pages 2` pour vérifier en conditions réelles.
 
-## Proposer un dépôt absent des deux sites
+## Proposer un dépôt absent des sources
 
-Ce catalogue reflète deux sélections publiques. Pour un dépôt hors sélection, ajoutez une ligne dans `data/raw/manuel.jsonl` (même format que les autres fichiers bruts, `"source": "manuel"`) puis `python -m aosp build`.
+Ce catalogue reflète trois sélections publiques (deux sites et une liste awesome), complétées par des topics GitHub choisis besoin par besoin (`topics_github` dans `data/besoins.json`). Pour un dépôt hors sélection, ajoutez une ligne dans `data/raw/manuel.jsonl` (même format que les autres fichiers bruts, `"source": "manuel"`) puis `python -m aosp build`.
 
 ## Style
 

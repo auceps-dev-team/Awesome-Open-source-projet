@@ -22,8 +22,10 @@ _RULES = [
     ("AGPL-3.0", r"gnu affero general public license"),
     ("LGPL-3.0", r"gnu lesser general public license\s+version 3"),
     ("LGPL-2.1", r"gnu lesser general public license|gnu library general public license"),
-    ("GPL-3.0", r"gnu general public license,?\s+version 3"),
-    ("GPL-2.0", r"gnu general public license,?\s+version 2"),
+    # Titre (« GNU General Public License, version 3 ») ou notice (« … as published by the Free Software
+    # Foundation, either version 3 of the License »), seule forme de nombreux fichiers LICENSE maison.
+    ("GPL-3.0", r"gnu general public license,?\s+(version 3|v3)|gnu general public license (\(gpl\) )?as published by the free software foundation[,;]?\s+(either )?version 3"),
+    ("GPL-2.0", r"gnu general public license,?\s+(version 2|v2)|gnu general public license (\(gpl\) )?as published by the free software foundation[,;]?\s+(either )?version 2"),
     ("MPL-2.0", r"mozilla public license,? (version )?2\.0"),
     ("EPL-2.0", r"eclipse public license"),
     ("EUPL-1.2", r"european union public licen[cs]e"),
@@ -32,6 +34,8 @@ _RULES = [
     ("MIT", r"\bmit license\b|permission is hereby granted, free of charge"),
     ("BSD-3-Clause", r"redistribution and use in source and binary forms[\s\S]{0,900}neither the name"),
     ("BSD-2-Clause", r"redistribution and use in source and binary forms"),
+    ("MS-PL", r"microsoft public license"),
+    ("PostgreSQL", r"postgresql license|permission to use, copy, modify, and distribute this software and its documentation for any purpose, without fee, and without a written agreement"),
     ("0BSD", r"zero-clause bsd|permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted\.\s+the software is provided"),
     ("ISC", r"\bisc license\b|permission to use, copy, modify, and/or distribute this software for any purpose"),
     ("Unlicense", r"this is free and unencumbered software released into the public domain"),
@@ -47,16 +51,59 @@ _RULES = [(spdx, re.compile(p, re.I)) for spdx, p in _RULES]
 _SPDX_ID = re.compile(r"(?:spdx-license-identifier:\s*|^\s*)((?:A|L)?GPL-[23]\.0(?:-only|-or-later|\+)?|MIT|Apache-2\.0|MPL-2\.0|BSD-[23]-Clause|ISC)\b", re.I | re.M)
 
 
+# Clause ajoutée à une licence libre qui interdit la vente ou l'usage commercial (licence « maison »).
+# Contrôlé le 2026-12-05 sur les 33 textes de licence que GitHub connaît (gh api licenses) : aucun ne
+# déclenche ces motifs. Les tournures voisines des licences standard sont volontairement hors d'atteinte :
+# « without specific prior written permission » (BSD-3, ne vise que l'usage du nom des auteurs) et
+# « you may not impose a license fee » (GPL-3).
+NO_SALE = re.compile(
+    r"\b(may|must|shall|can) ?not\s+(be\s+)?(sell|sold|resell|re-sell|monetiz|use[^.]{0,40}\bcommercial)"
+    r"|\bnot\s+(be\s+)?(permitted|allowed)\s+to\s+(sell|resell|monetiz|use[^.]{0,40}\bcommercial)"
+    r"|\b(selling|resale|reselling|monetization|commercial (use|usage|purposes?|distribution))[^.]{0,60}\b(is|are)\s+(strictly\s+)?(prohibited|forbidden|not (permitted|allowed))"
+    r"|\b(prohibited|forbidden)\s+to\s+(sell|resell|monetiz)"
+    r"|\bnon[- ]?commercial\s+(use|purposes?)\s+only\b|\b(for|under)\s+(private,\s+)?non[- ]?commercial\s+(use|purposes?)\b"
+    r"|\bnon[- ]?commercial\s+(source\s+)?licen[cs]e\b|\bpersonal\s+use\s+only\b",
+    re.I)
+# Logiciel fermé présenté comme tel dès le titre du fichier (les 300 premiers caractères seulement : la GPL
+# parle plus bas de « proprietary programs »).
+PROPRIETARY = re.compile(r"\bproprietary\s+(software|licen[cs]e)\b|\bend[- ]user\s+licen[cs]e\s+agreement\b|\(eula\)", re.I)
+PROPRIETARY_ID = "LicenseRef-Proprietary"
+
+
+def _plain(text):
+    return re.sub(r"[*_`]+", "", text or "")
+
+
+def restricts_sale(text):
+    """Vrai si le texte ajoute une interdiction de vendre ou d'exploiter commercialement (Markdown retiré)."""
+    return bool(NO_SALE.search(_plain(text)))
+
+
 def _normalize_id(s):
     s = s.upper().replace("-ONLY", "").replace("-OR-LATER", "").replace("+", "")
     return {"MIT": "MIT", "ISC": "ISC", "APACHE-2.0": "Apache-2.0", "MPL-2.0": "MPL-2.0", "BSD-2-CLAUSE": "BSD-2-Clause",
             "BSD-3-CLAUSE": "BSD-3-Clause"}.get(s, s)
 
-PERMISSIVE = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "Unlicense", "CC0-1.0", "Zlib", "BSL-1.0", "WTFPL"}
-WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-2.0"}
-COPYLEFT = {"GPL-2.0", "GPL-3.0", "CC-BY-SA"}
+NO_SALE_ID = "LicenseRef-NoSale"  # licence maison avec interdiction de vente (voir NO_SALE)
+
+PERMISSIVE = {"MIT", "MIT-0", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "BSD-3-Clause-Clear", "BSD-4-Clause", "ISC", "0BSD", "Unlicense",
+              "CC0-1.0", "CC-BY", "Zlib", "BSL-1.0", "WTFPL", "PostgreSQL", "MS-PL", "UPL-1.0", "NCSA", "AFL-3.0", "ECL-2.0",
+              "MulanPSL-2.0", "Python-2.0", "PSF-2.0", "X11", "Vim"}
+WEAK_COPYLEFT = {"LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-1.0", "EPL-2.0", "Artistic-2.0", "LPPL-1.3c", "OFL-1.1", "MS-RL", "CDDL-1.0"}
+COPYLEFT = {"GPL-2.0", "GPL-3.0", "CC-BY-SA", "CECILL-2.1"}
 NETWORK_COPYLEFT = {"AGPL-3.0", "OSL-3.0", "EUPL-1.2"}
-NOT_OPEN = {"Elastic-2.0", "BUSL-1.1", "SSPL-1.0", "SUL-1.0", "FSL-1.1", "PolyForm", "Commons-Clause", "CC-BY-NC"}
+NOT_OPEN = {"Elastic-2.0", "BUSL-1.1", "SSPL-1.0", "SUL-1.0", "FSL-1.1", "PolyForm", "Commons-Clause", "CC-BY-NC", "CC-BY-ND", NO_SALE_ID,
+            "LicenseRef-Proprietary"}
+
+
+def _family(spdx):
+    """Identifiant ramené à sa famille quand la version ne change pas la classe : CC-BY-SA-4.0 → CC-BY-SA,
+    CC-BY-NC-ND-4.0 → CC-BY-NC, GPL-3.0-or-later → GPL-3.0, OFL-1.1-RFN → OFL-1.1."""
+    s = spdx.removesuffix("-only").removesuffix("-or-later").rstrip("+")
+    if s.upper().startswith("CC-BY"):
+        u = s.upper()
+        return "CC-BY-NC" if "-NC" in u else "CC-BY-ND" if "-ND" in u else "CC-BY-SA" if "-SA" in u else "CC-BY"
+    return {"OFL-1.1-RFN": "OFL-1.1", "OFL-1.1-no-RFN": "OFL-1.1", "MulanPSL-2.0": "MulanPSL-2.0"}.get(s, s)
 
 CLASS_LABEL = {
     "permissive": "Permissive : fork commercial et SaaS possibles (garder la notice).",
@@ -73,7 +120,11 @@ def detect_spdx(text):
     """Retourne l'identifiant SPDX le plus probable, 'NOASSERTION' si texte présent mais non reconnu, None si vide."""
     if not text or not text.strip():
         return None
-    head = text[:8000]
+    # Markdown retiré (soulignement === ou --- d'un titre, # et > en début de ligne, *, _, `), lignes gardées :
+    # mesuré le 2026-12-05, un Apache 2.0 mis en Markdown (« Apache License / ===== / _Version 2.0_ ») sortait
+    # NOASSERTION. Les tirets dans le texte restent (« apache-2.0 », « non-commercial »).
+    raw = re.sub(r"^[ \t]*[=-]{3,}[ \t]*$|^[ \t]*[#>]+|[*_`]+", " ", text[:8000], flags=re.M)
+    head = re.sub(r"\s+", " ", raw)  # un retour à la ligne au milieu d'un titre ou d'une notice ne doit rien changer
     # Le titre d'une licence vient en premier ; les autres licences ne sont souvent que citées plus bas
     # (la GPL-3 cite l'AGPL, la GPL-2 cite la « Library GPL »). On retient donc la correspondance la plus précoce,
     # l'ordre de _RULES départageant les égalités (BSD-3 avant BSD-2…).
@@ -83,17 +134,24 @@ def detect_spdx(text):
         if m and (best is None or m.start() < best):
             found, best = spdx, m.start()
     if not found:
-        m = _SPDX_ID.search(head)
+        m = _SPDX_ID.search(raw)  # texte brut : l'identifiant seul sur sa ligne a besoin des débuts de ligne
         if m:
             found = _normalize_id(m.group(1))
     if found and found != "Commons-Clause" and re.search(r"commons clause", head, re.I):
         return "Commons-Clause"
+    if classify(found) == "non-libre":
+        return found
+    if PROPRIETARY.search(_plain(head)[:300]):
+        return PROPRIETARY_ID
+    if restricts_sale(head):
+        return NO_SALE_ID  # GPL + « vous ne pouvez pas vendre » n'est plus une licence libre
     return found or "NOASSERTION"
 
 
 def classify(spdx):
     if spdx is None or spdx == "":
         return "aucune"
+    spdx = _family(spdx)
     if spdx in PERMISSIVE:
         return "permissive"
     if spdx in WEAK_COPYLEFT:
@@ -109,8 +167,10 @@ def classify(spdx):
 
 # Adéquation 0..1 d'une classe de licence pour un usage donné.
 FIT = {
-    "noyau":     {"permissive": 1.0, "copyleft-faible": 0.85, "copyleft": 0.6, "copyleft-reseau": 0.45, "inconnue": 0.2, "non-libre": 0.0, "aucune": 0.0},
-    "pile":      {"permissive": 1.0, "copyleft-faible": 0.9, "copyleft": 0.55, "copyleft-reseau": 0.4, "inconnue": 0.2, "non-libre": 0.05, "aucune": 0.0},
+    # « inconnue » : la plupart des licences restées non reconnues limitent l'usage commercial (mesuré le
+    # 2026-12-05 sur 130 fichiers) ; en noyau, elle ne vaut rien tant qu'un humain ne l'a pas lue.
+    "noyau":     {"permissive": 1.0, "copyleft-faible": 0.85, "copyleft": 0.6, "copyleft-reseau": 0.45, "inconnue": 0.0, "non-libre": 0.0, "aucune": 0.0},
+    "pile":      {"permissive": 1.0, "copyleft-faible": 0.9, "copyleft": 0.55, "copyleft-reseau": 0.4, "inconnue": 0.1, "non-libre": 0.05, "aucune": 0.0},
     "reference": {"permissive": 1.0, "copyleft-faible": 1.0, "copyleft": 1.0, "copyleft-reseau": 1.0, "inconnue": 0.9, "non-libre": 0.8, "aucune": 0.6},
 }
 

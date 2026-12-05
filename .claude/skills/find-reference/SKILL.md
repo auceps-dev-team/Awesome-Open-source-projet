@@ -45,7 +45,7 @@ $env:PYTHONPATH = $env:AOSP_HOME; python -m aosp <commande> ...
 
 ## Lire les résultats
 
-- Score sur 100 = pertinence 45 %, licence 15 %, activité 15 %, popularité 10 %, pile technique 10 %, présence sur les deux sites 5 %.
+- Score sur 100 = pertinence 45 %, licence 15 %, activité 15 %, popularité 10 %, pile technique 10 %, présence dans au moins deux sélections (sites, liste awesome) 5 %.
 - `★?` : étoiles inconnues (dépôt vu seulement sur opensourceprojects.dev, pas encore enrichi par l'API GitHub).
 - Alertes `!` : open core, AGPL/OSL en SaaS, licence non reconnue, projet peu actif, hébergement lourd. Elles doivent apparaître dans la recommandation.
 - La classe de licence est un tri automatique, pas un avis juridique.

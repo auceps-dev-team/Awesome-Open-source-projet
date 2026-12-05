@@ -1,6 +1,6 @@
 # Développement logiciel
 
-[← Retour au README](../README.md) · 681 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 737 projets, triés par qualité (licence, activité, popularité).
 
 ## Outils dev, CLI, frameworks
 
@@ -8,7 +8,6 @@
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. `MIT` · JavaScript/TypeScript · ★120.3k · 2026-12
 - [twbs/bootstrap](https://github.com/twbs/bootstrap) - The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. `MIT` · JavaScript/TypeScript · ★175.1k · 2026-12
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutte… `MIT` · Shell · ★64.4k · 2026-12
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. `MIT` · Python · ★63.1k · 2026-12
 - [skylot/jadx](https://github.com/skylot/jadx) - Jadx - Dex to Java decompiler. `Apache-2.0` · Java/Gradle · ★52.2k · 2026-11
 - [usebruno/bruno](https://github.com/usebruno/bruno) - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia). `MIT` · JavaScript/TypeScript · ★48.7k · 2026-12
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O. `MIT` · Rust · ★43.9k · 2026-12
@@ -31,6 +30,7 @@
 - [pointfreeco/swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) - The Composable Architecture (TCA, for short) is a library for building applications in a consistent and understandable way, with composition, testing, and er… `MIT` · Swift/iOS · ★15k · 2026-11
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps. `Apache-2.0` · JavaScript/TypeScript · ★14.8k · 2026-12
 - [majd/ipatool](https://github.com/majd/ipatool) - Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app pa… `MIT` · Go · ★12.6k · 2026-11
+- [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool that displays project info and code statistics for a local Git repository directly in your terminal, fully offline. `MIT` · Rust · ★12.1k · 2026-12
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a desk panel for your computer. `MIT` · JavaScript/TypeScript · ★12.1k · 2026-12
 - [Sjj1024/PakePlus-Android](https://github.com/Sjj1024/PakePlus-Android) - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. `MIT` · Lua/Gradle · ★11.5k · 2026-09
 - [baldurk/renderdoc](https://github.com/baldurk/renderdoc) - RenderDoc is a frame-capture based graphics debugger, currently available for Vulkan, D3D11, D3D12, OpenGL, and OpenGL ES development on Windows, Linux, Andr… `MIT` · C/C++ · ★11.4k · 2026-12
@@ -46,6 +46,7 @@
 - [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) - The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone. `Unlicense` · Kotlin/Android/Gradle · ★7.4k · 2026-12
 - [Mak5er/AirCard](https://github.com/Mak5er/AirCard) - Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required). `MIT` · Swift/iOS · ★7.3k · 2026-10
 - [lite-xl/lite-xl](https://github.com/lite-xl/lite-xl) - A lightweight text editor written in Lua. `MIT` · Lua · ★6.6k · 2026-12
+- [nativescript-vue/nativescript-vue](https://github.com/nativescript-vue/nativescript-vue) - Native mobile applications using Vue and NativeScript. `MIT` · JavaScript/TypeScript · ★6.5k · 2026-12
 - [knadh/oat](https://github.com/knadh/oat) - Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz. `MIT` · JavaScript/TypeScript · ★5.7k · 2026-11
 - [nab138/iloader](https://github.com/nab138/iloader) - Install SideStore (or other apps) and import your pairing file with ease. `MIT` · JavaScript/TypeScript · ★5.6k · 2026-12
 - [deckerst/aves](https://github.com/deckerst/aves) - Aves is a gallery and metadata explorer app, built for Android with Flutter. `BSD-3-Clause` · Dart/Flutter/Flutter · ★5.6k · 2026-12
@@ -62,17 +63,21 @@
 - [AnySoftKeyboard/AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - Android on screen keyboard for multiple languages and NO internet access. `Apache-2.0` · Java/Gradle · ★3.4k · 2026-12
 - [shmykelsa/AAAD](https://github.com/shmykelsa/AAAD) - The original application for downloading and installing apps made specifically for Android Auto outside of Google Play Store. Active since 2021. `MIT` · Java/Gradle · ★3.4k · 2026-09
 - [RevenueCat/purchases-ios](https://github.com/RevenueCat/purchases-ios) - In-app purchases and subscriptions made easy. Support for iOS, watchOS, tvOS, macOS, and visionOS. `MIT` · Swift/iOS · ★3.1k · 2026-12
+- [IacobIonut01/ReFra](https://github.com/IacobIonut01/ReFra) - An Android Gallery app built with Jetpack Compose. `Apache-2.0` · Kotlin/Android/Gradle · ★3.1k · 2026-12
 - [tailscale/tailscale-android](https://github.com/tailscale/tailscale-android) - Tailscale Android Client. `BSD-3-Clause` · Kotlin/Android · ★3k · 2026-12
 - [EvanBacon/serve-sim](https://github.com/EvanBacon/serve-sim) - The npx serve of Apple Simulators. `Apache-2.0` · JavaScript/TypeScript · ★3k · 2026-12
 - [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) - Enable Hermès Watch Faces on any Apple Watch devices. `MIT` · Swift/iOS · ★2.8k · 2026-11
 - [brunodev85/winlator](https://github.com/brunodev85/winlator) - Android application for running Windows applications with Wine and Box86/Box64. `LGPL-2.1` · C/C++ · ★20.4k · 2026-11
 - [margelo/react-native-graph](https://github.com/margelo/react-native-graph) - 📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-10
 - [SimonSchubert/LinuxCommandLibrary](https://github.com/SimonSchubert/LinuxCommandLibrary) - 2M+ app downloads, 500k+ monthly website visitors, Linux basics, tips and formatted man pages. `Apache-2.0` · Kotlin/Android/Gradle · ★2.2k · 2026-12
+- [emilianavt/OpenSeeFace](https://github.com/emilianavt/OpenSeeFace) - Robust realtime face and facial landmark tracking on CPU with Unity integration. `BSD-2-Clause` · C#/.NET · ★2.1k · 2026-09
 - [spaansba/ForesightJS](https://github.com/spaansba/ForesightJS) - Lightweight JavaScript library that predicts user intent based on mouse movements and keyboard navigation. Perfect for smart prefetching. Also works for mobile! `MIT` · JavaScript/TypeScript · ★2k · 2026-12
 - [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) - 【Unofficial】Excalidraw app for mac. Powered by pure SwiftUI. `MIT` · Swift/iOS · ★2k · 2026-12
+- [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix) - A UI library for Compose Multiplatform. `Apache-2.0` · Kotlin/Android/Gradle · ★1.8k · 2026-12
 - [zephyr4123/snug](https://github.com/zephyr4123/snug) - Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk and Sunlogin (official port), with a dedicated screen for… `MIT` · Swift/iOS · ★1.8k · 2026-12
 - [LoopKit/Loop](https://github.com/LoopKit/Loop) - An automated insulin delivery app for iOS, built on LoopKit. `MIT` · Swift/iOS · ★1.8k · 2026-12
 - [callstack/liquid-glass](https://github.com/callstack/liquid-glass) - Liquid Glass in React Native. `MIT` · JavaScript/TypeScript · ★1.7k · 2026-09
+- [margelo/nitro-ui](https://github.com/margelo/nitro-ui) - NitroUI builds native iOS and Android apps with React and TypeScript. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-12
 - [fahrez182/AxManager](https://github.com/fahrez182/AxManager) - AxManager is an Android application designed to provide deeper control over apps and the system. `Apache-2.0` · Kotlin/Android/Gradle · ★1.6k · 2026-11
 - [yairm210/Unciv](https://github.com/yairm210/Unciv) - An open source, moddability-focused Android and Desktop remake of Civ V, made with LibGDX. `MPL-2.0` · Kotlin/Android/Gradle · ★11.7k · 2026-12
 - [getsentry/sentry-cocoa](https://github.com/getsentry/sentry-cocoa) - The official Sentry SDK for iOS, tvOS, macOS, watchOS, iPadOS and visionOS. `MIT` · Swift/iOS · ★1.1k · 2026-12
@@ -80,28 +85,29 @@
 - [wesmar/wsa-next](https://github.com/wesmar/wsa-next) - Android 15 for the Windows Subsystem for Android 2407 host, built from AOSP source (android-15.0.0r36, build BP1A.250505.005.D1). `MIT` · C/C++ · ★1.1k · 2026-12
 - [Sjj1024/PakePlus](https://github.com/Sjj1024/PakePlus) - Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. `MIT` · JavaScript/TypeScript · ★16.5k · 2026-09
 - [samolego/Canta](https://github.com/samolego/Canta) - Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser! `LGPL-3.0` · Kotlin/Android/Gradle · ★8.1k · 2026-12
+- [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) - An Android home screen with the look of Omarchy, and an optional Arch Linux ARM system next to your phone apps. `MIT` · Kotlin/Android/Gradle · ★955 · 2026-12
 - [pthom/hello_imgui](https://github.com/pthom/hello_imgui) - Dear ImGui apps made simple: desktop, mobile, and web from one codebase. Minimal code. Maximally readable. `MIT` · C/C++ · ★921 · 2026-12
 - [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) - ARVIO - A media hub application with a modern, beautiful interface. `Apache-2.0` · Kotlin/Android/Gradle · ★913 · 2026-12
 - [eerimoq/moblin](https://github.com/eerimoq/moblin) - Moblin, a free iOS app for IRL streaming. `MIT` · Swift/iOS · ★795 · 2026-12
 - [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) - A launcher designed for Minecraft Bedrock Edition on Android. `Apache-2.0` · Java/Gradle · ★763 · 2026-12
 - [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens) - Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, and Linux, Windows and Raspberry P… `MIT` · Swift/iOS · ★690 · 2026-12
 - [techgenius1/tvOS-Launcher](https://github.com/techgenius1/tvOS-Launcher) - A fast, lightweight tvOS 26 & macOS–inspired launcher for Android TV with a Liquid Glass dock, rotating depth scenes, universal Control Panel overlay, Recent… `Apache-2.0` · Java · ★662 · 2026-11
+- [hacan359/tonkatsu_box](https://github.com/hacan359/tonkatsu_box) - Free, open-source, offline-first collection manager for games, movies, TV shows, anime, visual novels, and manga, with progress tracking, tier lists, and no… `MIT` · Dart/Flutter/Flutter · ★625 · 2026-11
 - [touchHLE/touchHLE](https://github.com/touchHLE/touchHLE) - High-level emulator for early iOS apps. This repo is used for issues, releases and CI. Submit patches at: https://review.gerrithub.io/admin/repos/touchHLE/to… `MPL-2.0` · Rust · ★4.1k · 2026-11
 - [imashnake0/Animite](https://github.com/imashnake0/Animite) - AniList client for Android. `Apache-2.0` · Kotlin/Android/Gradle · ★530 · 2026-12
 - [2dust/v2rayNG](https://github.com/2dust/v2rayNG) - A V2Ray client for Android, support Xray core and v2fly core. `GPL-3.0` · Kotlin/Android · ★67.1k · 2026-12
 - [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) - The Magic Mask for Android. `GPL-3.0` · Kotlin/Android · ★64.5k · 2026-11
-- [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. `GPL-3.0` · Rust · ★64.2k · 2026-12
+- [tw93/Pake](https://github.com/tw93/Pake) - Open-source CLI tool to turn any webpage into a lightweight desktop app for macOS, Windows, and Linux — nearly 20x smaller than Electron, built with Rust and… `GPL-3.0` · Rust · ★64.2k · 2026-12
 - [roro2239/Stellar](https://github.com/roro2239/Stellar) - Stellar is a deeply customized fork of Shizuku, designed to give developers a more flexible and powerful privileged API framework. `MPL-2.0` · Kotlin/Android/Gradle · ★2.1k · 2026-10
 - [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) - A rule-based tunnel for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★50.8k · 2026-12
+- [gkd-kit/gkd](https://github.com/gkd-kit/gkd) - 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用  An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules. `GPL-3.0` · Kotlin/Android/Gradle · ★45.9k · 2026-11
 - [lochie/web-haptics](https://github.com/lochie/web-haptics) - Haptic feedback for the mobile web. `MIT` · JavaScript/TypeScript · ★2.9k · 2026-09
-- [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) - A libre lightweight streaming front-end for Android. `GPL-3.0` · Java/Gradle · ★41.1k · 2026-12
 - [MojoLauncher/MojoLauncher](https://github.com/MojoLauncher/MojoLauncher) - A Minecraft: Java Edition launcher, based on PojavLauncher. `LGPL-3.0` · Java/Gradle · ★1.1k · 2026-12
-- [Anuken/Mindustry](https://github.com/Anuken/Mindustry) - The automation tower defense RTS. `GPL-3.0` · Java/Gradle · ★30k · 2026-11
+- [librepods-org/librepods](https://github.com/librepods-org/librepods) - Open-source implementation of Apple's AirPods protocol, unlocking exclusive AirPods features like listening modes, ear detection, and battery status on Linux… `GPL-3.0` · Kotlin/Android · ★31.1k · 2026-11
 - [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed) - A Riru / Zygisk module trying to provide an ART hooking framework which delivers consistent APIs with the OG Xposed, leveraging LSPlant hooking framework. `GPL-3.0` · Java/Gradle · ★25.8k · 2026-10
 - [tiann/KernelSU](https://github.com/tiann/KernelSU) - KernelSU: root your Android at the kernel level, not the system partition. `GPL-3.0` · Kotlin/Android · ★21.4k · 2026-12
 - [oneamendez/crate-ios](https://github.com/oneamendez/crate-ios) - Full Linux distributions, desktop and all, running in virtual machines on your iPhone and iPad, entirely on the device. `MPL-2.0` · Swift/iOS · ★564 · 2026-12
 - [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) - Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. `GPL-3.0` · Kotlin/Android/Gradle · ★14.5k · 2026-12
-- [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) - Morphe app patcher for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★11.2k · 2026-12
 - [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) - A full-featured package manager and viewer for Android. `GPL-3.0` · Java/Gradle · ★9.8k · 2026-11
 - [zhanghai/MaterialFiles](https://github.com/zhanghai/MaterialFiles) - An open source Material Design file manager, for Android 5.0+. `GPL-3.0` · Kotlin/Android/Gradle · ★9.6k · 2026-10
 - [marshallrichards/turbodrone](https://github.com/marshallrichards/turbodrone) - Reverse engineering the best-selling drones on Amazon to control programmatically. `Apache-2.0` · Python · ★591 · 2026-06
@@ -115,7 +121,6 @@
 - [aistra0528/Hail](https://github.com/aistra0528/Hail) - Disable / Hide / Suspend / Uninstall Android apps without root. `GPL-3.0` · Kotlin/Android/Gradle · ★7.6k · 2026-11
 - [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) - NewPipe, reimagined: faster, more stable, and packed with more features. `GPL-3.0` · Shell · ★7.4k · 2026-12
 - [00-Evan/shattered-pixel-dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) - Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use.… `GPL-3.0` · Java/Gradle · ★6.9k · 2026-11
-- [MichaIng/DietPi](https://github.com/MichaIng/DietPi) - Lightweight justice for your single-board computer! `GPL-2.0` · Shell · ★6.5k · 2026-12
 - [MM2-0/Kvaesitso](https://github.com/MM2-0/Kvaesitso) - A search-focused Android launcher. `GPL-3.0` · Kotlin/Android/Gradle · ★5.5k · 2026-12
 - [claration/feather](https://github.com/claration/feather) - Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program. `GPL-3.0` · Swift/iOS · ★5.3k · 2026-11
 - [streetcomplete/StreetComplete](https://github.com/streetcomplete/StreetComplete) - Easy to use OpenStreetMap editor for Android and iOS. `GPL-3.0` · Kotlin/Android/Gradle · ★5.2k · 2026-11
@@ -132,7 +137,7 @@
 - [kitsumed/ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) - ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! `GPL-3.0` · Kotlin/Android/Gradle · ★2.3k · 2026-12
 - [Paving-Base/APK-Installer](https://github.com/Paving-Base/APK-Installer) - An Android Application Installer for Windows. `GPL-3.0` · C#/.NET · ★2.1k · 2026-11
 - [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser) - A Gecko-based web browser for iOS 13+. Currently in beta. `GPL-3.0` · Swift/iOS · ★2.1k · 2026-12
-- [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Run iOS apps without actually installing them! `AGPL-3.0` · Swift/iOS · ★15.1k · 2026-11
+- [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Open-source iOS app launcher that runs sideloaded apps without permanently installing them, bypassing the 3-app free developer account limit with a single ap… `AGPL-3.0` · Swift/iOS · ★15.1k · 2026-11
 - [AndroidCSOfficial/android-code-studio](https://github.com/AndroidCSOfficial/android-code-studio) - Android Code Studio is an IDE for Android to develop full featured Android apps. `GPL-3.0` · Java/Gradle · ★1.5k · 2026-11
 - [ximeiorg/Xime](https://github.com/ximeiorg/Xime) - An Android input method built on the Rime engine, designed for efficient Chinese text input with Wubi and Pinyin support. `GPL-3.0` · Kotlin/Android/Gradle · ★1.5k · 2026-12
 - [kofigumbs/multi](https://github.com/kofigumbs/multi) - Create custom, lightweight macOS apps from websites. `GPL-3.0` · Swift/iOS · ★1.4k · 2026-09
@@ -147,34 +152,41 @@
 - [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) - Dual pane Android file manager with focus on APKs. `GPL-3.0` · Java/Gradle · ★776 · 2026-12
 - [Docile-Alligator/Infinity-For-Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) - A Reddit client for Android. `AGPL-3.0` · Java/Gradle · ★5.6k · 2026-12
 - [appdevforall/CodeOnTheGo](https://github.com/appdevforall/CodeOnTheGo) - Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a proje… `GPL-3.0` · Java/Gradle · ★708 · 2026-12
+- [borndotcom/react-native-godot](https://github.com/borndotcom/react-native-godot) - React Native Godot - Embed Godot Engine in React Native apps. `MIT` · C/C++ · ★2.7k · 2025-11
+- [swipt-automation/swipt](https://github.com/swipt-automation/swipt) - The universal iOS automation platform. `GPL-3.0` · Go · ★615 · 2026-12
 - [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) - Mac.apk: Run Android apps natively on Apple Silicon Macs. `AGPL-3.0` · Java · ★4.6k · 2026-12
 - [ammaarreshi/WindowsiOS](https://github.com/ammaarreshi/WindowsiOS) - Full Microsoft Windows 11 24H2 ARM64 running at near-native JIT speed on non-jailbroken modern iOS. `GPL-2.0` · C/C++ · ★525 · 2026-11
+- [sohzm/winedroid](https://github.com/sohzm/winedroid) - An experimental Android compatibility layer for macOS, Linux, and the browser. `GPL-3.0` · Rust · ★509 · 2026-12
 - [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) - Headunit App for displaying Android Auto. `AGPL-3.0` · Kotlin/Android/Gradle · ★3.6k · 2026-12
 - [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug) - An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice. `AGPL-3.0` · Swift/iOS · ★3.4k · 2026-11
 - [krille-chan/fluffychat](https://github.com/krille-chan/fluffychat) - The cutest instant messenger in the matrix. `AGPL-3.0` · Dart/Flutter/Flutter · ★3.3k · 2026-12
 - [OminousIndustries/PhoneDriver](https://github.com/OminousIndustries/PhoneDriver) - Android Phone Control With Qwen3-VL. `Apache-2.0` · Python · ★1.7k · 2025-10
-- [termux/termux-app](https://github.com/termux/termux-app) - Termux is an Android terminal application and Linux environment. `NOASSERTION` · Java/Gradle · ★66.3k · 2026-11
 - [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) - A simple zero-config tool to make locally trusted development certificates with any names you'd like. `BSD-3-Clause` · Go · ★60k · 2024-08
 - [YTLitePlus/YTLitePlus](https://github.com/YTLitePlus/YTLitePlus) - ⚠️ DEPRECATED — DEAD for now as YTPlus is now paid. `GPL-3.0` · Swift/iOS · ★3.6k · 2026-09
 - [GlassHaven/Haven](https://github.com/GlassHaven/Haven) - Free SSH, VNC, RDP & SFTP client for Android. `AGPL-3.0` · Kotlin/Android/Gradle · ★1.6k · 2026-12
 - [nab138/CrossCode](https://github.com/nab138/CrossCode) - IOS Development IDE for windows/linux. `MIT` · JavaScript/TypeScript · ★765 · 2025-11
+- [Knuspii/CrunchyCleaner](https://github.com/Knuspii/CrunchyCleaner) - Lightweight, open-source cache and temp-file cleanup tool for Windows and Linux. A single dependency-free binary with a simple text-based interface. `GPL-3.0` · Go · ★196 · 2026-12
 - [xmz28/CarWithin](https://github.com/xmz28/CarWithin) - CarWithin runs CarPlay on the same iPhone that generates its interface. `AGPL-3.0` · Swift/iOS · ★1.4k · 2026-12
+- [Grashjs/cmms](https://github.com/Grashjs/cmms) - #1 Self hosted CMMS web & mobile application that allows you to manage enterprise maintenance for free - Computerized Maintenance Management System. `AGPL-3.0` · JavaScript/TypeScript · ★885 · 2026-12
 - [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) - Play with fluids in your browser (works even on mobile). `MIT` · JavaScript/TypeScript · ★17k · 2024-11
-- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Stop getting your iOS and Android apps rejected. The enterprise reference and automated guard that turns App Store and Google Play rejection into a designed… `NOASSERTION` · Shell · ★11.2k · 2026-12
-- [CollaboraOnline/online](https://github.com/CollaboraOnline/online) - Issue tracker only. Active development is on Gerrit at https://gerrit.collaboraoffice.com/. `NOASSERTION` · Shell · ★3.4k · 2026-12
-- [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV) - An Android learning and screen-time app for tablets, phones and TVs. `NOASSERTION` · Kotlin/Android · ★1.9k · 2026-12
-- [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro) - Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro. `NOASSERTION` · Java/Gradle · ★1.9k · 2026-12
-- [futo-org/grayjay-android](https://github.com/futo-org/grayjay-android) - Read-only mirror of Grayjay repo for issue tracking. `NOASSERTION` · Kotlin/Android/Gradle · ★1.9k · 2026-12
+- [Rezivure/Grid-Mobile](https://github.com/Rezivure/Grid-Mobile) - Grid: Private Location Sharing mobile app for iOS/Android. E2EE with Matrix. `AGPL-3.0` · Dart/Flutter/Flutter · ★581 · 2026-11
+- [termux/termux-app](https://github.com/termux/termux-app) - Termux is an Android terminal application and Linux environment. `NOASSERTION` · Java/Gradle · ★66.3k · 2026-11
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) - Plug-in media player. `PolyForm` · Rust · ★13.2k · 2026-12
-- [swipt-automation/swipt](https://github.com/swipt-automation/swipt) - The universal iOS automation platform. `NOASSERTION` · Go · ★615 · 2026-12
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Stop getting your iOS and Android apps rejected. The enterprise reference and automated guard that turns App Store and Google Play rejection into a designed… `NOASSERTION` · Shell · ★11.2k · 2026-12
 - [aonez/Keka](https://github.com/aonez/Keka) - The macOS & iOS file archiver. `sans licence` · PHP · ★7.8k · 2026-11
+- [CollaboraOnline/online](https://github.com/CollaboraOnline/online) - Issue tracker only. Active development is on Gerrit at https://gerrit.collaboraoffice.com/. `NOASSERTION` · Shell · ★3.4k · 2026-12
 - [shorebirdtech/shorebird](https://github.com/shorebirdtech/shorebird) - Code Push for Flutter and other tools for Flutter businesses. `sans licence` · Dart/Flutter/Flutter · ★3.1k · 2026-12
+- [chadyi/StudyOnTV](https://github.com/chadyi/StudyOnTV) - An Android learning and screen-time app for tablets, phones and TVs. `LicenseRef-NoSale` · Kotlin/Android · ★1.9k · 2026-12
+- [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro) - Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro. `LicenseRef-NoSale` · Java/Gradle · ★1.9k · 2026-12
+- [futo-org/grayjay-android](https://github.com/futo-org/grayjay-android) - Read-only mirror of Grayjay repo for issue tracking. `LicenseRef-NoSale` · Kotlin/Android/Gradle · ★1.9k · 2026-12
 - [21stware/bowel](https://github.com/21stware/bowel) - Bowel is a mihomo (Clash Meta) client for macOS, Windows, Linux and Android: a native app, not Electron or a WebView. `PolyForm` · Go · ★1.3k · 2026-12
 - [RikkaApps/Sui](https://github.com/RikkaApps/Sui) - Modern super user interface implementation on Android. `GPL-3.0` · Java/Gradle · ★4.4k · 2024-08
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) - Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, and concurrent crawling into one library. `BSD-3-Clause` · Python · ★108.1k · 2026-12
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) - :books: Freely available programming books. `CC-BY-4.0` · Python · ★403.2k · 2026-12
 - [electron/electron](https://github.com/electron/electron) - :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS. `MIT` · C/C++ · ★124.3k · 2026-12
 - [microsoft/terminal](https://github.com/microsoft/terminal) - Windows Terminal is a new, modern, feature-rich, productive terminal application for command-line users. It includes many of the features most frequently req… `MIT` · C/C++ · ★105.6k · 2026-12
 - [microsoft/TypeScript](https://github.com/microsoft/TypeScript) - TypeScript is a superset of JavaScript that compiles to clean JavaScript output. `Apache-2.0` · Go · ★112k · 2026-12
+- [neovim/neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. `Apache-2.0` · C/C++ · ★104.3k · 2026-12
 - [nodejs/node](https://github.com/nodejs/node) - Node.js JavaScript runtime ✨🐢🚀✨. `MIT` · JavaScript/TypeScript · ★123.6k · 2026-12
 - [react/react](https://github.com/react/react) - The library for web and native user interfaces. `MIT` · JavaScript/TypeScript · ★252.4k · 2026-12
 - [vercel/next.js](https://github.com/vercel/next.js) - Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrat… `MIT` · JavaScript/TypeScript · ★144k · 2026-12
@@ -188,11 +200,13 @@
 - [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss. It takes an opinionated view of the Sp… `Apache-2.0` · Java/Gradle · ★82k · 2026-12
 - [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) - :zap: Dynamically generated stats for your github readmes. `MIT` · JavaScript/TypeScript · ★79.8k · 2026-12
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies. `MIT` · C/C++ · ★77.4k · 2026-12
-- [Eugeny/tabby](https://github.com/Eugeny/tabby) - A terminal for a more modern age. `MIT` · JavaScript/TypeScript · ★75.7k · 2026-12
+- [Eugeny/tabby](https://github.com/Eugeny/tabby) - Highly configurable, open-source terminal emulator with integrated SSH, Telnet, and serial clients for Windows, macOS, and Linux, formerly known as Terminus. `MIT` · JavaScript/TypeScript · ★75.7k · 2026-12
 - [juliangarnier/anime](https://github.com/juliangarnier/anime) - JavaScript animation engine. `MIT` · JavaScript/TypeScript · ★75.5k · 2026-12
 - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀. `MIT` · Go · ★72.9k · 2026-12
+- [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) - Ripgrep recursively searches directories for a regex pattern while respecting your gitignore. `Unlicense` · Rust · ★70.8k · 2026-11
 - [swiftlang/swift](https://github.com/swiftlang/swift) - The Swift Programming Language. `Apache-2.0` · Swift/iOS · ★70.7k · 2026-12
-- [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator. `Apache-2.0` · Rust · ★66.5k · 2026-12
+- [alacritty/alacritty](https://github.com/alacritty/alacritty) - Open-source GPU-accelerated terminal emulator focused on speed, simplicity, and cross-platform performance using OpenGL rendering. `Apache-2.0` · Rust · ★66.5k · 2026-12
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. `MIT` · Zig · ★64.9k · 2026-12
 - [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites. `MIT` · JavaScript/TypeScript · ★64.5k · 2026-12
 - [sharkdp/bat](https://github.com/sharkdp/bat) - A cat(1) clone with wings. `Apache-2.0` · Rust · ★61.8k · 2026-12
 - [FuelLabs/sway](https://github.com/FuelLabs/sway) - 🌴 Empowering everyone to build reliable and efficient smart contracts. `Apache-2.0` · Rust · ★61.3k · 2026-12
@@ -200,6 +214,7 @@
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - Motrix is a clean, full-featured desktop download manager for HTTP, FTP, BitTorrent, magnet links, and more. `MIT` · JavaScript/TypeScript · ★59.2k · 2026-12
 - [Textualize/rich](https://github.com/Textualize/rich) - Rich is a Python library for rich text and beautiful formatting in the terminal. `MIT` · Python · ★58k · 2026-11
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn. `Apache-2.0` · Rust · ★57.7k · 2026-12
+- [vuejs/core](https://github.com/vuejs/core) - 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web. `MIT` · JavaScript/TypeScript · ★55.3k · 2026-12
 - [JustVugg/colibri](https://github.com/JustVugg/colibri) - Run frontier MoE models on hardware you already own , pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦. `Apache-2.0` · C/C++ · ★54.8k · 2026-12
 - [astral-sh/ruff](https://github.com/astral-sh/ruff) - An extremely fast Python linter and code formatter, written in Rust. `MIT` · Rust · ★51.8k · 2026-12
 - [DefinitelyTyped/DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) - The repository for high quality TypeScript type definitions. `MIT` · JavaScript/TypeScript · ★51.5k · 2026-12
@@ -209,10 +224,9 @@
 - [iamkun/dayjs](https://github.com/iamkun/dayjs) - ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API. `MIT` · JavaScript/TypeScript · ★48.6k · 2026-11
 - [cli/cli](https://github.com/cli/cli) - GitHub’s official command line tool. `MIT` · Go · ★47.5k · 2026-12
 - [payloadcms/payload](https://github.com/payloadcms/payload) - Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. `MIT` · JavaScript/TypeScript/Next.js · ★46.1k · 2026-12
-- [ManimCommunity/manim](https://github.com/ManimCommunity/manim) - A community-maintained Python framework for creating mathematical animations. `MIT` · Python · ★43.5k · 2026-12
 - [saadeghi/daisyui](https://github.com/saadeghi/daisyui) - 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library. `MIT` · JavaScript/TypeScript · ★43.1k · 2026-11
 - [nushell/nushell](https://github.com/nushell/nushell) - A new type of shell. `MIT` · Rust · ★41.3k · 2026-12
-- [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command. Supports all major shells. `MIT` · Rust · ★41k · 2026-12
+- [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) - A smarter cd command that learns your most-used directories so you can jump to them with just a few keystrokes, on any major shell. `MIT` · Rust · ★41k · 2026-12
 - [gofiber/fiber](https://github.com/gofiber/fiber) - ⚡️ Express inspired web framework written in Go. `MIT` · Go · ★40.4k · 2026-12
 - [go-gorm/gorm](https://github.com/go-gorm/gorm) - The fantastic ORM library for Golang, aims to be developer friendly. `MIT` · Go · ★40k · 2026-10
 - [xyflow/xyflow](https://github.com/xyflow/xyflow) - React Flow  Svelte Flow  Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow… `MIT` · JavaScript/TypeScript · ★39.3k · 2026-12
@@ -236,7 +250,6 @@
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) - 🔥 Clone and recreate any website as a modern React app in seconds. `MIT` · JavaScript/TypeScript/Next.js · ★29k · 2026-10
 - [charmbracelet/glow](https://github.com/charmbracelet/glow) - Render markdown on the CLI, with pizzazz! 💅🏻. `MIT` · Go · ★28.3k · 2026-12
 - [tokio-rs/axum](https://github.com/tokio-rs/axum) - HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity. `MIT` · Rust · ★28.2k · 2026-12
-- [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) - Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-b… `Apache-2.0` · Rust · ★28.1k · 2026-12
 - [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) - Neovim config for the lazy. `Apache-2.0` · Lua · ★28k · 2026-11
 - [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) - Emscripten compiles C and C++ to WebAssembly using LLVM and Binaryen. Emscripten output can run on the Web, in Node.js, and in wasm runtimes. `MIT` · C/C++ · ★27.8k · 2026-12
 - [microsoft/vcpkg](https://github.com/microsoft/vcpkg) - C++ Library Manager for Windows, Linux, and MacOS. `MIT` · Swift/iOS · ★27.7k · 2026-12
@@ -245,14 +258,14 @@
 - [discordjs/discord.js](https://github.com/discordjs/discord.js) - A powerful JavaScript library for interacting with the Discord API. `Apache-2.0` · JavaScript/TypeScript · ★26.8k · 2026-12
 - [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) - Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework. `Apache-2.0` · JavaScript/TypeScript · ★26.6k · 2026-12
 - [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) - SVG icons for popular brands. `CC0-1.0` · JavaScript/TypeScript · ★26.3k · 2026-12
-- [CapSoftware/Cap](https://github.com/CapSoftware/Cap) - Open source Loom alternative. Beautiful, shareable screen recordings. `MIT` · Rust · ★26k · 2026-12
+- [fmtlib/fmt](https://github.com/fmtlib/fmt) - A modern formatting library. `MIT` · C/C++ · ★26k · 2026-12
 - [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool. `MIT` · C/C++ · ★25.6k · 2026-12
 - [lvgl/lvgl](https://github.com/lvgl/lvgl) - LVGL is a free, full-featured embedded UI library for devices from small MCUs to 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling. `MIT` · C/C++ · ★25.3k · 2026-12
 - [flipped-aurora/gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) - Gin-vue-admin is a backstage management system based on vue and gin, which separates the front and rear of the full stack. `Apache-2.0` · Go · ★25.2k · 2026-11
 - [slint-ui/slint](https://github.com/slint-ui/slint) - Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps. `MIT` · Rust · ★24.8k · 2026-12
 - [urfave/cli](https://github.com/urfave/cli) - Urfave/cli is a declarative, simple, fast, and fun package for building command line tools in Go featuring:. `MIT` · Go · ★24.3k · 2026-11
+- [felixrieseberg/windows95](https://github.com/felixrieseberg/windows95) - Windows 95 in an app. Runs on macOS, Linux, and Windows. `MIT` · JavaScript/TypeScript · ★24.3k · 2026-09
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) - Prefect is a workflow orchestration framework for building resilient data pipelines in Python. `Apache-2.0` · Python · ★24.3k · 2026-12
-- [yorukot/superfile](https://github.com/yorukot/superfile) - Superfile is supported by the community. `MIT` · Go · ★24.2k · 2026-12
 - [magicuidesign/magicui](https://github.com/magicuidesign/magicui) - UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source. `MIT` · JavaScript/TypeScript · ★24k · 2026-12
 - [copy/v86](https://github.com/copy/v86) - X86 PC emulator and x86-to-wasm JIT, running in the browser. `BSD-2-Clause` · JavaScript/TypeScript · ★23.8k · 2026-11
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. `Apache-2.0` · Go · ★23.6k · 2026-12
@@ -293,6 +306,7 @@
 - [apache/answer](https://github.com/apache/answer) - A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apach… `Apache-2.0` · Go · ★15.7k · 2026-12
 - [soybeanjs/soybean-admin](https://github.com/soybeanjs/soybean-admin) - A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, TypeScript, Pinia, NaiveUI and UnoCSS. 一个清新优雅、高颜值且功能强大的后台管理模板，基于最新的前端技术栈，包括 Vu… `MIT` · JavaScript/TypeScript · ★15.4k · 2026-12
 - [microsoft/edit](https://github.com/microsoft/edit) - A simple editor for simple needs. `MIT` · Rust · ★14.8k · 2026-12
+- [BuilderIO/mitosis](https://github.com/BuilderIO/mitosis) - Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more. `MIT` · JavaScript/TypeScript · ★14.5k · 2026-12
 - [webview/webview](https://github.com/webview/webview) - Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows). `MIT` · C/C++ · ★14.4k · 2026-10
 - [yoavbls/pretty-ts-errors](https://github.com/yoavbls/pretty-ts-errors) - 🔵 Make TypeScript errors prettier and human-readable in VSCode 🎀. `MIT` · JavaScript/TypeScript · ★14.1k · 2026-11
 - [anomalyco/opentui](https://github.com/anomalyco/opentui) - OpenTUI is a library to build terminal user interfaces (TUI). `MIT` · JavaScript/TypeScript · ★14k · 2026-12
@@ -301,14 +315,16 @@
 - [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) - A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32. `MIT` · C/C++ · ★13.3k · 2026-12
 - [n0-computer/iroh](https://github.com/n0-computer/iroh) - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps. `Apache-2.0` · Rust · ★13.2k · 2026-12
 - [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) - Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin. `MIT` · Zig · ★13.1k · 2026-12
+- [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) - Fast Rust-based bundler for the web with a modernized webpack API 🦀. `MIT` · Rust · ★13k · 2026-12
 - [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash) - A rich terminal UI for GitHub that doesn't break your flow. `MIT` · Go · ★12.8k · 2026-11
 - [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) - A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden W… `MIT` · C/C++ · ★12.7k · 2026-12
 - [orhun/git-cliff](https://github.com/orhun/git-cliff) - Git-cliff can generate changelog files from the Git history by utilizing conventional commits as well as regex-powered custom parsers. `Apache-2.0` · Rust · ★12.5k · 2026-11
 - [mas-cli/mas](https://github.com/mas-cli/mas) - :package: Mac App Store command-line interface. `MIT` · Swift/iOS · ★12.4k · 2026-12
 - [privatenumber/tsx](https://github.com/privatenumber/tsx) - ⚡️ TypeScript Execute  The easiest way to run TypeScript in Node.js. `MIT` · JavaScript/TypeScript · ★12.3k · 2026-09
-- [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool. `MIT` · Rust · ★12.1k · 2026-12
+- [GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide) - A tasteful, lean, fast & safe pure Rust implementation of Git. `Apache-2.0` · Rust · ★12.2k · 2026-12
 - [frappe/frappe](https://github.com/frappe/frappe) - Low code web framework for real world applications, in Python and Javascript. `MIT` · Python · ★11.2k · 2026-12
 - [NopeCHALLC/nopecha-extension](https://github.com/NopeCHALLC/nopecha-extension) - Automated CAPTCHA solver for your browser. Works with Selenium, Puppeteer, Playwright, and more. `MIT` · Non précisé · ★11.2k · 2026-10
+- [hatoo/oha](https://github.com/hatoo/oha) - Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation. `MIT` · Rust · ★10.8k · 2026-12
 - [microsoft/inshellisense](https://github.com/microsoft/inshellisense) - IDE style command line auto complete. `MIT` · JavaScript/TypeScript · ★10.8k · 2026-12
 - [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) - Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping JavaScript to a bare minimum. `MIT` · C#/.NET · ★10.7k · 2026-12
 - [aws/aws-emulator](https://github.com/aws/aws-emulator) - AWS Emulator is a local emulator of the AWS APIs. `CC0-1.0` · Rust · ★10.5k · 2026-12
@@ -320,15 +336,18 @@
 - [platformio/platformio-core](https://github.com/platformio/platformio-core) - Your Gateway to Embedded Software Development Excellence :alien:. `Apache-2.0` · Python · ★9.7k · 2026-11
 - [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) - A completion plugin for neovim coded in Lua. `MIT` · Lua · ★9.6k · 2026-11
 - [DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) - Dynamically generated, customizable SVG that gives the appearance of typing and deleting text for use on your profile page, repositories, or website. `MIT` · PHP · ★9.6k · 2026-11
+- [EpicGames/lore](https://github.com/EpicGames/lore) - Next-generation open-source version control system built by Epic Games for massive codebases, large binary assets, and scalable collaboration. `MIT` · Rust · ★9.3k · 2026-12
 - [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) - Mesh optimization library that makes meshes smaller and faster to render. `MIT` · C/C++ · ★9.1k · 2026-12
+- [mfontanini/presenterm](https://github.com/mfontanini/presenterm) - A markdown terminal slideshow tool. `BSD-2-Clause` · Rust · ★9k · 2026-11
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger) - A native, user-mode, multi-process, graphical debugger. `MIT` · C/C++ · ★8.9k · 2026-11
 - [j178/prek](https://github.com/j178/prek) - ⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined. `MIT` · Rust · ★8.9k · 2026-12
 - [googleapis/googleapis](https://github.com/googleapis/googleapis) - Public interface definitions of Google APIs. `Apache-2.0` · Non précisé · ★8.9k · 2026-12
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH… `MIT` · JavaScript/TypeScript · ★8.7k · 2026-12
-- [penpot/penpot](https://github.com/penpot/penpot) - Penpot: The open-source design platform for Product teams that need scalable collaboration. `MPL-2.0` · JavaScript/TypeScript · ★63.2k · 2026-12
+- [penpot/penpot](https://github.com/penpot/penpot) - Open-source design and prototyping platform with real-time collaboration. `MPL-2.0` · JavaScript/TypeScript · ★63.2k · 2026-12
 - [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) - Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python. `Apache-2.0` · Python · ★8.4k · 2026-09
 - [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) - A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and F… `Apache-2.0` · Lua · ★8.4k · 2026-11
 - [alvr-org/ALVR](https://github.com/alvr-org/ALVR) - Stream VR games from your PC to your headset via Wi-Fi. `MIT` · Rust · ★8.2k · 2026-12
+- [Qiskit/qiskit](https://github.com/Qiskit/qiskit) - Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives. `Apache-2.0` · Python · ★8k · 2026-12
 - [go-git/go-git](https://github.com/go-git/go-git) - A highly extensible Git implementation in pure Go. `Apache-2.0` · Go · ★7.9k · 2026-12
 - [barvian/number-flow](https://github.com/barvian/number-flow) - An animated number component for React, Vue, Svelte, and TS/JS. `MIT` · JavaScript/TypeScript · ★7.9k · 2026-09
 - [ohmybash/oh-my-bash](https://github.com/ohmybash/oh-my-bash) - A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it easy to keep up with the latest update… `MIT` · Shell · ★7.8k · 2026-10
@@ -337,19 +356,24 @@
 - [egoist/mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go. `MIT` · Go · ★7.5k · 2026-12
 - [librespot-org/librespot](https://github.com/librespot-org/librespot) - Open Source Spotify client library. `MIT` · Rust · ★7.4k · 2026-11
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) - A batteries-included framework for building web apps. `MIT` · Rust · ★7.4k · 2026-12
+- [aome510/spotify-player](https://github.com/aome510/spotify-player) - A Spotify player in the terminal with full feature parity. `MIT` · Rust · ★7.3k · 2026-11
 - [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) - Git integration for buffers. `MIT` · Lua · ★7.3k · 2026-12
 - [autoscrape-labs/pydoll](https://github.com/autoscrape-labs/pydoll) - Pydoll is a library for automating chromium-based browsers without a WebDriver, offering realistic interactions. `MIT` · JavaScript/TypeScript · ★7.2k · 2026-11
+- [stevearc/oil.nvim](https://github.com/stevearc/oil.nvim) - A vim-vinegar like file explorer that lets you edit your filesystem like a normal Neovim buffer. `MIT` · Lua · ★7.1k · 2026-12
 - [pry/pry](https://github.com/pry/pry) - A runtime developer console and IRB alternative with powerful introspection capabilities. `MIT` · Ruby · ★6.8k · 2026-11
+- [Tatsu-syo/noMeiryoUI](https://github.com/Tatsu-syo/noMeiryoUI) - No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11. `MIT` · C/C++ · ★6.8k · 2026-11
 - [baairon/torlink](https://github.com/baairon/torlink) - 👾 A sleek, zero-setup torrent finder and downloader that lives right in your terminal. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
 - [saghen/blink.cmp](https://github.com/saghen/blink.cmp) - Performant, batteries-included completion plugin for Neovim. `MIT` · Lua · ★6.7k · 2026-12
 - [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) - Scriptc compiles TypeScript and JavaScript to native executables and WebAssembly. `Apache-2.0` · JavaScript/TypeScript · ★6.7k · 2026-12
 - [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) - Windows/macOS/Linux GUI client for GIT users. `MIT` · C#/.NET · ★6.7k · 2026-12
+- [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) - S&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games. `MIT` · C#/.NET · ★6.6k · 2026-12
 - [bats-core/bats-core](https://github.com/bats-core/bats-core) - Bash Automated Testing System. `MIT` · Shell · ★6.4k · 2026-12
-- [helix-editor/helix](https://github.com/helix-editor/helix) - Helix: a modal text editor that might actually pull you away from Neovim. `MPL-2.0` · Rust · ★47.3k · 2026-11
 - [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) - SWE-bench: Can Language Models Resolve Real-world Github Issues? `MIT` · Python · ★6.3k · 2026-09
 - [Redot-Engine/redot-engine](https://github.com/Redot-Engine/redot-engine) - Redot Engine – Multi-platform 2D and 3D game engine. `MIT` · C/C++ · ★6.2k · 2026-12
+- [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) - A web component for visual art and creative coding. `MIT` · JavaScript/TypeScript · ★6.1k · 2026-12
 - [ddd-by-examples/library](https://github.com/ddd-by-examples/library) - A comprehensive Domain-Driven Design example with problem space strategic analysis and various tactical patterns. `MIT` · Java/Maven · ★6.1k · 2026-09
 - [github/markup](https://github.com/github/markup) - Determines which markup library to use to render a content file (e.g. README) on GitHub. `MIT` · Ruby · ★6.1k · 2026-10
+- [newton-physics/newton](https://github.com/newton-physics/newton) - An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers. `Apache-2.0` · Python · ★6.1k · 2026-12
 - [MontFerret/ferret](https://github.com/MontFerret/ferret) - Declarative data automation language and Go runtime for structured extraction workflows. `Apache-2.0` · Go · ★6k · 2026-12
 - [praydog/REFramework](https://github.com/praydog/REFramework) - Mod loader, scripting platform, and VR support for all RE Engine games. `MIT` · C/C++ · ★5.8k · 2026-12
 - [nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim) - Neovim plugin to manage the file system and other tree like structures. `MIT` · Lua · ★5.7k · 2026-11
@@ -359,6 +383,7 @@
 - [martanne/vis](https://github.com/martanne/vis) - Vis aims to be a modern, legacy-free, simple yet efficient editor, combining the strengths of both vi(m) and sam. `ISC` · C/C++ · ★5.4k · 2026-11
 - [MeanderingProgrammer/render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim) - Improve viewing Markdown in Neovim. `MIT` · Lua · ★5.3k · 2026-12
 - [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. `ISC` · Rust · ★5.3k · 2026-11
+- [Hufe921/canvas-editor](https://github.com/Hufe921/canvas-editor) - A Canvas/SVG-based rich text editor. `MIT` · JavaScript/TypeScript · ★5.3k · 2026-12
 - [zufuliu/notepad4](https://github.com/zufuliu/notepad4) - Notepad4 (Notepad2x2, Notepad2++) is a light-weight Scintilla based text editor for Windows with syntax highlighting, code folding, auto-completion and API l… `BSD-3-Clause` · C/C++ · ★5.1k · 2026-12
 - [f3d-app/f3d](https://github.com/f3d-app/f3d) - F3D (pronounced /fɛd/) is a fast and minimalist 3D viewer desktop application. It supports many file formats, from digital content to scientific datasets, in… `BSD-3-Clause` · C/C++ · ★5.1k · 2026-12
 - [unovue/inspira-ui](https://github.com/unovue/inspira-ui) - Build beautiful website using Vue & Nuxt. `MIT` · JavaScript/TypeScript/Nuxt · ★5.1k · 2026-11
@@ -384,17 +409,23 @@
 - [verus-lang/verus](https://github.com/verus-lang/verus) - Verified Rust for low-level systems code. `MIT` · Rust · ★4k · 2026-12
 - [sparkjsdev/spark](https://github.com/sparkjsdev/spark) - :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js. `MIT` · JavaScript/TypeScript · ★4k · 2026-12
 - [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) - Slack Developer Kit for Python. `MIT` · Python · ★4k · 2026-12
+- [subframe7536/maple-font](https://github.com/subframe7536/maple-font) - Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆… `OFL-1.1` · Python · ★30.1k · 2026-11
 - [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) - The main repository for the development of the evolution game Thrive. `MIT` · C#/.NET · ★3.9k · 2026-12
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes. `Apache-2.0` · Python · ★3.9k · 2026-12
+- [camelot-dev/camelot](https://github.com/camelot-dev/camelot) - A Python library to extract tabular data from PDFs. `MIT` · Python · ★3.9k · 2026-11
 - [strelov1/freehire](https://github.com/strelov1/freehire) - Freehire: the open-source search engine for job seekers. `MIT` · Go · ★3.9k · 2026-12
 - [apple/swift-argument-parser](https://github.com/apple/swift-argument-parser) - Straightforward, type-safe argument parsing for Swift. `Apache-2.0` · Swift/iOS · ★3.8k · 2026-11
 - [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) - Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux. `MIT` · Rust · ★3.8k · 2026-12
+- [es3n1n/defendnot](https://github.com/es3n1n/defendnot) - An even funnier way to disable windows defender (through WSC api). `Apache-2.0` · C/C++ · ★3.8k · 2026-11
 - [panphora/overtype](https://github.com/panphora/overtype) - The markdown editor that's just a textarea https://overtype.dev. `MIT` · JavaScript/TypeScript · ★3.7k · 2026-11
 - [joernio/joern](https://github.com/joernio/joern) - Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc. `Apache-2.0` · Python · ★3.7k · 2026-12
+- [libarchive/libarchive](https://github.com/libarchive/libarchive) - Multi-format archive and compression library. `CC0-1.0` · C/C++ · ★3.7k · 2026-12
 - [ThePrimeagen/refactoring.nvim](https://github.com/ThePrimeagen/refactoring.nvim) - The Refactoring library based off the Refactoring book by Martin Fowler. `MIT` · Lua · ★3.7k · 2026-11
 - [rio-labs/rio](https://github.com/rio-labs/rio) - WebApps in pure Python. No JavaScript, HTML and CSS needed. `Apache-2.0` · Python · ★3.7k · 2026-12
+- [OpenXRay/xray-16](https://github.com/OpenXRay/xray-16) - Improved version of the X-Ray Engine, the game engine used in the world-famous S.T.A.L.K.E.R. game series by GSC Game World. Join OpenXRay! ;). `MIT` · C/C++ · ★3.6k · 2026-11
 - [commaai/opendbc](https://github.com/commaai/opendbc) - A Python API for your car. `MIT` · Python · ★3.6k · 2026-12
 - [mitchellh/libxev](https://github.com/mitchellh/libxev) - Libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (iouring… `MIT` · Zig · ★3.6k · 2026-10
+- [modoboa/modoboa](https://github.com/modoboa/modoboa) - Mail hosting made simple. `ISC` · Python · ★3.5k · 2026-12
 - [antithesishq/bombadil](https://github.com/antithesishq/bombadil) - Property-based testing for web and terminal UIs, autonomously exploring and validating correctness properties, finding harder bugs earlier. `MIT` · Rust · ★3.5k · 2026-12
 - [shopware/shopware](https://github.com/shopware/shopware) - Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions. `MIT` · PHP · ★3.5k · 2026-12
 - [Akryum/floating-vue](https://github.com/Akryum/floating-vue) - 💬 Easy tooltips, popovers, dropdown, menus... for Vue. `MIT` · JavaScript/TypeScript · ★3.5k · 2026-09
@@ -405,10 +436,12 @@
 - [haydenbleasel/ultracite](https://github.com/haydenbleasel/ultracite) - A highly opinionated, zero-configuration linter and formatter. `MIT` · JavaScript/TypeScript · ★3.4k · 2026-12
 - [meta/openzl](https://github.com/meta/openzl) - A novel take on lossless data compression. `BSD-3-Clause` · C/C++ · ★3.3k · 2026-12
 - [UE4SS-RE/RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) - Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for UE4/5 games. `MIT` · C/C++ · ★3.2k · 2026-12
+- [be5invis/Iosevka](https://github.com/be5invis/Iosevka) - Versatile typeface for code, from code. `OFL-1.1` · JavaScript/TypeScript · ★23.5k · 2026-12
 - [spf13/cobra](https://github.com/spf13/cobra) - A Commander for modern Go CLI interactions. `Apache-2.0` · Go · ★45k · 2026-07
 - [remorses/gpuix](https://github.com/remorses/gpuix) - Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js. `Apache-2.0` · Rust · ★3k · 2026-11
 - [littledivy/mimic](https://github.com/littledivy/mimic) - Intercept any app, then call it from Python like a library. `MIT` · Python · ★3k · 2026-11
 - [codse/animata](https://github.com/codse/animata) - Bring your site to life with easy to use animation & interaction code. Copy. Paste. Animate. `MIT` · JavaScript/TypeScript/Next.js · ★3k · 2026-12
+- [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets. `Apache-2.0` · C/C++ · ★3k · 2026-12
 - [bepu/bepuphysics2](https://github.com/bepu/bepuphysics2) - Pure C# 3D real time physics simulation library, now with a higher version number. `Apache-2.0` · C#/.NET · ★3k · 2026-10
 - [oracle/graal](https://github.com/oracle/graal) - GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀. `LGPL-2.1` · Java · ★21.8k · 2026-12
 - [http4k/http4k](https://github.com/http4k/http4k) - The Functional toolkit for Kotlin HTTP applications. http4k provides a simple and uniform way to serve, consume, and test HTTP services. `Apache-2.0` · Kotlin/Android/Gradle · ★2.8k · 2026-12
@@ -419,13 +452,18 @@
 - [skfolio/skfolio](https://github.com/skfolio/skfolio) - Python library for portfolio optimization and risk models, built on scikit-learn. `BSD-3-Clause` · Python · ★2.7k · 2026-12
 - [apify/fingerprint-suite](https://github.com/apify/fingerprint-suite) - Browser fingerprinting tools for anonymizing your scrapers. Developed by Apify. `Apache-2.0` · JavaScript/TypeScript · ★2.7k · 2026-12
 - [ellisonleao/gruvbox.nvim](https://github.com/ellisonleao/gruvbox.nvim) - Lua port of the most famous vim colorscheme. `MIT` · Lua · ★2.6k · 2026-11
+- [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL) - A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, with the low-level libraries around them… `MIT` · C#/.NET · ★2.6k · 2026-11
 - [AndrewPrifer/liquid-dom](https://github.com/AndrewPrifer/liquid-dom) - Liquid Glass for the Web. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-09
 - [neurocyte/flow](https://github.com/neurocyte/flow) - Flow Control: a programmer's text editor. `MIT` · Zig · ★2.6k · 2026-12
+- [microsoft/TypeScript-Website](https://github.com/microsoft/TypeScript-Website) - The Website and web infrastructure for learning TypeScript. `CC-BY-4.0` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [antonmedv/textarea](https://github.com/antonmedv/textarea) - A minimalist text editor that lives in URL. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-10
 - [Taiizor/ReaLTaiizor](https://github.com/Taiizor/ReaLTaiizor) - ReaLTaiizor is a .NET WinForms control library that offers a wide range of components and is user-friendly and design-focused. `MIT` · C#/.NET · ★2.4k · 2026-11
+- [nodenv/nodenv](https://github.com/nodenv/nodenv) - Manage your app's Node.js environment. `MIT` · Shell · ★2.4k · 2026-12
+- [stevearc/aerial.nvim](https://github.com/stevearc/aerial.nvim) - A code outline window for skimming and quick navigation. `MIT` · Lua · ★2.4k · 2026-12
 - [neurosnap/zmx](https://github.com/neurosnap/zmx) - Session attach/detach for the terminal. `MIT` · Zig · ★2.3k · 2026-12
 - [dart-frog-dev/dart_frog](https://github.com/dart-frog-dev/dart_frog) - A fast, minimalistic backend framework for Dart 🎯. `MIT` · Dart/Flutter/Flutter · ★2.3k · 2026-12
 - [huseyinbabal/taws](https://github.com/huseyinbabal/taws) - Terminal UI for AWS (taws) - A terminal-based AWS resource viewer and manager. `MIT` · Rust · ★2.3k · 2026-11
+- [obsidian-nvim/obsidian.nvim](https://github.com/obsidian-nvim/obsidian.nvim) - A community fork of epwalsh/obsidian.nvim, neovim plugin for Obsidian vaults. `Apache-2.0` · Lua · ★2.3k · 2026-12
 - [agiledragon/gomonkey](https://github.com/agiledragon/gomonkey) - Gomonkey is a library to make monkey patching in unit tests easy. `MIT` · Go · ★2.3k · 2026-11
 - [steipete/RepoBar](https://github.com/steipete/RepoBar) - Show status of GitHub Repos right in your menu bar and terminal: CI, Issues, Pull Requests, Latest Release. `MIT` · Swift/iOS · ★2.2k · 2026-12
 - [lusingander/serie](https://github.com/lusingander/serie) - A rich git commit graph in your terminal, like magic 📚. `MIT` · Rust · ★2.2k · 2026-11
@@ -435,6 +473,8 @@
 - [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) - Zoekt is a text search engine intended for use with source code. `Apache-2.0` · Go · ★2.1k · 2026-12
 - [ikatson/rqbit](https://github.com/ikatson/rqbit) - A bittorrent client in Rust. `Apache-2.0` · Rust · ★2k · 2026-11
 - [nkzw-tech/athena-crisis](https://github.com/nkzw-tech/athena-crisis) - Athena Crisis is a modern-retro turn-based tactical strategy game. Athena Crisis is open core technology. `MIT` · JavaScript/TypeScript · ★2k · 2026-09
+- [nubskr/walrus](https://github.com/nubskr/walrus) - 🦭 Distributed log streaming engine built from first principles. `MIT` · Rust · ★1.9k · 2026-10
+- [qcad/qcad](https://github.com/qcad/qcad) - QCAD - The Open Source 2D CAD. QCAD is a cross-platform CAD solution for Windows, macOS and Linux. It supports the DXF format and optionally the DWG format (… `CC-BY` · C/C++ · ★1.9k · 2026-12
 - [MadAppGang/dingo](https://github.com/MadAppGang/dingo) - A meta-language for Go that adds Result types, error propagation (?), and pattern matching while maintaining 100% Go ecosystem compatibility. `Apache-2.0` · Go · ★1.9k · 2026-09
 - [destel/rill](https://github.com/destel/rill) - Go toolkit for clean, composable, channel-based concurrency. `MIT` · Go · ★1.9k · 2026-09
 - [microsoft/MarS](https://github.com/microsoft/MarS) - MarS: a Financial Market Simulation Engine Powered by Generative Foundation Model. `MIT` · Python · ★1.9k · 2026-09
@@ -451,15 +491,17 @@
 - [unhappychoice/gittype](https://github.com/unhappychoice/gittype) - A CLI code-typing game that turns your source code into typing challenges. `MIT` · Rust · ★1.7k · 2026-12
 - [esm-dev/modern-monaco](https://github.com/esm-dev/modern-monaco) - A modern version of Monaco Editor. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-11
 - [ccbrown/iocraft](https://github.com/ccbrown/iocraft) - A Rust crate for beautiful, artisanally crafted CLIs, TUIs, and text-based IO. `Apache-2.0` · Rust · ★1.6k · 2026-12
-- [alielsokary/CaskHub](https://github.com/alielsokary/CaskHub) - Native GUI for Homebrew Casks. `MIT` · Swift/iOS · ★1.5k · 2026-12
+- [intel/intel-one-mono](https://github.com/intel/intel-one-mono) - Intel One Mono font repository. `OFL-1.1` · Non précisé · ★11.5k · 2026-11
 - [rsyncOSX/RsyncUI](https://github.com/rsyncOSX/RsyncUI) - A SwiftUI based macOS GUI for rsync. `MIT` · Swift/iOS · ★1.5k · 2026-12
 - [NHAS/reverse_ssh](https://github.com/NHAS/reverse_ssh) - SSH based reverse shell. `BSD-3-Clause` · Go · ★1.5k · 2026-11
 - [folke/lazy.nvim](https://github.com/folke/lazy.nvim) - 💤 A modern plugin manager for Neovim. `Apache-2.0` · Lua · ★21.9k · 2026-06
+- [intel/compute-runtime](https://github.com/intel/compute-runtime) - Intel® Graphics Compute Runtime for oneAPI Level Zero and OpenCL™ Driver. `MIT` · C/C++ · ★1.5k · 2026-12
 - [se2p/pynguin](https://github.com/se2p/pynguin) - The PYthoN General UnIt Test geNerator is a test-generation tool for Python. `MIT` · Python · ★1.4k · 2026-12
 - [rexglue/rexglue-sdk](https://github.com/rexglue/rexglue-sdk) - ReXGlue converts Xbox 360 PowerPC code into portable C++ that runs natively on modern platforms. `BSD-3-Clause` · C/C++ · ★1.4k · 2026-12
 - [cemu-project/Cemu](https://github.com/cemu-project/Cemu) - This is the code repository of Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. `MPL-2.0` · C/C++ · ★10.3k · 2026-12
 - [HunterPie/HunterPie](https://github.com/HunterPie/HunterPie) - A clean, modern and robust overlay for Monster Hunter games. `Apache-2.0` · C#/.NET · ★1.3k · 2026-12
 - [everydaythingssoftware/citadel](https://github.com/everydaythingssoftware/citadel) - Manage your ebook library without frustrations. Calibre compatible. `MIT` · Rust/Bun · ★1.3k · 2026-12
+- [moonshine-software/moonshine](https://github.com/moonshine-software/moonshine) - Laravel Admin panel and more. Simple for beginners and powerful for experts. Using Blade, Alpine.js and Tailwind CSS. `MIT` · PHP · ★1.3k · 2026-11
 - [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) - CircuitVerse Primary Code Base. `MIT` · JavaScript/TypeScript/Rails · ★1.3k · 2026-12
 - [gbprod/yanky.nvim](https://github.com/gbprod/yanky.nvim) - Improved Yank and Put functionalities for Neovim. `WTFPL` · Lua · ★1.3k · 2026-11
 - [hikerpig/pintora](https://github.com/hikerpig/pintora) - An extensible text-to-diagrams library that works in both browser and node.js. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-12
@@ -478,6 +520,7 @@
 - [gustavosett/Windows-11-Clipboard-History-For-Linux](https://github.com/gustavosett/Windows-11-Clipboard-History-For-Linux) - A beautiful, Windows 11-style Clipboard History Manager for Linux 💅. `MIT` · Rust · ★1k · 2026-11
 - [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) - Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞. `MIT` · Python · ★15k · 2026-08
 - [homeport/termshot](https://github.com/homeport/termshot) - Creates screenshots based on terminal command output. `MIT` · Go · ★990 · 2026-09
+- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 3,645 GLB models and 38 themed kits, CC BY 4.0. The public index of polyfork.dev. `CC-BY` · Non précisé · ★969 · 2026-12
 - [armel/uv-k1-k5v3-firmware-custom](https://github.com/armel/uv-k1-k5v3-firmware-custom) - This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel. `Apache-2.0` · C/C++ · ★938 · 2026-12
 - [nexe/nexe](https://github.com/nexe/nexe) - 🎉 create a single executable out of your node.js apps. `MIT` · JavaScript/TypeScript · ★13.6k · 2026-03
 - [panglesd/slipshow](https://github.com/panglesd/slipshow) - An engine for displaying slips, the next-gen version of slides. `ISC` · Non précisé · ★901 · 2026-12
@@ -489,21 +532,26 @@
 - [Tongyi-MAI/Z-Image](https://github.com/Tongyi-MAI/Z-Image) - The open-source engine to generate images from text descriptions. `Apache-2.0` · Python · ★12.2k · 2026-02
 - [umputun/agterm](https://github.com/umputun/agterm) - A genuinely good terminal. `MIT` · Swift/iOS · ★796 · 2026-12
 - [mozilla/readability](https://github.com/mozilla/readability) - A standalone version of the readability lib. `Apache-2.0` · JavaScript/TypeScript · ★11.6k · 2026-08
+- [jonathanpeppers/dotnes](https://github.com/jonathanpeppers/dotnes) - .NET for the NES game console. `MIT` · C#/.NET · ★780 · 2026-12
 - [nunomaduro/pokio](https://github.com/nunomaduro/pokio) - Pokio is a dead simple Asynchronous API for PHP that just works. `MIT` · PHP · ★767 · 2026-11
 - [zenn-dev/zenn-editor](https://github.com/zenn-dev/zenn-editor) - Convert markdown to html in Zenn format. `MIT` · JavaScript/TypeScript · ★746 · 2026-12
 - [karl-zylinski/karl2d](https://github.com/karl-zylinski/karl2d) - Odin 2D game library. Beginner friendly and easy to modify. `Zlib` · Non précisé · ★736 · 2026-12
+- [peters/horizon](https://github.com/peters/horizon) - GPU-accelerated terminal board that puts all your sessions on an infinite canvas. `MIT` · Rust · ★726 · 2026-12
 - [lalinsky/zio](https://github.com/lalinsky/zio) - Async I/O framework for Zig. `MIT` · Zig · ★714 · 2026-12
 - [sharkdp/hexyl](https://github.com/sharkdp/hexyl) - A command-line hex viewer. `Apache-2.0` · Rust · ★10.4k · 2026-04
 - [duanebester/gooey](https://github.com/duanebester/gooey) - Gooey is a hybrid immediate/retained mode UI framework designed for building fast, GPU-rendered applications on macOS/Metal, WebAssembly/WebGPU, and Wayland/… `MIT` · Zig · ★707 · 2026-12
+- [amber-lang/amber](https://github.com/amber-lang/amber) - 💎 Amber the programming language compiled to Bash/Ksh/Zsh. `LGPL-3.0` · Rust · ★5.2k · 2026-12
 - [SpartanJ/eepp](https://github.com/SpartanJ/eepp) - Eepp is an open source, cross-platform C++ GUI framework for building desktop applications, tools, and rich graphical interfaces. `MIT` · C/C++ · ★688 · 2026-12
 - [MikaylaFischler/cc-mek-scada](https://github.com/MikaylaFischler/cc-mek-scada) - Configurable ComputerCraft SCADA system for multi-reactor control of Mekanism fission reactors with a GUI, automatic safety features, waste processing contro… `MIT` · Lua · ★665 · 2026-11
 - [scarletkc/colab-playground](https://github.com/scarletkc/colab-playground) - A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins. `MIT` · Rust · ★661 · 2026-12
 - [DaveGreen-Games/ShapeEngine](https://github.com/DaveGreen-Games/ShapeEngine) - My custom made engine based on the great Raylib Framework. Main focus is being performant and only using draw functions instead of textures. `MIT` · C#/.NET · ★633 · 2026-11
 - [CityPulso/PulsoIcon-Package](https://github.com/CityPulso/PulsoIcon-Package) - Animated React icons, every Lucide icon plus extra icons and brand logos, each with its own hand-written motion. Drop-in replacement for lucide-react, built… `ISC` · JavaScript/TypeScript · ★629 · 2026-12
+- [Fabric-Project/Fabric](https://github.com/Fabric-Project/Fabric) - Node Creative Coding / 3D / Image Processing tool inspired by Quartz Composer. `BSD-3-Clause` · Swift/iOS · ★615 · 2026-12
 - [pa11y/pa11y](https://github.com/pa11y/pa11y) - Pa11y is your automated accessibility testing pal. `LGPL-3.0` · JavaScript/TypeScript · ★4.6k · 2026-11
 - [amanthanvi/noctty](https://github.com/amanthanvi/noctty) - A fast, native terminal for Windows. Formerly winghostty. `MIT` · Zig · ★608 · 2026-12
 - [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) - Industry-standard navigation-mesh toolset for games. `Zlib` · C/C++ · ★8.4k · 2026-02
 - [natecraddock/ziglua](https://github.com/natecraddock/ziglua) - Zig bindings for the Lua C API. `MIT` · Zig · ★554 · 2026-11
+- [hotheadhacker/no-as-a-service](https://github.com/hotheadhacker/no-as-a-service) - No-as-a-Service (NaaS) is a simple API that returns a random rejection reason. Use it when you need a realistic excuse, a fun “no,” or want to simulate being… `MIT` · JavaScript/TypeScript · ★8k · 2026-05
 - [simoarpe/ziggity](https://github.com/simoarpe/ziggity) - Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. `MIT` · Zig · ★525 · 2026-12
 - [0xGF/boneyard](https://github.com/0xGF/boneyard) - Auto generated skeleton loading framework. `MIT` · JavaScript/TypeScript · ★7.6k · 2026-08
 - [sottlmarek/DevSecOps](https://github.com/sottlmarek/DevSecOps) - Ultimate DevSecOps library. `MIT` · Non précisé · ★7k · 2026-08
@@ -521,7 +569,7 @@
 - [git/git](https://github.com/git/git) - Git is a fast, scalable, distributed revision control system with an unusually rich command set that provides both high-level operations and full access to i… `GPL-2.0` · C/C++ · ★64.6k · 2026-11
 - [antirez/linenoise](https://github.com/antirez/linenoise) - A small self-contained alternative to readline and libedit. `BSD-2-Clause` · C/C++ · ★4.4k · 2026-05
 - [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) - Official electron build of draw.io. `GPL-3.0` · JavaScript/TypeScript · ★64.3k · 2026-12
-- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) - Tool for automatic PS5 executables porting to Linux and Windows. `GPL-2.0` · C/C++ · ★63.7k · 2026-12
+- [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) - Open-source tool that automatically ports executables to Linux and Windows, with a browser-based converter that keeps files entirely on your device. `GPL-2.0` · C/C++ · ★63.7k · 2026-12
 - [WerWolv/ImHex](https://github.com/WerWolv/ImHex) - A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. `GPL-2.0` · C/C++ · ★56.2k · 2026-12
 - [bgreenwell/doxx](https://github.com/bgreenwell/doxx) - Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office required! `MIT` · Rust · ★3.8k · 2026-08
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) - Open source c++ skeletal animation library and toolset. `MIT` · C/C++ · ★3.2k · 2026-08
@@ -531,35 +579,47 @@
 - [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) - ShadPS4 is an early PlayStation 4 emulator for Windows, Linux and macOS written in C++. `GPL-2.0` · C/C++ · ★34.5k · 2026-12
 - [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) - 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。. `GPL-3.0` · Non précisé · ★29.6k · 2026-12
 - [ChimeraOS/chimeraos](https://github.com/ChimeraOS/chimeraos) - A Steam Big Picture based couch gaming OS. `MIT` · Shell · ★2k · 2026-08
-- [openwrt/openwrt](https://github.com/openwrt/openwrt) - This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to acc… `GPL-2.0` · C/C++ · ★29.5k · 2026-12
 - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. `GPL-3.0` · Lua · ★28.6k · 2026-10
 - [jchanvfx/NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt) - A node graph UI framework written in python using Qt. `MIT` · Python · ★1.8k · 2026-03
 - [alexmojaki/birdseye](https://github.com/alexmojaki/birdseye) - Graphical Python debugger which lets you easily view the values of all evaluated expressions. `MIT` · JavaScript/TypeScript · ★1.8k · 2026-01
 - [adriengivry/orhi](https://github.com/adriengivry/orhi) - Cross-Platform Interface for Modern Graphics APIs (Vulkan, DirectX 12, Metal). `MIT` · C/C++ · ★116 · 2026-11
+- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono is a monospace family for code and terminals. `OFL-1.1` · JavaScript/TypeScript · ★865 · 2026-12
 - [gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq) - GitLab CE Mirror  Please open new issues in our issue tracker on GitLab.com. `CC-BY-SA` · Ruby/Rails · ★24.6k · 2026-10
+- [W4G1/multithreading](https://github.com/W4G1/multithreading) - The missing standard library for multithreading in JavaScript (Works in the browser, Node.js, Deno, Bun). `MIT` · JavaScript/TypeScript · ★1.6k · 2026-03
 - [shreyasmene06/pyrehearse](https://github.com/shreyasmene06/pyrehearse) - Test your Python upgrade before you ship it. Rehearse dependency and test migrations across Python versions. `MIT` · Python · ★106 · 2026-12
+- [mattmezza/vue-beautiful-chat](https://github.com/mattmezza/vue-beautiful-chat) - A simple and beautiful Vue chat component backend agnostic, fully customisable and extendable. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-01
 - [lakshaybhushan/vecto3d](https://github.com/lakshaybhushan/vecto3d) - A super simple tool to convert your SVG's to 3D models. `MIT` · JavaScript/TypeScript/Next.js · ★1.5k · 2026-08
+- [mrinfinidy/qrcode-pretty](https://github.com/mrinfinidy/qrcode-pretty) - Generate pretty QR codes right from your terminal. `MIT` · Python · ★98 · 2026-11
 - [RPCS3/rpcs3](https://github.com/RPCS3/rpcs3) - PlayStation 3 emulator and debugger. `GPL-2.0` · C/C++ · ★20.6k · 2026-12
+- [buyukakyuz/install-nothing](https://github.com/buyukakyuz/install-nothing) - A terminal application that simulates installing things but doesn't actually install anything. `MIT` · Rust · ★1.4k · 2026-09
 - [antonmedv/gitmal](https://github.com/antonmedv/gitmal) - A static page generator for repos. `MIT` · Go · ★1.3k · 2026-07
 - [malxau/yori](https://github.com/malxau/yori) - Yori is a CMD replacement shell that supports backquotes, job control, and improves tab completion, file matching, aliases, command history, and more. `MIT` · C/C++ · ★1.3k · 2026-08
 - [bobbyiliev/101-linux-commands](https://github.com/bobbyiliev/101-linux-commands) - 101 Linux commands Open-source eBook and CLI tool. `MIT` · JavaScript/TypeScript · ★1.2k · 2026-03
+- [ranger/ranger](https://github.com/ranger/ranger) - Open-source console file manager with VI key bindings and a minimalistic curses interface, built to browse and manage files entirely from the terminal. `GPL-3.0` · Python · ★17.5k · 2026-11
 - [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers. `GPL-2.0` · C#/.NET · ★16.5k · 2026-12
+- [bubblelabai/BubbleLab](https://github.com/bubblelabai/BubbleLab) - Open-core workflow engine powering Bubble Lab — and fully runnable, hostable, and extensible on its own. `Apache-2.0` · JavaScript/TypeScript · ★1.1k · 2026-04
 - [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext) - A cross-platform, reimplementation of Notepad++. `GPL-3.0` · C/C++ · ★14.9k · 2026-11
+- [peter-kish/gloot](https://github.com/peter-kish/gloot) - A universal inventory system for the Godot game engine. `MIT` · Non précisé · ★998 · 2026-07
 - [ck-zhang/reddix](https://github.com/ck-zhang/reddix) - Reddix – Reddit, refined for the terminal. `MIT` · Rust · ★974 · 2025-12
 - [pystardust/ani-cli](https://github.com/pystardust/ani-cli) - A cli tool to browse and play anime. `GPL-3.0` · Shell · ★14.2k · 2026-12
 - [luanti-org/luanti](https://github.com/luanti-org/luanti) - Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation. `CC-BY-SA` · C/C++ · ★13.9k · 2026-12
 - [slab/quill](https://github.com/slab/quill) - Quill is a modern WYSIWYG editor built for compatibility and extensibility. `BSD-3-Clause` · JavaScript/TypeScript · ★47.4k · 2025-07
-- [KDE/krita](https://github.com/KDE/krita) - Krita is a free and open source cross-platform application that offers an end-to-end solution for creating digital art files from scratch built on the KDE an… `GPL-3.0` · C/C++ · ★10.9k · 2026-12
+- [expressobits/inventory-system](https://github.com/expressobits/inventory-system) - Modular inventory system for godot 4 with nodes, compatible with multiplayer, separate logic from the UI, Using items as separate resources. `MIT` · C/C++ · ★745 · 2026-02
 - [zortos293/Lichii](https://github.com/zortos293/Lichii) - VERY experimental Nintendo Switch 2 emulator. `GPL-3.0` · C/C++ · ★10.7k · 2026-12
 - [francescopace/espectre](https://github.com/francescopace/espectre) - Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and co… `GPL-3.0` · Python · ★9.9k · 2026-12
+- [sinelaw/fresh](https://github.com/sinelaw/fresh) - Terminal based IDE & text editor: easy, powerful and fast. `GPL-3.0` · Rust · ★9.7k · 2026-12
+- [josephmachado/beginner_de_project](https://github.com/josephmachado/beginner_de_project) - Beginner data engineering project - batch edition. `MIT` · JavaScript/TypeScript · ★622 · 2026-04
 - [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) - AssetRipper is a powerful tool for analyzing Unity game files. `GPL-3.0` · C#/.NET · ★9.1k · 2026-12
 - [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite) - Animated sprite editor & pixel art tool -- Fork of the last GPLv2 commit of Aseprite. `GPL-2.0` · C/C++ · ★8.9k · 2026-11
 - [azahar-emu/azahar](https://github.com/azahar-emu/azahar) - An open-source 3DS emulator project based on Citra. `GPL-3.0` · C/C++ · ★8.9k · 2026-12
 - [ahmadawais/ramadan-cli](https://github.com/ahmadawais/ramadan-cli) - CLI to check Sehar and Iftar times in Ramadan anywhere in the world. `MIT` · JavaScript/TypeScript · ★602 · 2026-06
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal. `AGPL-3.0` · Rust · ★66.2k · 2026-12
+- [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) - A file explorer tree for neovim written in lua. `GPL-3.0` · Lua · ★8.7k · 2026-12
+- [gitextensions/gitextensions](https://github.com/gitextensions/gitextensions) - Git Extensions is a standalone UI tool for managing git repositories. It also integrates with Windows Explorer and Microsoft Visual Studio (2015/2017/2019). `GPL-3.0` · C#/.NET · ★8.6k · 2026-12
 - [beeradmoore/dlss-swapper](https://github.com/beeradmoore/dlss-swapper) - DLSS Swapper is a tool that gives you the ability to download, manage, and swap DLSS, FSR, and XeSS dlls allowing you to upgrade or downgrade upscaler versio… `GPL-3.0` · C#/.NET · ★8.2k · 2026-11
 - [Zelda64Recomp/Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) - Zelda 64: Recompiled is a project that uses N64: Recompiled to statically recompile Majora's Mask (and soon Ocarina of Time) into a native port with many new… `GPL-3.0` · C/C++ · ★7.8k · 2026-09
-- [aleksey-hoffman/sigma-file-manager](https://github.com/aleksey-hoffman/sigma-file-manager) - "Sigma File Manager" is a free, open-source, quickly evolving, modern file manager (explorer / browser) app for Windows and Linux. `GPL-3.0` · JavaScript/TypeScript · ★7.1k · 2026-12
+- [veloren/veloren](https://github.com/veloren/veloren) - Open-source multiplayer voxel RPG inspired by Cube World, Breath of the Wild, Minecraft, and Dwarf Fortress with exploration, combat, and community-driven de… `GPL-3.0` · Rust · ★7.7k · 2026-12
+- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) - ✅ The Node.js best practices list (July 2026). `CC-BY-SA-4.0` · JavaScript/TypeScript · ★105.8k · 2026-06
 - [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) - An experimental Switch 2 Emulator built for Windows, Linux and MacOS. `GPL-3.0` · C/C++ · ★6.4k · 2026-12
 - [paniclock/paniclock](https://github.com/paniclock/paniclock) - Instantly disable Touch ID and lock your Mac with one click or keyboard shortcut. `MIT` · Swift/iOS · ★433 · 2026-06
 - [Vita3K/Vita3K](https://github.com/Vita3K/Vita3K) - Experimental PlayStation Vita emulator. `GPL-2.0` · C/C++ · ★6k · 2026-12
@@ -575,8 +635,8 @@
 - [ran-j/PS2Recomp](https://github.com/ran-j/PS2Recomp) - PS2Recomp: PlayStation 2 Static Recompiler (Experimental). `GPL-3.0` · C/C++ · ★4k · 2026-11
 - [PixelGuys/Cubyz](https://github.com/PixelGuys/Cubyz) - Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. `GPL-3.0` · Zig · ★3.8k · 2026-12
 - [readest/readest](https://github.com/readest/readest) - Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface… `AGPL-3.0` · JavaScript/TypeScript · ★27k · 2026-12
-- [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡. `GPL-3.0` · Swift/iOS · ★3.6k · 2026-10
 - [responsively-org/responsively-app](https://github.com/responsively-org/responsively-app) - A modified web browser that helps in responsive web development. A web developer's must have dev-tool. `AGPL-3.0` · JavaScript/TypeScript · ★25.6k · 2026-11
+- [JHDev2006/Super-Mario-Bros.-Remastered-Public](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public) - A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom l… `GPL-3.0` · Non précisé · ★3.4k · 2026-11
 - [DmNote-App/DmNote](https://github.com/DmNote-App/DmNote) - Make it yours. A customizable key viewer for DJMAX RESPECT V and any game. `GPL-3.0` · JavaScript/TypeScript · ★3.3k · 2026-12
 - [openrocket/openrocket](https://github.com/openrocket/openrocket) - OpenRocket is a free, fully featured model rocket simulator that allows you to design and simulate your rockets before actually building and flying them. `GPL-3.0` · Java/Gradle · ★3.3k · 2026-12
 - [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) - A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives. `GPL-3.0` · Python · ★3.2k · 2026-12
@@ -593,6 +653,7 @@
 - [linux-nvme/nvme-cli](https://github.com/linux-nvme/nvme-cli) - NVMe management command line interface. `GPL-2.0` · C/C++ · ★1.9k · 2026-12
 - [fluidd-core/fluidd](https://github.com/fluidd-core/fluidd) - Fluidd, the klipper UI. `GPL-3.0` · JavaScript/TypeScript · ★1.9k · 2026-12
 - [folke/trouble.nvim](https://github.com/folke/trouble.nvim) - 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing. `Apache-2.0` · Lua · ★7k · 2025-10
+- [stas00/the-art-of-debugging](https://github.com/stas00/the-art-of-debugging) - The Art of Debugging Open Book. `CC-BY-SA-4.0` · Python · ★1.7k · 2026-11
 - [pacstall/pacstall](https://github.com/pacstall/pacstall) - An AUR-inspired package manager for Ubuntu. `GPL-3.0` · Shell · ★1.7k · 2026-12
 - [deltachat/deltachat-desktop](https://github.com/deltachat/deltachat-desktop) - Decentralized private messenger with chat-shared tools and games for Desktop. `GPL-3.0` · JavaScript/TypeScript · ★1.7k · 2026-12
 - [WeakAuras/WeakAuras2](https://github.com/WeakAuras/WeakAuras2) - World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen. `GPL-2.0` · Lua · ★1.5k · 2026-11
@@ -607,6 +668,7 @@
 - [srizzon/git-city](https://github.com/srizzon/git-city) - Your GitHub profile as a 3D pixel art building in an interactive city. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★6k · 2026-12
 - [pagefaultgames/pokerogue](https://github.com/pagefaultgames/pokerogue) - A browser based Pokémon fangame heavily inspired by the roguelite genre. `AGPL-3.0` · JavaScript/TypeScript · ★6k · 2026-12
 - [mikekazakov/nimble-commander](https://github.com/mikekazakov/nimble-commander) - Nimble Commander - dual-pane file manager for Mac. `GPL-3.0` · C/C++ · ★778 · 2026-11
+- [Jagalite/superseedr](https://github.com/Jagalite/superseedr) - A BitTorrent Client in your Terminal. `GPL-3.0` · Rust · ★688 · 2026-11
 - [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Where one person's software lives. `AGPL-3.0` · Rust · ★4.9k · 2026-12
 - [Stan-breaks/ytsurf](https://github.com/Stan-breaks/ytsurf) - YouTube in your terminal. Clean and distraction-free. `GPL-3.0` · Shell · ★620 · 2026-10
 - [MinhasKamal/DownGit](https://github.com/MinhasKamal/DownGit) - Create GitHub Resource Download Link. `MIT` · JavaScript/TypeScript · ★2.3k · 2025-10
@@ -614,60 +676,53 @@
 - [hyprismteam/Hyprism](https://github.com/hyprismteam/Hyprism) - Open-source, unofficial, cross-platform Hytale launcher with isolated instances, mod discovery, and profile management. `GPL-3.0` · C#/.NET · ★556 · 2026-10
 - [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) - Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with… `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★4k · 2026-12
 - [zee-editor/zee](https://github.com/zee-editor/zee) - A modern text editor for the terminal written in Rust. `Apache-2.0` · Rust · ★1.8k · 2025-02
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) - :books: Freely available programming books. `CC-BY-4.0` · Python · ★403.2k · 2026-12
+- [sunjw/fhash](https://github.com/sunjw/fhash) - FHash - an open source files hash calculator for Windows and macOS. `GPL-2.0` · C/C++ · ★466 · 2026-12
 - [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) - Vue-element-admin is a production-ready front-end solution for admin interfaces. It is based on vue and uses the UI Toolkit element-ui. `MIT` · JavaScript/TypeScript · ★90.1k · 2024-10
 - [nix-community/nixos-cli](https://github.com/nix-community/nixos-cli) - A unified NixOS tooling replacement for nixos- utilities maintainers=@water-sucks,@Sporif. `GPL-3.0` · Go · ★399 · 2026-11
 - [Homebrew/BrewUI](https://github.com/Homebrew/BrewUI) - Homebrew's official macOS GUI: making package management approachable for users who prefer graphical interfaces over Terminal, while maintaining complete tra… `AGPL-3.0` · Swift/iOS · ★2.9k · 2026-12
-- [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. `NOASSERTION` · JavaScript/TypeScript/Bun · ★77.1k · 2026-10
 - [dessant/search-by-image](https://github.com/dessant/search-by-image) - Browser extension for reverse image search, available for Chrome, Edge and Safari. `GPL-3.0` · JavaScript/TypeScript · ★3.9k · 2026-06
 - [eza-community/eza](https://github.com/eza-community/eza) - A modern alternative to ls. `EUPL-1.2` · Rust · ★24.3k · 2026-08
 - [No-Chicken/OV-Watch](https://github.com/No-Chicken/OV-Watch) - A powerful Smart Watch based on STM32, FreeRTOS, LVGL. `GPL-3.0` · C/C++ · ★2.6k · 2026-05
-- [facefusion/facefusion](https://github.com/facefusion/facefusion) - Industry leading face manipulation platform. `NOASSERTION` · Python · ★30.9k · 2026-12
-- [subframe7536/maple-font](https://github.com/subframe7536/maple-font) - Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆… `OFL-1.1` · Python · ★30.1k · 2026-11
 - [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Interactively find and recover deleted or :pointright: overwritten :pointleft: files from your terminal. `GPL-3.0` · Python · ★1.8k · 2026-08
-- [radareorg/radare2](https://github.com/radareorg/radare2) - UNIX-like reverse engineering framework and command-line toolset. `NOASSERTION` · C/C++ · ★25.6k · 2026-12
-- [be5invis/Iosevka](https://github.com/be5invis/Iosevka) - Versatile typeface for code, from code. `OFL-1.1` · JavaScript/TypeScript · ★23.5k · 2026-12
+- [civicrm/civicrm-core](https://github.com/civicrm/civicrm-core) - CiviCRM (Core Application and Framework). `AGPL-3.0` · PHP · ★800 · 2026-12
+- [zornade/visura-api](https://github.com/zornade/visura-api) - Servizio API per l'estrazione automatizzata di dati catastali dal portale SISTER. `AGPL-3.0` · Python · ★683 · 2026-12
 - [mmulet/term.everything](https://github.com/mmulet/term.everything) - Run any GUI app in the terminal❗. `AGPL-3.0` · Go · ★8.1k · 2026-03
 - [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy) - The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind. `MIT` · JavaScript/TypeScript · ★15.5k · 2024-09
-- [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) - A tiling window manager for Windows 🍉. `NOASSERTION` · Rust · ★15.4k · 2026-11
 - [BeamMP/BeamMP](https://github.com/BeamMP/BeamMP) - Bringing multiplayer to BeamNG.drive. `AGPL-3.0` · Lua · ★535 · 2026-12
 - [SableClient/Sable-Legacy](https://github.com/SableClient/Sable-Legacy) - A never stable Matrix client.  Sable v2 lives on at git.sable.moe. `AGPL-3.0` · JavaScript/TypeScript · ★521 · 2026-12
 - [SeaEpoch/MouseClick](https://github.com/SeaEpoch/MouseClick) - 🖱️ MouseClick 🖱️ 是一款功能强大的鼠标连点器和管理工具，采用 Qt Widget 开发 ，具备跨平台兼容性 。软件界面美观 ，操作直观，支持鼠标行为模拟 💻，让用户在工作和游戏中实现高效自动化 🚀。提升你的数字生活体验，一切尽在掌控之中 🌟！. `GPL-3.0` · C/C++ · ★923 · 2026-09
-- [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast.  Free for developers. `NOASSERTION` · JavaScript/TypeScript · ★11.8k · 2026-12
-- [intel/intel-one-mono](https://github.com/intel/intel-one-mono) - Intel One Mono font repository. `OFL-1.1` · Non précisé · ★11.5k · 2026-11
-- [apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp) - Sharp Monocular View Synthesis in Less Than a Second. `NOASSERTION` · Python · ★9.4k · 2026-09
 - [akveo/eva-icons](https://github.com/akveo/eva-icons) - A pack of more than 480 beautifully crafted Open Source icons. SVG, Sketch, Web Font and Animations support. `MIT` · JavaScript/TypeScript · ★8.8k · 2023-03
-- [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) - A file explorer tree for neovim written in lua. `NOASSERTION` · Lua · ★8.7k · 2026-12
-- [gitextensions/gitextensions](https://github.com/gitextensions/gitextensions) - Git Extensions is a standalone UI tool for managing git repositories. It also integrates with Windows Explorer and Microsoft Visual Studio (2015/2017/2019). `NOASSERTION` · C#/.NET · ★8.6k · 2026-12
+- [replaysMike/Binner](https://github.com/replaysMike/Binner) - Open source parts inventory system for makers, electronics hobby, and professional engineers. `GPL-3.0` · C#/.NET · ★550 · 2026-04
 - [danterolle/tilf](https://github.com/danterolle/tilf) - Tilf (Tiny Elf) is a free, simple yet powerful pixel art editor built with PySide6. It’s designed for creating sprites, icons, and small 2D assets with essen… `GPL-3.0` · Python · ★480 · 2026-07
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - Master programming by recreating your favorite technologies from scratch. `sans licence` · Non précisé · ★567.5k · 2026-11
-- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) - ✅ The Node.js best practices list (July 2026). `CC-BY-SA-4.0` · JavaScript/TypeScript · ★105.8k · 2026-06
-- [zed-industries/zed](https://github.com/zed-industries/zed) - Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. `sans licence` · Rust · ★96.4k · 2026-12
+- [zed-industries/zed](https://github.com/zed-industries/zed) - High-performance, multiplayer code editor from the creators of Atom and Tree-sitter, built for speed and real-time collaborative coding. `sans licence` · Rust · ★96.4k · 2026-12
 - [GooseMod/OpenAsar](https://github.com/GooseMod/OpenAsar) - Open-source alternative of Discord desktop's app.asar. `AGPL-3.0` · JavaScript/TypeScript · ★3k · 2026-07
+- [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. `NOASSERTION` · JavaScript/TypeScript/Bun · ★77.1k · 2026-10
 - [bjesus/pipet](https://github.com/bjesus/pipet) - Swiss-army tool for scraping and extracting data from online assets, made for hackers. `MIT` · Go · ★4.8k · 2024-10
 - [qw3rtman/git-fire](https://github.com/qw3rtman/git-fire) - :fire: Save Your Code in an Emergency. `MIT` · Shell · ★4.5k · 2022-03
 - [sakofchit/system.css](https://github.com/sakofchit/system.css) - A design system for building retro Apple interfaces. `MIT` · JavaScript/TypeScript · ★3.9k · 2023-11
-- [epicweb-dev/advanced-react-patterns](https://github.com/epicweb-dev/advanced-react-patterns) - This is the latest advanced react patterns workshop. `NOASSERTION` · JavaScript/TypeScript · ★3.5k · 2026-12
 - [aseprite/aseprite](https://github.com/aseprite/aseprite) - Animated sprite editor & pixel art tool (Windows, macOS, Linux). `sans licence` · C/C++ · ★41.3k · 2026-12
-- [microsoft/TypeScript-Website](https://github.com/microsoft/TypeScript-Website) - The Website and web infrastructure for learning TypeScript. `CC-BY-4.0` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antig… `CC-BY-NC` · Rust · ★34.9k · 2026-12
 - [EphraimSiegfried/gachix](https://github.com/EphraimSiegfried/gachix) - A decentralized binary cache for Nix over Git. `GPL-3.0` · Rust · ★146 · 2026-03
-- [qcad/qcad](https://github.com/qcad/qcad) - QCAD - The Open Source 2D CAD. QCAD is a cross-platform CAD solution for Windows, macOS and Linux. It supports the DXF format and optionally the DWG format (… `CC-BY` · C/C++ · ★1.9k · 2026-12
+- [facefusion/facefusion](https://github.com/facefusion/facefusion) - Industry leading face manipulation platform. `NOASSERTION` · Python · ★30.9k · 2026-12
 - [dmester/jdenticon](https://github.com/dmester/jdenticon) - Javascript library for generating identicons. Running in the browser and on Node.js. `MIT` · JavaScript/TypeScript · ★1.8k · 2024-05
+- [radareorg/radare2](https://github.com/radareorg/radare2) - UNIX-like reverse engineering framework and command-line toolset. `NOASSERTION` · C/C++ · ★25.6k · 2026-12
 - [gitbutlerapp/gitbutler](https://github.com/gitbutlerapp/gitbutler) - The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte. `FSL-1.1` · Rust · ★22.1k · 2026-12
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI. `sans licence` · Rust · ★22k · 2026-12
 - [cursor/plugins](https://github.com/cursor/plugins) - Cursor's official plugin repo just went public, and it's already at 9.4k stars. `sans licence` · JavaScript/TypeScript · ★21.7k · 2026-12
+- [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) - A tiling window manager for Windows 🍉. `NOASSERTION` · Rust · ★15.4k · 2026-11
 - [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei) - Count your code, quickly. `sans licence` · Rust · ★15.2k · 2026-09
 - [maurosoria/dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner. `sans licence` · Python · ★15.1k · 2026-12
-- [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) - Free low-poly 3D models for three.js and the web: 3,645 GLB models and 38 themed kits, CC BY 4.0. The public index of polyfork.dev. `CC-BY` · Non précisé · ★969 · 2026-12
 - [epinna/weevely3](https://github.com/epinna/weevely3) - Weaponized web shell. `GPL-3.0` · Python · ★3.6k · 2025-10
-- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono is a monospace family for code and terminals. `OFL-1.1` · JavaScript/TypeScript · ★865 · 2026-12
+- [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast.  Free for developers. `NOASSERTION` · JavaScript/TypeScript · ★11.8k · 2026-12
 - [stenzek/duckstation](https://github.com/stenzek/duckstation) - Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64. `CC-BY-NC` · C/C++ · ★11.1k · 2026-12
 - [diasurgical/DevilutionX](https://github.com/diasurgical/DevilutionX) - DevilutionX is a port of Diablo and Hellfire that strives to make it simple to run the game while providing engine improvements, bug fixes, and some optional… `SUL-1.0` · C/C++ · ★10.1k · 2026-12
+- [apple-aiml-research/ml-sharp](https://github.com/apple-aiml-research/ml-sharp) - Sharp Monocular View Synthesis in Less Than a Second. `NOASSERTION` · Python · ★9.4k · 2026-09
 - [craftzdog/dotfiles](https://github.com/craftzdog/dotfiles) - My personal dotfiles. `sans licence` · Lua · ★7.4k · 2026-12
 - [wxWidgets/wxWidgets](https://github.com/wxWidgets/wxWidgets) - Cross-Platform C++ GUI Library. `sans licence` · C/C++ · ★7.3k · 2026-12
 - [renpy/renpy](https://github.com/renpy/renpy) - The Ren'Py Visual Novel Engine. `sans licence` · Python · ★7.1k · 2026-12
 - [citation-style-language/styles](https://github.com/citation-style-language/styles) - Official repository for Citation Style Language (CSL) citation styles. `sans licence` · Ruby · ★3.9k · 2026-12
+- [epicweb-dev/advanced-react-patterns](https://github.com/epicweb-dev/advanced-react-patterns) - This is the latest advanced react patterns workshop. `LicenseRef-NoSale` · JavaScript/TypeScript · ★3.5k · 2026-12
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. `sans licence` · C/C++ · ★3.3k · 2026-12
 - [FWGS/xash3d-fwgs](https://github.com/FWGS/xash3d-fwgs) - Xash3D FWGS engine. `sans licence` · C/C++ · ★3k · 2026-12
 - [JacobEvelyn/git-self-blame](https://github.com/JacobEvelyn/git-self-blame) - Stop trying to always blame others and take some responsibility already. `MIT` · Shell · ★190 · 2019-12
@@ -680,6 +735,7 @@
 - [magnum6actual/flipoff](https://github.com/magnum6actual/flipoff) - Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware. `sans licence` · JavaScript/TypeScript · ★3k · 2026-03
 - [cisagov/snafflepy](https://github.com/cisagov/snafflepy) - Snaffler reimplementation in Python - https://github.com/SnaffCon/Snaffler. `sans licence` · Python · ★153 · 2026-11
 - [wh1te4ever/super-tart-vphone-writeup](https://github.com/wh1te4ever/super-tart-vphone-writeup) - Apple’s vphone600AP component in PCC firmware lets you boot a virtual iPhone wit... `sans licence` · Swift/iOS · ★1.3k · 2026-02
+- [tractordev/apptron](https://github.com/tractordev/apptron) - Local-first development platform. `sans licence` · JavaScript/TypeScript · ★1.2k · 2026-07
 - [kstenerud/Musashi](https://github.com/kstenerud/Musashi) - Motorola 680x0 emulator written in C. `sans licence` · C/C++ · ★650 · 2026-03
 - [epicweb-dev/config](https://github.com/epicweb-dev/config) - Reasonable ESLint, Prettier, and TypeScript configs for epic web devs. `sans licence` · JavaScript/TypeScript · ★269 · 2026-08
 - [keijeizei/httpmemes](https://github.com/keijeizei/httpmemes) - HTTP status codes with memes. `sans licence` · Non précisé · ★262 · 2026-09

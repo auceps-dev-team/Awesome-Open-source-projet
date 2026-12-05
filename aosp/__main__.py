@@ -2,7 +2,7 @@
 
   find      chercher la meilleure référence de départ
   brief     fiche de départ Markdown structurée par les 4 questions de direction
-  scrape    collecter les nouveautés des deux sites
+  scrape    collecter les nouveautés des sources (pages, sitemaps, liste awesome, topics GitHub)
   enrich    vérifier licence / dernier commit / étoiles (git ou GitHub GraphQL)
   build     fusionner sources + enrichissement, reconstruire l'index
   readme    régénérer README.md et liste/*.md

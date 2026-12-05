@@ -1,23 +1,26 @@
 {
-  "_lisez_moi": "Requêtes de contrôle écrites AVANT de régler le classement. Les attendus viennent de la feuille de route 2027 (choix vérifiés à la main : licence, activité). Limite connue : ces choix ont été faits à partir du même catalogue, donc ce jeu mesure la cohérence, pas la découverte. Les références adoptées du journal s'ajoutent automatiquement. Les trois cas « finances personnelles » ont été écrits avant le correctif du 2026-12-05 ; mesuré ce jour-là, le budget mobile (cashew) et le patrimoine (wealthfolio, ghostfolio) sortaient au-delà du rang 20, le budget auto-hébergé (actual) passait déjà au rang 3.",
+  "_lisez_moi": "Requêtes de contrôle écrites AVANT de régler le classement. Les attendus viennent de la feuille de route 2027 (choix vérifiés à la main : licence, activité). Limite connue : ces choix ont été faits à partir du même catalogue, donc ce jeu mesure la cohérence, pas la découverte. Les références adoptées du journal s'ajoutent automatiquement. Les trois cas « finances personnelles » ont été écrits avant le correctif du 2026-12-05 ; mesuré ce jour-là, le budget mobile (cashew) et le patrimoine (wealthfolio, ghostfolio) sortaient au-delà du rang 20, le budget auto-hébergé (actual) passait déjà au rang 3. Les trois derniers cas (2026-12-05) ont été écrits avant la collecte des nouvelles sources, à partir des topics relevés sur GitHub ce jour-là : ils vérifient qu'une appli Android de dépenses et un outil de collecte de terrain entrent bien au catalogue, et qu'une techno demandée reconnaît la famille du dépôt (Dart/Flutter) même sans framework détecté. Réponses ajoutées le 2026-12-05, après l'arrivée des topics GitHub (4 207 → 4 922 projets) : trois cas (école, formulaires, budget mobile) ratés parce que de vrais concurrents, absents de l'ancien catalogue, passaient devant l'attendu. Les dépôts ajoutés ont été validés par l'utilisateur, pas par l'outil ; les attendus d'origine restent.",
   "seuil": 0.8,
   "requetes": [
     {"requete": "logiciel de facturation et devis pour PME", "attendus": ["InvoiceShelf/InvoiceShelf", "al1abb/invoify"], "k": 5},
     {"requete": "support client WhatsApp boîte de réception partagée", "attendus": ["chatwoot/chatwoot"], "k": 5},
     {"requete": "prise de rendez-vous en ligne", "attendus": ["calcom/cal.com"], "k": 5},
-    {"requete": "gestion d'école : élèves, notes, bulletins", "attendus": ["4jean/lav_sms"], "k": 10},
+    {"requete": "gestion d'école : élèves, notes, bulletins", "attendus": ["4jean/lav_sms", "francoisjacquet/rosariosis", "changeweb/Unifiedtransform"], "k": 10},
     {"requete": "boutique e-commerce multi-vendeurs", "attendus": ["bagisto/bagisto"], "k": 5},
     {"requete": "caisse et gestion de stock point de vente", "attendus": ["opensourcepos/opensourcepos"], "k": 5},
     {"requete": "CRM prospects et relances", "tech": ["Laravel"], "attendus": ["krayin/laravel-crm"], "k": 5},
     {"requete": "billetterie événements", "attendus": ["HiEventsDev/Hi.Events"], "k": 5},
     {"requete": "gestion locative loyers locataires", "attendus": ["microrealestate/microrealestate"], "k": 5},
-    {"requete": "créateur de formulaires et enquêtes", "attendus": ["OpnForm/OpnForm"], "k": 10},
+    {"requete": "créateur de formulaires et enquêtes", "attendus": ["OpnForm/OpnForm", "didi/xiaoju-survey", "javahuang/SurveyKing", "LimeSurvey/LimeSurvey"], "k": 10},
     {"requete": "gestion des membres d'église et cotisations", "attendus": ["ChurchCRM/CRM"], "k": 5},
     {"requete": "réservation hôtel résidences meublées", "attendus": ["Qloapps/QloApps"], "k": 5},
     {"requete": "transcription de notes vocales hors ligne", "usage": "pile", "attendus": ["k2-fsa/sherpa-onnx"], "k": 10},
     {"requete": "API WhatsApp auto-hébergée", "usage": "pile", "attendus": ["devlikeapro/waha"], "k": 10},
-    {"requete": "gestion de budget et suivi des dépenses sur mobile android", "attendus": ["jameskokoska/cashew"], "k": 5},
+    {"requete": "gestion de budget et suivi des dépenses sur mobile android", "attendus": ["jameskokoska/cashew", "RIP-Comm/sossoldi", "flow-mn/flow", "piggyvault/piggyvault"], "k": 5},
     {"requete": "application de budget personnel auto-hébergée", "attendus": ["actualbudget/actual", "firefly-iii/firefly-iii"], "k": 5},
-    {"requete": "suivi de patrimoine et investissements", "attendus": ["wealthfolio/wealthfolio", "ghostfolio/ghostfolio"], "k": 5}
+    {"requete": "suivi de patrimoine et investissements", "attendus": ["wealthfolio/wealthfolio", "ghostfolio/ghostfolio"], "k": 5},
+    {"requete": "suivi des dépenses sur application android", "attendus": ["sarim2000/pennywiseai-tracker", "jameskokoska/Cashew", "ritesh-kanwar/Cashiro"], "k": 5},
+    {"requete": "collecte de données terrain hors ligne sur mobile", "attendus": ["getodk/collect"], "k": 5},
+    {"requete": "application de budget personnel", "tech": ["Flutter"], "attendus": ["jameskokoska/Cashew"], "k": 5}
   ]
 }

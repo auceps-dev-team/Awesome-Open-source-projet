@@ -13,9 +13,18 @@ from pathlib import Path
 
 from . import licenses, taxonomy
 from .index import all_projects, connect, search as fts_search
+from .sources import CURATED
 from .store import DATA, utf8_stdio
 
 WEIGHTS = {"pertinence": 0.45, "licence": 0.15, "activite": 0.15, "popularite": 0.10, "pile": 0.10, "consensus": 0.05}
+# Multiplicateurs appliqués au score total (mesurés le 2026-12-05 sur « budget android ») :
+# - techno demandée explicitement (requête ou --tech) et absente : le poids « pile » (10 %) ne coûtait que
+#   8,5 points, et une appli web Go sortait n° 2 devant les applis Android ;
+# - licence non reconnue en usage noyau : sur 130 fichiers lus à la main ce jour-là, la plupart des licences
+#   restées « inconnues » limitent l'usage commercial (licences « communautaires », Apache modifiées).
+TECH_MISMATCH = 0.8
+UNKNOWN_LICENCE_NOYAU = 0.85
+DIRECT_MIN = 0.5  # techno demandée : sans besoin métier couvert, il faut au moins ce score direct relatif
 
 STOP = set("""a au aux avec ce ces dans de des du en et la le les leur mon ma mes notre nos ou par pour qui que sur un une une
            the a an and or for of to in on with my our app application applications logiciel outil outils solution solutions
@@ -63,12 +72,13 @@ def understand(query, tech=None):
     for k in sorted(lex_multi, key=len, reverse=True):  # une expression du lexique masque ses mots pour les besoins
         if k not in dict(kws):
             rest_n = re.sub(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", " " + k.replace(" ", "_") + " ", rest_n)
-    found = []
+    found, triggers = [], {}
     for k, bid in kws:
         rx = r"(?<![a-z0-9_])" + re.escape(k) + r"(?![a-z0-9_])"
         m = re.search(rx, rest_n)
         if m:
             found.append((m.start(), bid))
+            triggers.setdefault(bid, set()).add(k)
             rest_n = re.sub(rx, " ", rest_n)
     first_pos = {}
     for pos, bid in found:
@@ -86,9 +96,11 @@ def understand(query, tech=None):
         if re.search(r"(?<![a-z0-9])" + re.escape(fr) + r"(?![a-z0-9])", rest):
             direct += lex[fr].split()
             rest = re.sub(r"(?<![a-z0-9])" + re.escape(fr) + r"(?![a-z0-9])", " ", rest)
+    platforms = []
     for w in re.findall(r"[a-z0-9][a-z0-9+#.]*", rest):
         if w in PLATFORMS:
             techs += PLATFORMS[w]
+            platforms.append(w)
         elif w in TECH_WORDS:
             techs.append(TECH_WORDS[w])
         elif w in lex:
@@ -98,10 +110,24 @@ def understand(query, tech=None):
     if tech:
         for t in tech:
             techs += PLATFORMS.get(t.lower()) or [TECH_WORDS.get(t.lower(), t)]
+            if t.lower() in PLATFORMS:
+                platforms.append(t.lower())
     clean = lambda ts: list(dict.fromkeys(t.strip(".-") for t in ts if t.strip(".-")))
     direct = clean(direct)
-    return {"needs": needs, "direct": direct, "terms": clean(direct + expanded), "expanded": [t for t in clean(expanded) if t not in direct],
-            "techs": list(dict.fromkeys(techs))}
+    # « android » déclenche à la fois la plateforme (techs) et le besoin « mobile » : ce besoin-là ne dit
+    # rien du métier demandé, il ne doit pas suffire à rendre un candidat pertinent.
+    platform_needs = [n for n in needs if triggers.get(n) and triggers[n] <= set(PLATFORMS)]
+    return {"needs": needs, "needs_plateforme": platform_needs, "direct": direct, "terms": clean(direct + expanded),
+            "expanded": [t for t in clean(expanded) if t not in direct], "techs": list(dict.fromkeys(techs)),
+            "platforms": list(dict.fromkeys(platforms))}
+
+
+def on_platform(p, platform):
+    """Le dépôt se dit-il fait pour cette plateforme ? Topic « android », « android-app »… ou le mot dans sa
+    description. Une appli Android écrite en Java a la famille « Java » : le langage seul ne suffit pas."""
+    if any(t.lower().startswith(platform) for t in p.get("topics") or []):
+        return True
+    return bool(re.search(r"(?<![a-z])" + re.escape(platform) + r"(?![a-z])", p.get("description") or "", re.I))
 
 
 def fts_query(terms):
@@ -140,10 +166,15 @@ def popularity(p):
     return 0.3 if s is None else min(1.0, math.log10(s + 1) / 5)
 
 
-def stack_fit(p, techs, profile):
+def stack_fit(p, techs, profile, platforms=()):
     names = {p.get("techno"), p.get("langage"), *p.get("frameworks", [])} - {None, ""}
     if techs:
-        return 1.0 if names & set(techs) else 0.15
+        # « Flutter » demandé reconnaît la famille « Dart/Flutter » même si le framework n'a pas été repéré à la
+        # racine du dépôt (application dans un sous-dossier) : la pénalité TECH_MISMATCH ne doit pas le frapper.
+        names |= set((p.get("techno") or "").split("/")) - {""}
+        if names & set(techs) or any(on_platform(p, pl) for pl in platforms):
+            return 1.0
+        return 0.15
     if not profile:
         return 0.5
     if names & set(profile.get("frameworks_preferes", [])):
@@ -199,6 +230,7 @@ def find(query, usage="noyau", tech=None, tech_strict=False, licence=None, besoi
             con.close()
     max_d = max((h[1] for h in hits.values()), default=0) or 1.0
     max_e = max((h[2] for h in hits.values()), default=0) or 1.0
+    core_needs = set(u["needs"]) - set(u.get("needs_plateforme", []))
     results = []
     for p, sd, se in hits.values():
         if not tout:
@@ -217,10 +249,12 @@ def find(query, usage="noyau", tech=None, tech_strict=False, licence=None, besoi
         if actif_mois and p.get("dernier_commit"):
             if (today or dt.date.today()) - dt.date.fromisoformat(p["dernier_commit"]) > dt.timedelta(days=30 * actif_mois):
                 continue
-        sf = stack_fit(p, u["techs"], profile)
+        sf = stack_fit(p, u["techs"], profile, u.get("platforms", ()))
         if tech_strict and u["techs"] and sf < 1.0:
             continue
         d, e = sd / max_d, se / max_e
+        if u["techs"] and core_needs and not core_needs & set(p["besoins"]) and d < DIRECT_MIN:
+            continue  # bonne techno, mais rien du métier demandé (jeu, outil de test… pour une requête « budget »)
         if u["needs"]:
             # le premier besoin cité est le besoin principal : il compte double
             w = {n: (2.0 if i == 0 else 1.0) for i, n in enumerate(u["needs"])}
@@ -236,9 +270,13 @@ def find(query, usage="noyau", tech=None, tech_strict=False, licence=None, besoi
             "activite": activity(p, today),
             "popularite": popularity(p),
             "pile": sf,
-            "consensus": 1.0 if len(p["sources"]) > 1 else 0.5,
+            "consensus": 1.0 if len(set(p["sources"]) & CURATED) > 1 else 0.5,  # deux sélections éditoriales
         }
         score = sum(WEIGHTS[k] * v for k, v in parts.items())
+        if u["techs"] and sf < 1.0:
+            score *= TECH_MISMATCH
+        if usage == "noyau" and p["licence_classe"] == "inconnue":
+            score *= UNKNOWN_LICENCE_NOYAU
         results.append({"score": round(100 * score, 1), "detail": {k: round(v, 2) for k, v in parts.items()},
                         "alertes": warnings(p, usage, today), "projet": p})
     results.sort(key=lambda r: (-r["score"], r["projet"]["repo"].lower()))

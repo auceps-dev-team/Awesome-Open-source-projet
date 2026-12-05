@@ -29,7 +29,9 @@ def _now():
 
 def _git(args, cwd=None, timeout=90):
     env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
-    return subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, timeout=timeout, env=env)
+    # UTF-8 imposé : sous Windows, text=True décode en cp1252 et un guillemet typographique (octet 0x9d)
+    # faisait échouer la lecture du LICENSE sans erreur visible (constaté le 2026-12-05 sur un dépôt du catalogue).
+    return subprocess.run(["git", *args], cwd=cwd, capture_output=True, encoding="utf-8", errors="replace", timeout=timeout, env=env)
 
 
 def enrich_git(repo):

@@ -1,24 +1,27 @@
 # Sécurité
 
-[← Retour au README](../README.md) · 93 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 115 projets, triés par qualité (licence, activité, popularité).
 
 ## Cybersécurité, vie privée
 
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) - Ghidra is a software reverse engineering (SRE) framework. `Apache-2.0` · Java/Gradle · ★102.2k · 2026-12
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser. `BSD-2-Clause` · Rust · ★70.5k · 2026-12
+- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - WinUtil removes bloatware, disables telemetry, and applies sensible privacy defaults using a transparent open-source PowerShell interface. `MIT` · Shell · ★67.1k · 2026-12
 - [schollz/croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another :crocodile: :package:. `MIT` · Go · ★41.1k · 2026-12
 - [istio/istio](https://github.com/istio/istio) - Connect, secure, control, and observe services. `Apache-2.0` · Go · ★38.6k · 2026-12
-- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management. `Apache-2.0` · Java/Maven · ★38.2k · 2026-12
 - [gchq/CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis. `Apache-2.0` · JavaScript/TypeScript · ★36.7k · 2026-12
 - [lissy93/web-check](https://github.com/lissy93/web-check) - 🕵️‍♂️ All-in-one OSINT tool for analysing any website. `MIT` · JavaScript/TypeScript/SvelteKit · ★35.7k · 2026-12
+- [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Open-source stealth Chromium browser for Playwright and Puppeteer automation with source-level fingerprint protection and anti-bot evasion capabilities. `MIT` · Python · ★35.5k · 2026-12
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) - Gitleaks: catch passwords, API keys and tokens in your git repos before someone else does. `MIT` · Go · ★31.6k · 2026-11
-- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Google Chromium, sans integration with Google. `BSD-3-Clause` · Python · ★28.4k · 2026-12
+- [ungoogled-software/ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Ungoogled Chromium is a Chromium-based browser that removes Google integration and background services. It offers a privacy-first browsing experience while m… `BSD-3-Clause` · Python · ★28.4k · 2026-12
+- [FiloSottile/age](https://github.com/FiloSottile/age) - Simple, modern file encryption tool with no config options, small explicit keys, and no legacy cruft designed as a straightforward alternative to PGP/GPG. `BSD-3-Clause` · Go · ★24.7k · 2026-12
+- [yorukot/superfile](https://github.com/yorukot/superfile) - Pretty fancy and modern terminal file manager with a TUI interface, plugin support, custom themes, hotkey configuration, and cross-platform support for Linux… `MIT` · Go · ★24.2k · 2026-12
 - [apache/casbin](https://github.com/apache/casbin) - Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. `Apache-2.0` · Go · ★20.5k · 2026-11
 - [cure53/DOMPurify](https://github.com/cure53/DOMPurify) - DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configur… `Apache-2.0` · JavaScript/TypeScript · ★17.6k · 2026-12
 - [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) - The Zephyr Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, an… `Apache-2.0` · C/C++ · ★17.3k · 2026-12
 - [ffuf/ffuf](https://github.com/ffuf/ffuf) - Ffuf: the fast Go web fuzzer bug bounty hunters keep in their toolbox. `MIT` · Go · ★17.2k · 2026-09
 - [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) - Small and highly portable detection tests based on MITRE's ATT&CK. `MIT` · C/C++ · ★13k · 2026-11
-- [syncthing/syncthing](https://github.com/syncthing/syncthing) - Open Source Continuous File Synchronization. `MPL-2.0` · Go · ★91.3k · 2026-12
+- [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) - VeraCrypt is a widely trusted open-source encryption tool that allows users to encrypt files, folders, and entire disks using strong cryptographic algorithms… `Apache-2.0` · C/C++ · ★12.3k · 2026-11
 - [google/osv-scanner](https://github.com/google/osv-scanner) - Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. `Apache-2.0` · Go · ★11.7k · 2026-12
 - [reconurge/flowsint](https://github.com/reconurge/flowsint) - Flowsint: open-source OSINT with a visual graph interface that actually makes sense. `Apache-2.0` · JavaScript/TypeScript · ★10.3k · 2026-10
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) - Secretive is an app for protecting and managing SSH keys with the Secure Enclave. `MIT` · Swift/iOS · ★9.6k · 2026-12
@@ -32,6 +35,8 @@
 - [openziti/zrok](https://github.com/openziti/zrok) - Secure internet sharing made simple. `Apache-2.0` · Go · ★4.8k · 2026-11
 - [google/security-research](https://github.com/google/security-research) - This project hosts security advisories and their accompanying proof-of-concepts related to research conducted at Google which impact non-Google owned code. `Apache-2.0` · C/C++ · ★4.8k · 2026-12
 - [aquasecurity/tracee](https://github.com/aquasecurity/tracee) - Linux Runtime Security and Forensics using eBPF. `Apache-2.0` · Go · ★4.7k · 2026-12
+- [szabodanika/microbin](https://github.com/szabodanika/microbin) - A secure, configurable file-sharing and URL shortening web app written in Rust. `BSD-3-Clause` · Rust · ★4.7k · 2026-09
+- [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) - Free, open-source system cleaner and security scanner for Windows, macOS, and Linux that reclaims disk space, removes malware, and hardens privacy settings. `MIT` · JavaScript/TypeScript · ★4.6k · 2026-12
 - [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) - System-wide ad-blocker and privacy guard for Windows, macOS and Linux. `MIT` · Go · ★4.6k · 2026-12
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - Fckdatabrokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. `MIT` · Python · ★4.6k · 2026-12
 - [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) - Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain. Dependency… `Apache-2.0` · Java/Maven · ★4.6k · 2026-12
@@ -39,16 +44,21 @@
 - [google/osv.dev](https://github.com/google/osv.dev) - Open source vulnerability DB and triage service. `Apache-2.0` · Go · ★3.1k · 2026-12
 - [inspec/inspec](https://github.com/inspec/inspec) - Chef InSpec is an open-source testing framework for infrastructure with a human- and machine-readable language for specifying compliance, security and policy… `Apache-2.0` · Ruby · ★3.1k · 2026-12
 - [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) - A CLI tool to switch and manage Codex accounts. `MIT` · Zig · ★2.9k · 2026-12
+- [Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) - Open-source smart glasses operating system and application platform that enables developers to build once and run across multiple smart-glasses devices. `Apache-2.0` · JavaScript/TypeScript · ★2.5k · 2026-12
 - [semgrep/semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. `LGPL-2.1` · C/C++ · ★18.2k · 2026-12
 - [kyantech/Palmr](https://github.com/kyantech/Palmr) - 🌴 Palmr. is an open-source file-sharing platform focused on privacy and security. It enables users to upload, manage, and share files with features like pass… `Apache-2.0` · JavaScript/TypeScript · ★2.4k · 2026-10
 - [iliyami/MacSai](https://github.com/iliyami/MacSai) - Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI. `BSD-3-Clause` · Swift/iOS · ★2.2k · 2026-12
+- [mcu-tools/mcuboot](https://github.com/mcu-tools/mcuboot) - MCUboot is a secure bootloader for 32-bits microcontrollers. `Apache-2.0` · C/C++ · ★2.2k · 2026-12
 - [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) - This software designed to bypass Deep Packet Inspection systems found in many Internet Service Providers which block access to certain websites. `Apache-2.0` · C/C++ · ★28.9k · 2026-01
 - [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) - SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. `MIT` · Python · ★25.3k · 2026-04
 - [mugnavo/cove](https://github.com/mugnavo/cove) - The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui. `Unlicense` · JavaScript/TypeScript · ★1.4k · 2026-12
+- [thisisgm/flea](https://github.com/thisisgm/flea) - Fast, keyboard-first open-source file manager for Linux, built for Omarchy. No telemetry, all file operations run locally. `MIT` · Rust · ★1.3k · 2026-11
+- [httpsok/httpsok](https://github.com/httpsok/httpsok) - 🔥🔥🔥一行命令，轻松搞定SSL证书自动续期。 SSL泛域名证书，SSL证书管理，SSL证书自动续期，SSL证书自动更新，七牛云、阿里云、腾讯云、CDN、OSS、https证书管理,https证书管理,免费SSL证书,TLS证书自动续签,nginx证书自动续期工具，nginx证书管理。从此告别Let's Encrypt. `MIT` · Shell · ★1.3k · 2026-11
 - [containers/bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and similar projects. `LGPL-2.1` · C/C++ · ★9.7k · 2026-11
 - [openbao/openbao](https://github.com/openbao/openbao) - OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. `MPL-2.0` · Go · ★9.5k · 2026-12
 - [wasi-master/wmkeyboard](https://github.com/wasi-master/wmkeyboard) - A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem. `MIT` · Kotlin/Android/Gradle · ★1.2k · 2026-12
 - [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) - DroneBridge for ESP32. A secure & transparent telemetry link with support for WiFi and ESP-NOW. Supporting MAVLink, MSP, LTM or any other protocol. `Apache-2.0` · C/C++ · ★1.2k · 2026-12
+- [peazip/PeaZip](https://github.com/peazip/PeaZip) - PeaZip is an open-source file archiver that supports strong AES-256 encryption. It allows users to compress, encrypt, and securely manage archives with a gra… `LGPL-3.0` · Non précisé · ★8.2k · 2026-12
 - [TypeError/secure](https://github.com/TypeError/secure) - Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny… `MIT` · Python · ★1.1k · 2026-11
 - [infosave2007/aivpn](https://github.com/infosave2007/aivpn) - AIVPN combines UDP tunnel encryption with traffic masking. Masks define the outer protocol, packet sizes and send intervals. `MIT` · Rust · ★931 · 2026-12
 - [ossf/malicious-packages](https://github.com/ossf/malicious-packages) - A repository of reports of malicious packages identified in Open Source package repositories, consumable via the Open Source Vulnerability (OSV) format. `Apache-2.0` · Go · ★652 · 2026-12
@@ -56,21 +66,27 @@
 - [microsoft/zerotrustassessment](https://github.com/microsoft/zerotrustassessment) - The Zero Trust Assessment is a PowerShell module for administrators who want to review their Microsoft 365 tenant and Azure security configuration. `MIT` · JavaScript/TypeScript · ★527 · 2026-12
 - [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。. `MIT` · JavaScript/TypeScript · ★5.2k · 2026-06
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation. `GPL-3.0` · Shell · ★48k · 2026-12
-- [goauthentik/authentik](https://github.com/goauthentik/authentik) - The authentication glue you need. `CC-BY-SA` · Python/Django · ★26.6k · 2026-12
+- [openwrt/openwrt](https://github.com/openwrt/openwrt) - Open-source Linux-based operating system for routers and embedded devices with package management, full customization, and long-term device support. `GPL-2.0` · C/C++ · ★29.5k · 2026-12
 - [invertase/react-native-apple-authentication](https://github.com/invertase/react-native-apple-authentication) - A React Native library providing support for Apple Authentication on iOS and Android. `Apache-2.0` · JavaScript/TypeScript · ★1.7k · 2026-01
 - [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser. `GPL-3.0` · C/C++ · ★23.4k · 2026-12
+- [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) - Daemon to ban hosts that cause multiple authentication errors. `GPL-2.0` · Python · ★19.2k · 2026-12
+- [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) - Free and open-source privacy-friendly screen recorder and annotation tool for Chrome with no limits. `GPL-3.0` · JavaScript/TypeScript · ★19k · 2026-11
+- [hellzerg/optimizer](https://github.com/hellzerg/optimizer) - Welcome to Optimizer, an advanced configuration utility designed to enhance your privacy and security on Windows. `GPL-3.0` · C#/.NET · ★18.5k · 2026-11
 - [fuzzland/ityfuzz](https://github.com/fuzzland/ityfuzz) - Blazing Fast Bytecode-Level Hybrid Fuzzer for Smart Contracts. `MIT` · Rust · ★1.1k · 2025-12
 - [mvt-project/mvt](https://github.com/mvt-project/mvt) - MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise. `GPL-2.0` · Python · ★16.3k · 2026-12
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust. `GPL-3.0` · Rust · ★14.9k · 2026-11
 - [digininja/DVWA](https://github.com/digininja/DVWA) - Damn Vulnerable Web Application (DVWA). `GPL-3.0` · PHP · ★14.1k · 2026-11
-- [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) - Your One-Stop Publication Workbench. `GPL-3.0` · JavaScript/TypeScript · ★14k · 2026-12
+- [goastian/midori-desktop](https://github.com/goastian/midori-desktop) - A lightweight, privacy-oriented desktop browser based on the Gecko engine for Linux, macOS and Windows. `MPL-2.0` · JavaScript/TypeScript · ★442 · 2026-12
 - [dweep-desai/FaceGate-Mac](https://github.com/dweep-desai/FaceGate-Mac) - World's first Face Authentication enabled MacOS App-locker, completely free and open-source. Unlock your Mac apps using Face , TouchID or password. Completel… `MIT` · Swift/iOS · ★601 · 2026-09
 - [6over3/hako](https://github.com/6over3/hako) - An embeddable, lightweight, secure, high-performance JavaScript engine. `Apache-2.0` · C#/.NET · ★573 · 2026-01
-- [bleachbit/bleachbit](https://github.com/bleachbit/bleachbit) - BleachBit system cleaner for Windows and Linux. `GPL-3.0` · Python · ★7.7k · 2026-12
+- [bleachbit/bleachbit](https://github.com/bleachbit/bleachbit) - Free disk space and protect privacy by cleaning system junk and traces. `GPL-3.0` · Python · ★7.7k · 2026-12
+- [HeliBorg/HeliBoard](https://github.com/HeliBorg/HeliBoard) - Privacy-conscious, fully offline open-source Android keyboard with customizable layouts, themes, multilingual typing, and dictionary support. `GPL-3.0` · Kotlin/Android/Gradle · ★6.8k · 2026-11
 - [ayn2op/discordo](https://github.com/ayn2op/discordo) - A lightweight, secure, and feature-rich Discord terminal (TUI) client. `GPL-3.0` · Go · ★5.9k · 2026-11
 - [ShipSecAI/studio](https://github.com/ShipSecAI/studio) - Workflow automation for Security Teams. `Apache-2.0` · JavaScript/TypeScript · ★379 · 2026-05
-- [TechUnRestricted/WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) - 🖥 Windows Bootable USB creator for macOS. 🛠 Patches Windows 11 to bypass TPM and Secure Boot requirements. 👾 UEFI & Legacy Support. `GPL-3.0` · C/C++ · ★5k · 2026-09
+- [TechUnRestricted/WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) - Open-source Windows USB installer creator for macOS, supporting UEFI and Legacy BIOS, Windows 11 requirement bypass, and EFI support for older Windows versions. `GPL-3.0` · C/C++ · ★5k · 2026-09
+- [CachyOS/linux-cachyos](https://github.com/CachyOS/linux-cachyos) - Enhanced Linux kernels for Arch-based systems with multiple CPU schedulers (BORE, EEVDF, BMQ), advanced compiler optimizations, and hardware-specific tuning. `GPL-3.0` · Shell · ★5k · 2026-12
 - [derv82/wifit3](https://github.com/derv82/wifit3) - Wifite got a full rewrite and it's actually cross-platform now. `GPL-2.0` · Python · ★3.9k · 2026-12
+- [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - Blazingly-fast virtual workspace manager for macOS that replaces native Spaces. Assign apps to workspaces, switch instantly with hotkeys, across multiple dis… `GPL-3.0` · Swift/iOS · ★3.6k · 2026-10
 - [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser) - Secure open-source Android browser with support for extensions. `GPL-2.0` · Shell · ★3.4k · 2026-12
 - [m0bilesecurity/RMS-Runtime-Mobile-Security](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) - Runtime Mobile Security (RMS) 📱🔥  - is a powerful web interface that helps you to manipulate Android and iOS Apps at Runtime. `GPL-3.0` · JavaScript/TypeScript · ★3.2k · 2026-10
 - [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) - 🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy. `GPL-3.0` · Dart/Flutter/Flutter · ★3.1k · 2026-12
@@ -82,7 +98,9 @@
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. `AGPL-3.0` · Python · ★11.5k · 2026-12
 - [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) - Building 70 Projects ranging from beginner to advanced so anyone can, learn from, build upon, use as a reference, or even copy directly. `AGPL-3.0` · Go · ★9.8k · 2026-12
 - [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) - Information gathering framework for phone numbers. `GPL-3.0` · Go · ★18.8k · 2026-08
-- [mollyim/mollyim-android](https://github.com/mollyim/mollyim-android) - Enhanced and security-focused fork of Signal. `AGPL-3.0` · Kotlin/Android/Gradle · ★3.9k · 2026-12
+- [teamhanko/hanko](https://github.com/teamhanko/hanko) - Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch. `AGPL-3.0` · Go · ★9.1k · 2026-12
+- [gpg/gnupg](https://github.com/gpg/gnupg) - GNU Privacy Guard is a complete and free implementation of the OpenPGP standard. It allows users to encrypt and sign files securely and is widely used in pri… `GPL-3.0` · C/C++ · ★1k · 2026-12
+- [cinnyapp/cinny](https://github.com/cinnyapp/cinny) - Modern, lightweight Matrix chat client focused on simplicity, elegance, and security. `AGPL-3.0` · JavaScript/TypeScript · ★4k · 2026-12
 - [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Next generation web scanner. `GPL-2.0` · Ruby · ★7.1k · 2026-04
 - [veops/oneterm](https://github.com/veops/oneterm) - Provide secure access and control over all infrastructure. `AGPL-3.0` · Go · ★2k · 2026-11
 - [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - Tirreno is your product's security layer. Event tracking, risk scoring and threat detection for your system. `AGPL-3.0` · PHP · ★1.6k · 2026-12
@@ -91,9 +109,13 @@
 - [Stanzin7/ExtensionShield](https://github.com/Stanzin7/ExtensionShield) - Chrome extension risk scanner — scan Chrome Web Store links or CRX/ZIP builds and generate evidence-based security/privacy reports. Open-core. `MIT` · Python · ★0 · 2026-08
 - [hashicorp/vault](https://github.com/hashicorp/vault) - A tool for secrets management, encryption as a service, and privileged access management. `BUSL-1.1` · Go · ★36.6k · 2026-12
 - [capstone-engine/capstone](https://github.com/capstone-engine/capstone) - Capstone is a disassembly framework with the target of becoming the ultimate disasm engine for binary analysis and reversing in the security community. `sans licence` · C/C++ · ★9.2k · 2026-12
+- [w3c/webauthn](https://github.com/w3c/webauthn) - Web Authentication: An API for accessing Public Key Credentials. `NOASSERTION` · Python · ★1.5k · 2026-12
 - [EmenstaNougat/ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer) - The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disrupts 2.4GHz communications. Using an ESP32 and nRF24 modules, it generates no… `NOASSERTION` · Non précisé · ★9.1k · 2026-03
+- [GrapheneOS/platform_manifest](https://github.com/GrapheneOS/platform_manifest) - GrapheneOS is a security-focused mobile OS with strong sandboxing, memory protections, and minimal attack surface, designed for Pixel devices. `sans licence` · Kotlin/Android · ★603 · 2026-12
 - [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack) - GhostTrack is an OSINT tool for tracking locations and phone numbers. `sans licence` · Python · ★21.1k · 2024-01
+- [crazy-max/WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker) - WindowsSpyBlocker blocks Microsoft telemetry using firewall rules, hosts files, and registry tweaks for users who want deeper control. `MIT` · Go · ★5.2k · 2026-11
 - [ostafen/digler](https://github.com/ostafen/digler) - Digler is a tool for forensic disk analysis and file recovery. It's designed to help you unearth lost or deleted data from various disk images and raw devices. `MIT` · Go · ★1.5k · 2026-12
 - [peltho/tufw](https://github.com/peltho/tufw) - Terminal UI for ufw. `MIT` · Go · ★883 · 2026-11
+- [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) - Digging Deeper.... `AGPL-3.0` · Go · ★4.6k · 2026-12
 - [mentebinaria/dz6](https://github.com/mentebinaria/dz6) - Fast Vim-inspired hex editor for the terminal. `GPL-3.0` · Rust · ★222 · 2026-11
 - [mxrch/GHunt](https://github.com/mxrch/GHunt) - 🕵️‍♂️ Offensive Google framework. `AGPL-3.0` · Python · ★20k · 2026-04

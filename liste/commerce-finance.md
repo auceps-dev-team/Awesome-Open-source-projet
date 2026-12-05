@@ -1,6 +1,114 @@
 # Commerce & finance
 
-[← Retour au README](../README.md) · 102 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 185 projets, triés par qualité (licence, activité, popularité).
+
+## Facturation, comptabilité, ERP
+
+- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、C… `MIT` · Java/Maven · ★40.8k · 2026-12
+- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
+- [odoo/odoo](https://github.com/odoo/odoo) - Odoo. Open Source Apps To Grow Your Business. `LGPL-2.1` · Python · ★56.3k · 2026-12
+- [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker) - Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories. `MIT` · JavaScript/TypeScript/Next.js · ★6.9k · 2026-11
+- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.8k · 2026-12
+- [ledger/ledger](https://github.com/ledger/ledger) - Double-entry accounting system with a command-line reporting interface. `BSD-3-Clause` · C/C++ · ★6.1k · 2026-12
+- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-12
+- [Django-CRM/Django-CRM](https://github.com/Django-CRM/Django-CRM) - BottleCRM: free, open-source (MIT) Django CRM with sales, support tickets and invoicing in one app. Unlimited users; self-host or use the hosted app. `MIT` · Python · ★2.5k · 2026-12
+- [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manage, and export invoices and quotes easi… `MIT` · JavaScript/TypeScript · ★1.7k · 2026-12
+- [kittendevv/Invio](https://github.com/kittendevv/Invio) - Self-hosted invoicing without the bloat. `Unlicense` · JavaScript/TypeScript · ★1.2k · 2026-11
+- [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) - Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing a… `Apache-2.0` · Java/Gradle · ★1.2k · 2026-12
+- [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) - Simple and elegant invoicing solution. `MIT` · PHP/Symfony · ★999 · 2026-12
+- [karanb192/itr-wala](https://github.com/karanb192/itr-wala) - File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill. `MIT` · Python · ★894 · 2026-12
+- [bex-co/beancount-io](https://github.com/bex-co/beancount-io) - 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo. `MIT` · JavaScript/TypeScript · ★808 · 2026-12
+- [pdovhomilja/nextcrm-app](https://github.com/pdovhomilja/nextcrm-app) - The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL. `MIT` · JavaScript/TypeScript/Next.js · ★749 · 2026-12
+- [IamRamgarhia/Free-GST-Billing-Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) - Free invoice builder & GST billing software for India. Make GST invoices, quotations, bills of supply and credit notes as PDF; GSTR-1/3B reports. Free invoic… `MIT` · JavaScript/TypeScript · ★567 · 2026-12
+- [howeyc/ledger](https://github.com/howeyc/ledger) - Command line double-entry accounting program. `ISC` · Go · ★504 · 2026-12
+- [al1abb/invoify](https://github.com/al1abb/invoify) - An invoice generator app built using Next.js, Typescript, and Shadcn. `MIT` · JavaScript/TypeScript/Next.js · ★6.4k · 2026-08
+- [horilla/horilla-hr](https://github.com/horilla/horilla-hr) - Horilla is a free and open source HR software. `LGPL-2.1` · JavaScript/TypeScript/Django · ★1.5k · 2026-12
+- [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP). `GPL-3.0` · Python · ★41.9k · 2026-12
+- [FJ-OMS/oms-erp](https://github.com/FJ-OMS/oms-erp) - 一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLE… `Apache-2.0` · Java · ★1.9k · 2025-12
+- [andrewdwallo/erpsaas](https://github.com/andrewdwallo/erpsaas) - A Laravel and Filament-powered accounting platform featuring full double-entry accrual accounting, delivering modern automation for professional financial ma… `MIT` · PHP/Laravel · ★1.5k · 2026-03
+- [frappe/hrms](https://github.com/frappe/hrms) - Open Source HR and Payroll Software. `GPL-3.0` · Python · ★9.2k · 2026-12
+- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) - Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, account… `GPL-3.0` · PHP · ★7.9k · 2026-12
+- [hoophq/sequence](https://github.com/hoophq/sequence) - Immutable, scalable, and easy to use ledger service. `Apache-2.0` · Non précisé · ★512 · 2026-07
+- [hledgerorg/hledger](https://github.com/hledgerorg/hledger) - Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. `GPL-3.0` · Non précisé · ★4.9k · 2026-12
+- [getlago/lago](https://github.com/getlago/lago) - Open-source, AI-native billing platform for usage-based, subscription, and hybrid pricing models, with metering, invoicing, and payment orchestration. `AGPL-3.0` · Go · ★11k · 2026-12
+- [arrobalytics/django-ledger](https://github.com/arrobalytics/django-ledger) - Django Ledger is a double entry accounting system and financial analysis engine built on the Django Web Framework. `GPL-3.0` · Python/Django · ★1.4k · 2026-12
+- [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) - Free Open Source ERP CRM Software Accounting Invoicing  Node.Js React. `AGPL-3.0` · JavaScript/TypeScript · ★9k · 2026-12
+- [ever-co/gauzy](https://github.com/ever-co/gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
+- [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
+- [getrebuild/rebuild](https://github.com/getrebuild/rebuild) - 最新版全面支持AI智能！通过自然语言操作业务数据，支持 Skills/工具/知识库/MCP。高度可配置化的国产企业管理系统，企业内部可免费商用！零代码/低代码快速搭建WMS库存管理、MES生产报工、CRM客户管理、HRM人事管理，以及 TMS/ERP 等. `GPL-3.0` · Java/Maven · ★1.1k · 2026-12
+- [kimai/kimai](https://github.com/kimai/kimai) - Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, cr… `AGPL-3.0` · PHP/Symfony · ★5.2k · 2026-12
+- [idempiere/idempiere](https://github.com/idempiere/idempiere) - IDempiere. Community Powered Enterprise.  Full Open Source Business Suite ERP/CRM/MFG/SCM/POS. `GPL-2.0` · Java/Maven · ★682 · 2026-12
+- [DRYTRIX/TimeTracker](https://github.com/DRYTRIX/TimeTracker) - Self-hosted time tracking & invoicing for freelancers and teams: timers, projects, PDF and Peppol e-invoicing. Open-source Toggl/Clockify alternative. `GPL-3.0` · Python · ★651 · 2026-12
+- [plaintextaccounting/plaintextaccounting](https://github.com/plaintextaccounting/plaintextaccounting) - The plaintextaccounting.org website, a portal to the world of Plain Text Accounting. `GPL-3.0` · JavaScript/TypeScript · ★620 · 2026-12
+- [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) - Double-entry accounting & ERP for the web. `GPL-2.0` · Non précisé · ★582 · 2026-12
+- [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) - 💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave. `AGPL-3.0` · JavaScript/TypeScript · ★4.3k · 2026-12
+- [rotki/rotki](https://github.com/rotki/rotki) - A portfolio tracking, analytics, accounting and management application that protects your privacy. `AGPL-3.0` · Python · ★4.1k · 2026-12
+- [fjykTec/ModernWMS](https://github.com/fjykTec/ModernWMS) - The open source simple and complete warehouse management system is derived from our many years of experience in implementing erp projects. We stripped the or… `Apache-2.0` · JavaScript/TypeScript · ★1.8k · 2025-06
+- [crbnos/carbon](https://github.com/crbnos/carbon) - Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API… `AGPL-3.0` · JavaScript/TypeScript · ★2.9k · 2026-12
+- [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) - Open Source Invoicing Solution for Individuals & Businesses. `AGPL-3.0` · PHP/Laravel · ★2.1k · 2026-12
+- [huhusmang/Subscription-Management](https://github.com/huhusmang/Subscription-Management) - Manage and track your subscriptions and expenses easily. `MIT` · JavaScript/TypeScript · ★901 · 2025-11
+- [datadrivenconstruction/OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) - Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data… `AGPL-3.0` · JavaScript/TypeScript · ★1.6k · 2026-12
+- [meteroid-oss/meteroid](https://github.com/meteroid-oss/meteroid) - Open-source Pricing and Billing Infrastructure 🚀 Subscription management, Invoicing, Pricing, Usage-based billing, Cost limiting, Grandfathering, Experiments… `AGPL-3.0` · Rust · ★1.4k · 2026-12
+- [VladSez/easy-invoice-pdf](https://github.com/VladSez/easy-invoice-pdf) - Free, open-source invoice generator that runs entirely in your browser. No account, no server: fill in the form and download a PDF invoice. 120+ currencies,… `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★1.1k · 2026-12
+- [mokuappio/serverless-invoices](https://github.com/mokuappio/serverless-invoices) - Create and manage invoices in your browser. Serverless Invoices is a free invoicing tool for freelancers and small businesses. Made with Vue.js. `MIT` · JavaScript/TypeScript · ★543 · 2025-09
+- [midday-ai/midday](https://github.com/midday-ai/midday) - Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers. `AGPL-3.0` · JavaScript/TypeScript · ★15.2k · 2026-06
+- [gokulkrishh/expense.fyi](https://github.com/gokulkrishh/expense.fyi) - Effortlessly track and manage expenses on-the-go with categorisation and logging. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★756 · 2026-12
+- [invoicerr-app/invoicerr](https://github.com/invoicerr-app/invoicerr) - Invoicerr is a freelance-focused invoicing app that lets you create quotes, generate invoices, track payments, and collect secure signatures. `AGPL-3.0` · JavaScript/TypeScript · ★739 · 2026-12
+- [ad-si/Transity](https://github.com/ad-si/Transity) - Keep track of your 💵, 🕘, 🐖, 🐄, 🍻 on your command line with the plain text accounting tool of the future! 🚀. `AGPL-3.0` · JavaScript/TypeScript · ★661 · 2026-11
+- [openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) - Open tax skills for AI: 2,000+ skills for 190+ countries and states, every figure cited to the law. Works in ChatGPT, Claude, Cursor and any MCP client. `AGPL-3.0` · JavaScript/TypeScript · ★537 · 2026-12
+- [erp-mafia/accounted](https://github.com/erp-mafia/accounted) - The Open Source ERP Built for Agents. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★514 · 2026-12
+- [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) - A source-available invoice, quote, project and time-tracking app built with Laravel. `Elastic-2.0` · PHP/Laravel · ★10.6k · 2026-12
+- [akaunting/akaunting](https://github.com/akaunting/akaunting) - Online accounting software designed for small businesses and freelancers. `BUSL-1.1` · PHP/Laravel · ★10.4k · 2026-12
+- [TNT-Likely/BeeCount](https://github.com/TNT-Likely/BeeCount) - Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP  本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP. `NOASSERTION` · Dart/Flutter/Flutter · ★3k · 2026-12
+- [metasfresh/metasfresh](https://github.com/metasfresh/metasfresh) - We do Open Source ERP - Fast, Flexible & Free Software to scale your Business. `sans licence` · Java · ★2.5k · 2026-12
+- [glink25/Cent](https://github.com/glink25/Cent) - 完全免费、开源的多人协作记账 Web App  Completely free, open-source, collaborative accounting Web App. `CC-BY-NC` · JavaScript/TypeScript · ★1.3k · 2026-12
+- [VonHoltenCodes/SlowBooks-Pro-2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026) - Free, source-available accounting: double-entry bookkeeping, invoicing, US payroll, inventory, bank feeds - desktop app with built-in multi-user Server Editi… `LicenseRef-NoSale` · Python · ★914 · 2026-12
+- [wp-erp/wp-erp](https://github.com/wp-erp/wp-erp) - An open-source ERP (Enterprise Resource Planning) solution for WordPress. `sans licence` · PHP · ★702 · 2026-12
+- [meceware/wapy.dev](https://github.com/meceware/wapy.dev) - Wapy.dev helps you track subscriptions, monitor recurring expenses, and get payment reminders in one powerful and human readable dashboard. `Commons-Clause` · JavaScript/TypeScript/Next.js · ★530 · 2026-04
+- [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) - Direct File. `CC0-1.0` · JavaScript/TypeScript · ★4.8k · 2026-06
+
+## Paiement & fintech
+
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★91.1k · 2026-12
+- [juspay/hyperswitch](https://github.com/juspay/hyperswitch) - Open source, composable payments platform  PCI compliant  SaaS and Self-host options  Enables connectivity to multiple payment, payout, fraud, vault and toke… `Apache-2.0` · Rust · ★46k · 2026-12
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landi… `MIT` · JavaScript/TypeScript · ★16.5k · 2026-12
+- [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era. `Apache-2.0` · Python · ★10.5k · 2026-12
+- [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework. `MIT` · JavaScript/TypeScript · ★8.5k · 2026-12
+- [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) - Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor. `MIT` · C#/.NET · ★7.9k · 2026-12
+- [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) - The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, 1ms local routing, USDC payments on Base & Solana via x402. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
+- [unicity-sphere/sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) - The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-… `MIT` · JavaScript/TypeScript · ★5.4k · 2026-11
+- [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) - Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a B… `MIT` · PHP · ★4.5k · 2026-12
+- [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) - Free and open-source webshop solution for hostings. `MIT` · PHP/Laravel · ★2.9k · 2026-12
+- [DigitalShieldOfficial/USDT-Payment-Gateway](https://github.com/DigitalShieldOfficial/USDT-Payment-Gateway) - A lightweight USDT/USDC payment gateway with multi-chain support, integration guides, SDK documentation, and merchant demos.轻量级 USDT/USDC 支付网关，提供多链支持、接入指南、SD… `MIT` · Python · ★2.6k · 2026-11
+- [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing. `Apache-2.0` · Go · ★2.5k · 2026-12
+- [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) - Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data qualit… `Apache-2.0` · Rust · ★1.6k · 2026-12
+- [juspay/hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) - One library  Many payment processors  Scale to multiple processors with few lines of code. `Apache-2.0` · Rust · ★1.4k · 2026-12
+- [kdeldycke/awesome-billing](https://github.com/kdeldycke/awesome-billing) - 💰 Billing & Payments knowledge for cloud platforms. `CC0-1.0` · Python · ★1.4k · 2026-12
+- [bitcart/bitcart](https://github.com/bitcart/bitcart) - Bitcart is a free and open-source self-hosted payment processor for BTC, LTC, BCH, XMR, ETH, TRX, USDT and more. `MIT` · Python · ★1k · 2026-12
+- [shetabit/payment](https://github.com/shetabit/payment) - Simple laravel payment package , supports multiple drivers. `MIT` · PHP · ★961 · 2026-09
+- [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) - 个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay. `CC-BY` · Non précisé · ★830 · 2026-12
+- [RushB-fr/freekiosk](https://github.com/RushB-fr/freekiosk) - FreeKiosk - Open-Source Android Kiosk Mode & Tablet Lockdown App for Digital Signage, Dashboards, POS & Single-Purpose Devices. Free Alternative to Fully Kio… `MIT` · JavaScript/TypeScript · ★786 · 2026-12
+- [billabear/billabear](https://github.com/billabear/billabear) - Subscription Management and Billing System. `Apache-2.0` · PHP · ★761 · 2026-09
+- [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) - Complete Ethereum library and wallet implementation in JavaScript. `MIT` · JavaScript/TypeScript · ★8.7k · 2026-06
+- [coinbase/x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP. `Apache-2.0` · JavaScript/TypeScript · ★188 · 2026-12
+- [ali-zahedi/az-iranian-bank-gateways](https://github.com/ali-zahedi/az-iranian-bank-gateways) - درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با استفاده از پایتون. `MIT` · Python · ★620 · 2026-02
+- [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) - Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support. `GPL-3.0` · PHP/Laravel · ★1.3k · 2026-12
+- [lakasir/lakasir](https://github.com/lakasir/lakasir) - POS open-source, simple things only need simple solutions. `GPL-3.0` · PHP/Laravel · ★926 · 2026-12
+- [vsys-host/shkeeper.io](https://github.com/vsys-host/shkeeper.io) - SHKeeper is a self-hosted and open-source cryptocurrency gateway payment processor. It's integrate with popular CMS, any e-commerce, your own code or product. `GPL-3.0` · Python/Django · ★658 · 2026-09
+- [itflow-org/itflow](https://github.com/itflow-org/itflow) - All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location… `AGPL-3.0` · PHP · ★1.1k · 2026-12
+- [saleor/storefront](https://github.com/saleor/storefront) - Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS. `FSL-1.1` · JavaScript/TypeScript/Next.js · ★1.7k · 2026-12
+- [tngoman/Store-POS](https://github.com/tngoman/Store-POS) - Modern Electron Point of Sale — React till, Express + SQLite API, LAN multi-terminal, catalog/photos, and Windows installer. `sans licence` · JavaScript/TypeScript · ★1.1k · 2026-10
+- [TareqMonwer/Django-School-Management](https://github.com/TareqMonwer/Django-School-Management) - Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admissions, and track results effortlessly,… `sans licence` · Python/Django · ★598 · 2026-11
+- [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) - Rust full node implementation of the Fuel v2 protocol. `Apache-2.0` · Rust · ★56.7k · 2026-12
+- [ai/nanoid](https://github.com/ai/nanoid) - A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript. `MIT` · JavaScript/TypeScript · ★27.1k · 2026-11
+- [foundry-rs/foundry](https://github.com/foundry-rs/foundry) - Blazing fast, portable and modular toolkit for Ethereum application development, written in Rust. `Apache-2.0` · Rust · ★10.8k · 2026-12
+- [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) - Lightweight Java and Android library for integration with Ethereum clients. `Apache-2.0` · Java/Gradle · ★5.4k · 2026-12
+- [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) - Nimbus: an Ethereum Execution Client for Resource-Restricted Devices. `Apache-2.0` · Swift/iOS · ★637 · 2026-12
+- [erigontech/erigon](https://github.com/erigontech/erigon) - Ethereum implementation on the efficiency frontier. `LGPL-3.0` · Go · ★3.6k · 2026-12
+- [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) - Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, u… `MIT` · Rust · ★5.2k · 2025-12
+- [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. `AGPL-3.0` · Go · ★13.4k · 2026-11
+- [ethereum/pm](https://github.com/ethereum/pm) - Project Management: Meeting notes and agenda items. `NOASSERTION` · Python · ★1.9k · 2026-12
+- [slowmist/Blockchain-dark-forest-selfguard-handbook](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook) - Blockchain dark forest selfguard handbook. Master these, master the security of your cryptocurrency. `sans licence` · Non précisé · ★6.9k · 2025-10
 
 ## Trading & marchés
 
@@ -25,65 +133,46 @@
 - [beamivalice/sushi](https://github.com/beamivalice/sushi) - Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bit… `MIT` · Zig · ★602 · 2026-12
 - [jackson-cmd/risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) - AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2… `MIT` · Python · ★528 · 2026-12
 - [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) - An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. `Apache-2.0` · Python · ★7.4k · 2026-02
+- [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) - Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity. `MIT` · Python · ★6.2k · 2026-07
 - [hopit-ai/india-trade-cli](https://github.com/hopit-ai/india-trade-cli) - Vibe Trading , agentic AI trading platform for Indian markets. 7 LLM analyst agents analyze stocks in parallel, debate bull vs bear, and deliver trade plans.… `MIT` · Python · ★138 · 2026-09
 - [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) - Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC. `sans licence` · Python · ★48.6k · 2026-12
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance). `sans licence` · Python · ★31.1k · 2026-12
 - [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) - A collection of full time roles in SWE, Quant, and PM for new grads. `sans licence` · Non précisé · ★18.4k · 2026-12
 - [edtechre/pybroker](https://github.com/edtechre/pybroker) - Algorithmic Trading in Python with Machine Learning. `Commons-Clause` · Python · ★3.7k · 2026-12
+- [jackson-cmd/zeus-options-terminal](https://github.com/jackson-cmd/zeus-options-terminal) - Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz ·… `PolyForm` · Python · ★518 · 2026-12
 - [164149043/AlphaCouncil](https://github.com/164149043/AlphaCouncil) - 多智能体股票分析决策系统，需Gemini、DeepSeek、聚合数据这三个平台的API来获取数据后进行分析决策和参考意见。. `sans licence` · JavaScript/TypeScript · ★336 · 2026-02
 
-## Paiement & fintech
+## Finances personnelles, budget
 
-- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★91.1k · 2026-12
-- [juspay/hyperswitch](https://github.com/juspay/hyperswitch) - Hyperswitch: open-source payments infrastructure that routes across Stripe, Adyen and 120+ processors. `Apache-2.0` · Rust · ★46k · 2026-12
-- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landi… `MIT` · JavaScript/TypeScript · ★16.5k · 2026-12
-- [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era. `Apache-2.0` · Python · ★10.5k · 2026-12
-- [markdoc/markdoc](https://github.com/markdoc/markdoc) - A powerful, flexible, Markdown-based authoring framework. `MIT` · JavaScript/TypeScript · ★8.5k · 2026-12
-- [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) - Accept Bitcoin payments. Free, open-source self-hosted, Bitcoin payment processor. `MIT` · C#/.NET · ★7.9k · 2026-12
-- [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter) - The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, 1ms local routing, USDC payments on Base & Solana via x402. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
-- [unicity-sphere/sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) - The SDK for autonomous economic agents. Give an agent an identity, a wallet, and the ability to find, negotiate with, and settle with other agents - peer-to-… `MIT` · JavaScript/TypeScript · ★5.4k · 2026-11
-- [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) - Open Source Point of Sale is a web-based point of sale system. The application is written in PHP, uses MySQL (or MariaDB) as the data storage back-end, and h… `MIT` · PHP · ★4.5k · 2026-12
-- [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) - Free and open-source webshop solution for hostings. `MIT` · PHP/Laravel · ★2.9k · 2026-12
-- [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing. `Apache-2.0` · Go · ★2.5k · 2026-12
-- [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) - Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data qualit… `Apache-2.0` · Rust · ★1.6k · 2026-12
-- [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) - Complete Ethereum library and wallet implementation in JavaScript. `MIT` · JavaScript/TypeScript · ★8.7k · 2026-06
-- [coinbase/x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP. `Apache-2.0` · JavaScript/TypeScript · ★188 · 2026-12
-- [getlago/lago](https://github.com/getlago/lago) - Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics. `AGPL-3.0` · Go · ★11k · 2026-12
-- [saleor/storefront](https://github.com/saleor/storefront) - Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS. `FSL-1.1` · JavaScript/TypeScript/Next.js · ★1.7k · 2026-12
-- [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) - Rust full node implementation of the Fuel v2 protocol. `Apache-2.0` · Rust · ★56.7k · 2026-12
-- [ai/nanoid](https://github.com/ai/nanoid) - A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript. `MIT` · JavaScript/TypeScript · ★27.1k · 2026-11
-- [foundry-rs/foundry](https://github.com/foundry-rs/foundry) - Blazing fast, portable and modular toolkit for Ethereum application development, written in Rust. `Apache-2.0` · Rust · ★10.8k · 2026-12
-- [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) - Lightweight Java and Android library for integration with Ethereum clients. `Apache-2.0` · Java/Gradle · ★5.4k · 2026-12
-- [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) - Nimbus: an Ethereum Execution Client for Resource-Restricted Devices. `Apache-2.0` · Swift/iOS · ★637 · 2026-12
-- [erigontech/erigon](https://github.com/erigontech/erigon) - Ethereum implementation on the efficiency frontier. `LGPL-3.0` · Go · ★3.6k · 2026-12
-- [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) - Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, u… `MIT` · Rust · ★5.2k · 2025-12
-- [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. `AGPL-3.0` · Go · ★13.4k · 2026-11
-- [ethereum/pm](https://github.com/ethereum/pm) - Project Management: Meeting notes and agenda items. `NOASSERTION` · Python · ★1.9k · 2026-12
-- [slowmist/Blockchain-dark-forest-selfguard-handbook](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook) - Blockchain dark forest selfguard handbook. Master these, master the security of your cryptocurrency. `sans licence` · Non précisé · ★6.9k · 2025-10
-
-## Facturation, comptabilité, ERP
-
-- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、C… `MIT` · Java/Maven · ★40.8k · 2026-12
-- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
-- [odoo/odoo](https://github.com/odoo/odoo) - Odoo. Open Source Apps To Grow Your Business. `LGPL-2.1` · Python · ★56.3k · 2026-12
-- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.8k · 2026-12
-- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-12
-- [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manage, and export invoices and quotes easi… `MIT` · JavaScript/TypeScript · ★1.7k · 2026-12
-- [al1abb/invoify](https://github.com/al1abb/invoify) - An invoice generator app built using Next.js, Typescript, and Shadcn. `MIT` · JavaScript/TypeScript/Next.js · ★6.4k · 2026-08
-- [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP). `GPL-3.0` · Python · ★41.9k · 2026-12
-- [frappe/hrms](https://github.com/frappe/hrms) - Open Source HR and Payroll Software. `GPL-3.0` · Python · ★9.2k · 2026-12
-- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) - Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, account… `GPL-3.0` · PHP · ★7.9k · 2026-12
-- [hledgerorg/hledger](https://github.com/hledgerorg/hledger) - Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. `GPL-3.0` · Non précisé · ★4.9k · 2026-12
-- [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
-- [kimai/kimai](https://github.com/kimai/kimai) - Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, cr… `AGPL-3.0` · PHP/Symfony · ★5.2k · 2026-12
-- [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) - 💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave. `AGPL-3.0` · JavaScript/TypeScript · ★4.3k · 2026-12
-- [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) - Open Source Invoicing Solution for Individuals & Businesses. `AGPL-3.0` · PHP/Laravel · ★2.1k · 2026-12
-- [datadrivenconstruction/OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) - Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data… `AGPL-3.0` · JavaScript/TypeScript · ★1.6k · 2026-12
-- [midday-ai/midday](https://github.com/midday-ai/midday) - Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers. `AGPL-3.0` · JavaScript/TypeScript · ★15.2k · 2026-06
-- [invoicerr-app/invoicerr](https://github.com/invoicerr-app/invoicerr) - Invoicerr is a freelance-focused invoicing app that lets you create quotes, generate invoices, track payments, and collect secure signatures. `AGPL-3.0` · JavaScript/TypeScript · ★739 · 2026-12
-- [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) - A source-available invoice, quote, project and time-tracking app built with Laravel. `Elastic-2.0` · PHP/Laravel · ★10.6k · 2026-12
-- [akaunting/akaunting](https://github.com/akaunting/akaunting) - Online accounting software designed for small businesses and freelancers. `BUSL-1.1` · PHP/Laravel · ★10.4k · 2026-12
-- [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) - Direct File. `CC0-1.0` · JavaScript/TypeScript · ★4.8k · 2026-06
+- [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app. `MIT` · JavaScript/TypeScript · ★30.7k · 2026-12
+- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
+- [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) - Your web application for managing personal data. `MIT` · PHP/Symfony · ★4.2k · 2026-12
+- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Free and Open Source Alternative to Splitwise. Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★3.1k · 2026-12
+- [kevinschaich/mintable](https://github.com/kevinschaich/mintable) - 🍃 Automate your personal finances – for free, with no ads, and no data collection. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-10
+- [oss-apps/split-pro](https://github.com/oss-apps/split-pro) - Open source alternative to Splitwise. `MIT` · JavaScript/TypeScript/Next.js · ★1.5k · 2026-12
+- [RIP-Comm/sossoldi](https://github.com/RIP-Comm/sossoldi) - "Sossoldi" is a wealth management / personal finance / Net Worth tracking app, made with Flutter. `MIT` · Dart/Flutter/Flutter · ★1.4k · 2026-11
+- [surajverma/homehub](https://github.com/surajverma/homehub) - Self-hosted family dashboard with shared notes, shopping lists, chore tracker, expense tracker, media downloader, and more — all on your local network. `MIT` · Python · ★1.3k · 2026-11
+- [piggyvault/piggyvault](https://github.com/piggyvault/piggyvault) - Family finance management app. `MIT` · Dart/Flutter · ★547 · 2026-12
+- [Pool-Of-Tears/GreenStash](https://github.com/Pool-Of-Tears/GreenStash) - Simple FOSS android app to help you plan and manage your savings goals easily and establish the habit of saving money. `MIT` · Kotlin/Android/Gradle · ★793 · 2026-08
+- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★9k · 2026-12
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - Firefly III: a personal finances manager. `AGPL-3.0` · PHP/Laravel · ★25.4k · 2026-12
+- [we-promise/sure](https://github.com/we-promise/sure) - Open-source self-hostable personal finance app, community fork of the abandoned Maybe Finance project. `AGPL-3.0` · Ruby/Rails · ★19.1k · 2026-12
+- [moneymanagerex/moneymanagerex](https://github.com/moneymanagerex/moneymanagerex) - Money Manager Ex is an easy to use, money management application built with wxWidgets. `GPL-2.0` · C/C++ · ★2.3k · 2026-12
+- [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. `AGPL-3.0` · Rust · ★9.9k · 2026-12
+- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍. `AGPL-3.0` · JavaScript/TypeScript · ★9.8k · 2026-12
+- [securo-finance/securo](https://github.com/securo-finance/securo) - Open-source self-hosted personal finance manager for tracking accounts, budgets, investments, assets, bank sync, and financial goals while keeping complete o… `AGPL-3.0` · Python · ★4.8k · 2026-12
+- [flow-mn/flow](https://github.com/flow-mn/flow) - A personal finance tracker app built with love, and Flutter. `GPL-3.0` · Dart/Flutter/Flutter · ★527 · 2026-11
+- [ananthakumaran/paisa](https://github.com/ananthakumaran/paisa) - Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi. `AGPL-3.0` · Go/SvelteKit · ★3.2k · 2026-12
+- [Tanq16/ExpenseOwl](https://github.com/Tanq16/ExpenseOwl) - Extremely simple, self-hosted expense tracker with a beautiful UI. `MIT` · JavaScript/TypeScript · ★1.5k · 2025-10
+- [jameskokoska/Cashew](https://github.com/jameskokoska/Cashew) - 💸 An app created to help users manage a budget and purchases. `GPL-3.0` · Dart/Flutter · ★4.9k · 2026-03
+- [TheAxelander/OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) - OpenBudgeteer is a budgeting app based on the Bucket Budgeting Principle. `AGPL-3.0` · C#/.NET · ★977 · 2026-11
+- [open-net-worth-ai/open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) - Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. `AGPL-3.0` · Python · ★916 · 2026-12
+- [eitchtee/WYGIWYH](https://github.com/eitchtee/WYGIWYH) - A simple but powerful self-hosted finance tracker. `AGPL-3.0` · Python · ★914 · 2026-12
+- [teelur/budget-board](https://github.com/teelur/budget-board) - A simple app for tracking monthly spending and working towards financial goals. `AGPL-3.0` · C#/.NET · ★908 · 2026-12
+- [EnhancedJax/Bagels](https://github.com/EnhancedJax/Bagels) - Powerful expense tracker that lives in your terminal. `GPL-3.0` · Python · ★3k · 2025-07
+- [DumbWareio/DumbBudget](https://github.com/DumbWareio/DumbBudget) - A stupid simple budget app! `GPL-3.0` · JavaScript/TypeScript · ★341 · 2025-11
+- [whisper-money/whisper-money](https://github.com/whisper-money/whisper-money) - Understand your personal finances. Forget Excels, try Whisper Money. `CC-BY-NC` · PHP/Laravel · ★1.2k · 2026-12
+- [Kaashier-Dev/Pursenal](https://github.com/Kaashier-Dev/Pursenal) - A FOSS, Cross-Platform Money Management App. `LicenseRef-NoSale` · Dart/Flutter/Flutter · ★51 · 2026-09
 
 ## E-commerce & boutique
 
@@ -95,26 +184,20 @@
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) - Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend… `Apache-2.0` · Python · ★21.2k · 2026-12
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
+- [antiwork/gumroad](https://github.com/antiwork/gumroad) - See what sticks. `MIT` · Ruby/Rails · ★10.3k · 2026-12
+- [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) - This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start thi… `Apache-2.0` · Python/Django · ★4.5k · 2026-10
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw. `MIT` · Python · ★3.8k · 2026-12
 - [lunarphp/lunar](https://github.com/lunarphp/lunar) - An open-source package that brings the power of modern headless e-commerce functionality to Laravel. `MIT` · PHP · ★3.8k · 2026-12
 - [vuestorefront/storefront-ui](https://github.com/vuestorefront/storefront-ui) - A frontend library for React and Vue that helps developers quickly build fast, accessible, and beautiful storefronts. Made with 💚 by Vue Storefront team and… `MIT` · JavaScript/TypeScript · ★2.8k · 2026-11
+- [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) - Open-source Linux server OS for self-hosting, handling service discovery, installation, network configuration, backups, and health monitoring through a commu… `MIT` · Rust · ★2k · 2026-12
+- [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) - A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best… `Apache-2.0` · Python · ★1.6k · 2026-12
 - [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) - DroidDeck brings the SteamOS experience to Android: Steam Gaming Mode, full Linux desktop, integration with GOG, Epic Games, Xbox, and other storefronts, Ste… `GPL-3.0` · Kotlin/Android/Gradle · ★23.5k · 2026-12
-- [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie) - Mealie is a self hosted recipe manager, meal planner and shopping list with a RestAPI backend and a reactive frontend built in Vue for a pleasant user experi… `AGPL-3.0` · Python · ★14.1k · 2026-12
-- [TomBursch/kitchenowl](https://github.com/TomBursch/kitchenowl) - KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping… `AGPL-3.0` · Dart/Flutter · ★3.9k · 2026-11
+- [aleksey-hoffman/sigma-file-manager](https://github.com/aleksey-hoffman/sigma-file-manager) - Free, open-source modern file manager for Windows and Linux with smart global search, tabs, split view, LAN sharing, extensions marketplace, and quick preview. `GPL-3.0` · JavaScript/TypeScript · ★7.1k · 2026-12
+- [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) - Modular, open-source logistics and supply chain operating system with fleet tracking, order management, and an extension marketplace. `AGPL-3.0` · JavaScript/TypeScript · ★5.1k · 2026-12
+- [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server) - Part-DB is an Open source inventory management system for your electronic components. `AGPL-3.0` · PHP/Symfony · ★1.9k · 2026-11
+- [smartstore/Smartstore](https://github.com/smartstore/Smartstore) - A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10. `AGPL-3.0` · C#/.NET · ★1.7k · 2026-12
 - [givanz/Vvveb](https://github.com/givanz/Vvveb) - Powerful and easy to use cms to build websites, blogs or ecommerce stores. `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-10
-- [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) - Application for managing recipes, planning meals, building shopping lists and much much more! `Commons-Clause` · JavaScript/TypeScript/Django · ★8.8k · 2026-12
+- [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) - Open-source online marketplace connecting farmers and food hubs directly with individuals and local businesses, offering an alternative to concentrated agri-… `AGPL-3.0` · Ruby/Rails · ★1.3k · 2026-12
+- [fajarghifar/inventory-management-system](https://github.com/fajarghifar/inventory-management-system) - ✍Building an Inventory Management System with Laravel 10. `sans licence` · PHP/Laravel · ★526 · 2026-09
 - [chatgptuk/ldc-shop](https://github.com/chatgptuk/ldc-shop) - Linux DO Credit Virtual Goods Shop. `sans licence` · JavaScript/TypeScript/Next.js · ★499 · 2026-10
-
-## Finances personnelles, budget
-
-- [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app. `MIT` · JavaScript/TypeScript · ★30.7k · 2026-12
-- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
-- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Free and Open Source Alternative to Splitwise. Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★3.1k · 2026-12
-- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★9k · 2026-12
-- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - Firefly III: a personal finances manager. `AGPL-3.0` · PHP/Laravel · ★25.4k · 2026-12
-- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone). `AGPL-3.0` · Ruby/Rails · ★19.1k · 2026-12
-- [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. `AGPL-3.0` · Rust · ★9.9k · 2026-12
-- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍. `AGPL-3.0` · JavaScript/TypeScript · ★9.8k · 2026-12
-- [jameskokoska/Cashew](https://github.com/jameskokoska/Cashew) - An app created to help users manage a budget and purchases. `GPL-3.0` · Dart/Flutter · ★4.9k · 2026-03
-- [DumbWareio/DumbBudget](https://github.com/DumbWareio/DumbBudget) - A stupid simple budget app! `GPL-3.0` · JavaScript/TypeScript · ★341 · 2025-11
-- [Kaashier-Dev/Pursenal](https://github.com/Kaashier-Dev/Pursenal) - A FOSS, Cross-Platform Money Management App. `NOASSERTION` · Dart/Flutter/Flutter · ★51 · 2026-09
+- [skr-shop/manuals](https://github.com/skr-shop/manuals) - Do design No code 💻📱🛒📚. `sans licence` · JavaScript/TypeScript · ★2.5k · 2025-12

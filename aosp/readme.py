@@ -99,9 +99,9 @@ def write_lists(projects):
 
 HEADER = """# Awesome Open Source Projet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Ne jamais commencer un projet de zéro. {n} dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev) et [bestgithubrepositories.com](https://bestgithubrepositories.com), classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
+> Ne jamais commencer un projet de zéro. {n} dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le {date} · {verifies} dépôts vérifiés (licence, dernier commit) · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le {date} · {verifies} dépôts vérifiés (licence, dernier commit) · {couverture} · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -120,7 +120,7 @@ Python 3.10+ et rien d'autre : pas de dépendance à installer. Options utiles :
 | Activité | Date du dernier commit, archivage | 15 % |
 | Popularité | Étoiles GitHub | 10 % |
 | Technologie | Langage principal et fichiers racine (composer.json, artisan, go.mod…) comparés au profil d'équipe | 10 % |
-| Consensus | Présent sur les deux sites | 5 % |
+| Consensus | Retenu par au moins deux sélections (les deux sites, la liste awesome) | 5 % |
 
 Les **usages** : `noyau` (forker et vendre : licences non libres et dépôts sans licence exclus), `pile` (dépendance), `reference` (s'inspirer sans copier : tout est permis à la lecture).
 
@@ -140,12 +140,22 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 FOOTER = """
 ## Sources et attribution
 
-Les sélections viennent de [opensourceprojects.dev](https://www.opensourceprojects.dev) et de [bestgithubrepositories.com](https://bestgithubrepositories.com) ; chaque fiche de `data/projects.jsonl` garde le lien vers la page source. Les descriptions sont celles des sites ou des dépôts. La collecte respecte les `robots.txt` des deux sites, s'identifie par son User-Agent et attend une seconde entre deux pages. Les informations de licence sont indicatives : vérifiez la licence du commit que vous forkez.
+Les sélections viennent de [opensourceprojects.dev](https://www.opensourceprojects.dev), de [bestgithubrepositories.com](https://bestgithubrepositories.com) et de la liste [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools) (licence MIT, outils présentés sur [digitalescapetools.com](https://digitalescapetools.com)) ; s'y ajoutent les dépôts trouvés par l'API de recherche GitHub sur des topics choisis besoin par besoin (au moins 500 étoiles, le 5e centile des sélections éditoriales ; actifs depuis moins de 18 mois). Chaque fiche de `data/projects.jsonl` garde le lien vers sa page source. Les descriptions sont celles des sources ou des dépôts. La collecte respecte les `robots.txt`, s'identifie par son User-Agent et attend une seconde entre deux pages ; le sitemap de chaque site sert à vérifier qu'aucune fiche n'est oubliée ([data/couverture.json](data/couverture.json)). Les informations de licence sont indicatives : vérifiez la licence du commit que vous forkez.
 
 ## Licence
 
 Code sous licence [MIT](LICENSE). Classement, taxonomie et annotations sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Les descriptions reprises restent la propriété de leurs auteurs. Détail : [docs/LICENCES.md](docs/LICENCES.md).
 """
+
+
+def coverage_line():
+    """« sitemaps : 3 205/3 205 et 1 955/1 955 fiches lues » d'après data/couverture.json (écrit par aosp scrape)."""
+    path = DATA / "couverture.json"
+    if not path.exists():
+        return "couverture des sitemaps non mesurée"
+    cov = json.loads(path.read_text(encoding="utf-8"))
+    parts = [f"{c['fiches_lues']:,}/{c['fiches_du_sitemap']:,}".replace(",", " ") + f" sur {name}" for name, c in sorted(cov.items())]
+    return "fiches des sitemaps lues : " + " et ".join(parts)
 
 
 def generate():
@@ -157,7 +167,7 @@ def generate():
     toc = "\n".join(f"- [{d}](#{gh_anchor(d)}) ({sum(map(len, by_dom[d].values()))})" for d in order)
     stats = json.loads((DATA / "stats.json").read_text(encoding="utf-8")) if (DATA / "stats.json").exists() else {}
     dn = domain_needs()
-    parts = [HEADER.format(n=len(projects), date=stats.get("genere_le", dt.date.today().isoformat()),
+    parts = [HEADER.format(n=len(projects), date=stats.get("genere_le", dt.date.today().isoformat()), couverture=coverage_line(),
                            verifies=stats.get("verifies", 0), toc=toc)]
     for d in order:
         subs = by_dom[d]
