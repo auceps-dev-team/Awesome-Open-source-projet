@@ -352,9 +352,9 @@
     "inscription"
    ],
    "en": [
-    "\\bforms?\\b",
+    "(?<!long-)(?<!long )(?<!short-)(?<!short )(?<!free-)(?<!free )\\bforms?\\b(?! of\\b)",
     "form builder",
-    "survey",
+    "(?<!literature )survey(?!s? (of|on)\\b)(?!bench)",
     "questionnaire",
     "(field|mobile|offline) data collection",
     "data collection (apps?|tools?|forms?|surveys?)",

@@ -217,23 +217,21 @@
 
 ## Formulaires, enquêtes, collecte terrain
 
-`formulaires` · 17 projets · mots-clés : formulaire, formulaires, enquête, sondage, collecte, terrain, questionnaire, recensement
+`formulaires` · 13 projets · mots-clés : formulaire, formulaires, enquête, sondage, collecte, terrain, questionnaire, recensement
 
 - [PostHog/posthog](https://github.com/PostHog/posthog) - PostHog, the open-source product analytics platform with 800+ contributors. `MIT` · Python/Django · ★41.4k · 2026-12
 - [filamentphp/filament](https://github.com/filamentphp/filament) - An open-source framework for building polished, maintainable business software with Laravel. `MIT` · PHP · ★32.6k · 2026-12
 - [datalab-to/chandra](https://github.com/datalab-to/chandra) - OCR model that handles complex tables, forms, handwriting with full layout. `Apache-2.0` · Python · ★12.8k · 2026-12
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) - FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platform… `MIT` · JavaScript/TypeScript · ★8.6k · 2026-11
-- [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) - A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and… `MIT` · Python · ★7.7k · 2026-10
 - [laravel/prompts](https://github.com/laravel/prompts) - Beautiful and user-friendly forms for your command-line PHP applications. `MIT` · PHP · ★736 · 2026-12
 - [javahuang/SurveyKing](https://github.com/javahuang/SurveyKing) - One command to deploy a more powerful, self‑hosted alternative to SurveyMonkey. `MIT` · Java · ★4k · 2026-08
 - [loresoft/Blazilla](https://github.com/loresoft/Blazilla) - A library for using FluentValidation with Blazor EditForm components. Provides seamless integration between FluentValidation and Blazor forms with support fo… `MIT` · C#/.NET · ★125 · 2026-11
-- [AutoTrustAI/PaperGuru-Benchmark](https://github.com/AutoTrustAI/PaperGuru-Benchmark) - Lifecycle-Aware Memory for long-horizon LLM agents — 66.05% on PaperBench, 94.66% on SurveyBench, 10 peer-reviewed acceptances at FSE/ICML/TOSEM/AEI/ICoGB. `MIT` · Non précisé · ★1.3k · 2026-06
 - [streetcomplete/StreetComplete](https://github.com/streetcomplete/StreetComplete) - Easy to use OpenStreetMap editor for Android and iOS. `GPL-3.0` · Kotlin/Android/Gradle · ★5.2k · 2026-11
 - [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) - Free and open-source PDF editor for Windows with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and… `GPL-3.0` · C#/.NET · ★4.5k · 2026-11
 - [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) - 🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create… `GPL-2.0` · JavaScript/TypeScript · ★3.8k · 2026-12
 - [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - Beautiful Open-Source Form Builder. `AGPL-3.0` · PHP · ★4k · 2026-12
 - [Budibase/budibase](https://github.com/Budibase/budibase) - AI agents, automations and apps that run your operations. Model agnostic. `BUSL-1.1` · JavaScript/TypeScript · ★28.5k · 2026-12
-- [Tencent-Hunyuan/MovieRoll](https://github.com/Tencent-Hunyuan/MovieRoll) - MovieRoll is a systematic framework for rolling out long-form videos, from a supervised Base model to a few-step Distilled model. `NOASSERTION` · Python · ★594 · 2026-11
+- [aakashv8900/amazon_price_tracker](https://github.com/aakashv8900/amazon_price_tracker) - It is a web app which provides the user a HTML Form that asks for user’s name, link of the desired Amazon product, desired price and user’s email address. Wh… `Apache-2.0` · Python · ★43 · 2022-01
 
 ## Vidéo, audio, image, voix
 

@@ -143,8 +143,15 @@ class TestTaxonomy(unittest.TestCase):
                      "No ads, no tracking, no data collection, no crapware",
                      "All-in-one IoT platform for data collection, processing, visualization"):
             self.assertNotIn("formulaires", taxonomy.needs_for(desc), desc)
+        # « form » et « survey » ont d'autres sens : contenu long, revue de littérature, banc d'essai.
+        for desc in ("A desktop application for turning long-form video or audio recordings into shorts",
+                     "A workspace for creating long-form, SEO-optimized blog content",
+                     "Returns results in the form of graphs", "94.66% on SurveyBench", "A survey of LLM-based agents"):
+            self.assertNotIn("formulaires", taxonomy.needs_for(desc), desc)
         # L'intention d'origine (collecte de terrain, recensement) reste couverte.
-        for desc in ("Offline data collection app for health workers", "ODK Collect for Android", "KoBoToolbox server"):
+        for desc in ("Offline data collection app for health workers", "ODK Collect for Android", "KoBoToolbox server",
+                     "Beautiful Open-Source Form Builder", "LimeSurvey – A powerful, open-source survey platform",
+                     "Beautiful and user-friendly forms for your command-line PHP applications"):
             self.assertIn("formulaires", taxonomy.needs_for(desc), desc)
         # Les mots génériques ne servent plus à élargir une requête de formulaires.
         u = search.understand("créateur de formulaires et enquêtes")
