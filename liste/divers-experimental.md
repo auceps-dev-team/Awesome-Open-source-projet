@@ -1,6 +1,6 @@
 # Divers & expérimental
 
-[← Retour au README](../README.md) · 571 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 570 projets, triés par qualité (licence, activité, popularité).
 
 ## Divers
 
@@ -512,7 +512,6 @@
 - [biolab/orange3](https://github.com/biolab/orange3) - Orange: workflow-based data mining without programming or math. `NOASSERTION` · Python · ★? · 2026-12
 - [dmester/jdenticon](https://github.com/dmester/jdenticon) - Unique Geometric Avatar Generator. `MIT` · JavaScript/TypeScript · ★? · 2024-05
 - [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert) - A simple zero-config tool to make locally trusted development certificates with ... `BSD-3-Clause` · Go · ★? · 2024-04
-- [Kaashier-Dev/Pursenal](https://github.com/Kaashier-Dev/Pursenal) - A FOSS, Cross-Platform Money Management App. `NOASSERTION` · Dart/Flutter/Flutter · ★? · 2026-09
 - [mikekazakov/nimble-commander](https://github.com/mikekazakov/nimble-commander) - A dual-pane macOS file manager with keyboard-driven navigation. `NOASSERTION` · Swift/iOS · ★? · 2026-11
 - [NawfalMotii79/PLFM_RADAR](https://github.com/NawfalMotii79/PLFM_RADAR) - Open-source, low-cost 10.5 GHz PLFM phased array RADAR system. `NOASSERTION` · Python · ★? · 2026-10
 - [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) - Make Your $10 Mouse Better Than an Apple Trackpad. `NOASSERTION` · Non précisé · ★? · 2026-12

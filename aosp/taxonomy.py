@@ -7,7 +7,9 @@ from .store import DATA
 
 # Domaine principal : premier motif trouvé gagne (l'ordre est la priorité). Sert au README et à l'arbre.
 TREE = [
-    ("Commerce & finance", "Facturation, comptabilité, ERP", r"invoic|accounting|bookkeep|\berp\b|ledger|expense|budget app|finance manager|personal finance|\btax(es)?\b|payroll"),
+    # En tête : une appli de budget écrit souvent « expense », qui l'enverrait sinon en facturation.
+    ("Commerce & finance", "Finances personnelles, budget", r"personal.financ|\bbudget(s|ing)? ?(app|tracker|manager|planner)|manage (a|your)( \w+)? budget|\bbudget your\b|money.?manag|financ\w* (manager|tracker)|expenses?.?track|net.?worth|wealth.?(manag|track)|savings? goals?|subscriptions? track|(share|split)\w* (the )?(expenses|bills|costs)|splitwise"),
+    ("Commerce & finance", "Facturation, comptabilité, ERP", r"invoic|accounting|bookkeep|\berp\b|ledger|expense|\btax(es)?\b|payroll"),
     ("Commerce & finance", "Paiement & fintech", r"payment|\bpos\b|point of sale|\bwallets?\b(?! card)|stripe|mobile money|checkout|billing|\bcrypto(currenc\w+)?\b|bitcoin|blockchain|\bdefi\b|ethereum"),
     ("Commerce & finance", "E-commerce & boutique", r"e-?commerce|\bshop(ping|s)?\b|storefront|online store|marketplace|\bcart\b|shopify|woocommerce|inventory management|product catalog"),
     ("Commerce & finance", "Trading & marchés", r"trading|\bstock (market|analysis|trading)|\bquant(itative)?\b|backtest|market data|forex"),

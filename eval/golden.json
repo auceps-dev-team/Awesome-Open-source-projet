@@ -1,5 +1,5 @@
 {
-  "_lisez_moi": "Requêtes de contrôle écrites AVANT de régler le classement. Les attendus viennent de la feuille de route 2027 (choix vérifiés à la main : licence, activité). Limite connue : ces choix ont été faits à partir du même catalogue, donc ce jeu mesure la cohérence, pas la découverte. Les références adoptées du journal s'ajoutent automatiquement.",
+  "_lisez_moi": "Requêtes de contrôle écrites AVANT de régler le classement. Les attendus viennent de la feuille de route 2027 (choix vérifiés à la main : licence, activité). Limite connue : ces choix ont été faits à partir du même catalogue, donc ce jeu mesure la cohérence, pas la découverte. Les références adoptées du journal s'ajoutent automatiquement. Les trois cas « finances personnelles » ont été écrits avant le correctif du 2026-12-05 ; mesuré ce jour-là, le budget mobile (cashew) et le patrimoine (wealthfolio, ghostfolio) sortaient au-delà du rang 20, le budget auto-hébergé (actual) passait déjà au rang 3.",
   "seuil": 0.8,
   "requetes": [
     {"requete": "logiciel de facturation et devis pour PME", "attendus": ["InvoiceShelf/InvoiceShelf", "al1abb/invoify"], "k": 5},
@@ -15,6 +15,9 @@
     {"requete": "gestion des membres d'église et cotisations", "attendus": ["ChurchCRM/CRM"], "k": 5},
     {"requete": "réservation hôtel résidences meublées", "attendus": ["Qloapps/QloApps"], "k": 5},
     {"requete": "transcription de notes vocales hors ligne", "usage": "pile", "attendus": ["k2-fsa/sherpa-onnx"], "k": 10},
-    {"requete": "API WhatsApp auto-hébergée", "usage": "pile", "attendus": ["devlikeapro/waha"], "k": 10}
+    {"requete": "API WhatsApp auto-hébergée", "usage": "pile", "attendus": ["devlikeapro/waha"], "k": 10},
+    {"requete": "gestion de budget et suivi des dépenses sur mobile android", "attendus": ["jameskokoska/cashew"], "k": 5},
+    {"requete": "application de budget personnel auto-hébergée", "attendus": ["actualbudget/actual", "firefly-iii/firefly-iii"], "k": 5},
+    {"requete": "suivi de patrimoine et investissements", "attendus": ["wealthfolio/wealthfolio", "ghostfolio/ghostfolio"], "k": 5}
   ]
 }

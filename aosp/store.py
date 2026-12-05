@@ -1,5 +1,6 @@
 """Lecture / écriture des fichiers de données (JSON Lines, triés, diff-friendly)."""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -9,7 +10,15 @@ RAW = DATA / "raw"
 PROJECTS = DATA / "projects.jsonl"
 ENRICHMENT = DATA / "enrichment.jsonl"
 INDEX = DATA / "index.sqlite"
-JOURNAL = ROOT / "docs" / "journal" / "references.jsonl"
+# Journal privé : il nomme les projets du client, il ne doit jamais partir avec ce dépôt public.
+# Par défaut hors du dépôt ; AOSP_JOURNAL peut pointer vers un dépôt d'équipe privé.
+JOURNAL = Path(os.environ.get("AOSP_JOURNAL") or Path.home() / ".aosp" / "references.jsonl").expanduser()
+
+
+def journal_in_repo(path=None):
+    """Vrai si le journal est rangé dans ce dépôt (et risque donc d'être publié au prochain commit)."""
+    path = Path(path or JOURNAL).resolve()
+    return ROOT == path or ROOT in path.parents
 
 
 def utf8_stdio():

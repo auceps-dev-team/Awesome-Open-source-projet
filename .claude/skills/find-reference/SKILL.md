@@ -40,6 +40,8 @@ $env:PYTHONPATH = $env:AOSP_HOME; python -m aosp <commande> ...
    python -m aosp journal add --projet "<produit>" --requete "<besoin>" --choisi owner/repo --usage noyau --raison "<pourquoi>" --alternative owner/autre
    ```
    Rappeler à l'utilisateur de clore l'entrée à la livraison (`journal close <id> --issue adopte --jours-mvp N`). C'est la seule preuve que l'outil fait gagner du temps.
+   Le journal est privé (`~/.aosp/references.jsonl`, ou le chemin de `AOSP_JOURNAL`) : le nom du projet peut y figurer.
+7. **Confidentialité** : le dépôt Awesome-Open-source-projet est **public**. N'y recopier jamais le projet de l'utilisateur (nom, client, description, requête exacte, « test sur un vrai besoin »), ni dans un fichier, ni dans un message de commit, ni dans une issue. Une amélioration du catalogue tirée d'un projet réel se décrit comme un besoin générique (« logiciel de facturation pour PME »), sans dire qu'un projet réel l'a motivée.
 
 ## Lire les résultats
 

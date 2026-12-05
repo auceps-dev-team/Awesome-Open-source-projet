@@ -8,10 +8,21 @@ import datetime as dt
 import statistics
 import sys
 
-from .store import JOURNAL, append_jsonl, read_jsonl, utf8_stdio, write_jsonl
+from .store import JOURNAL, append_jsonl, journal_in_repo, read_jsonl, utf8_stdio, write_jsonl
+
+
+class JournalPublic(ValueError):
+    """Le journal nomme des projets clients : on refuse de l'écrire dans le dépôt public."""
+
+
+def _private():
+    if journal_in_repo(JOURNAL):
+        raise JournalPublic(f"journal {JOURNAL} rangé dans le dépôt public : il partirait au prochain commit. "
+                            "Définissez AOSP_JOURNAL hors du dépôt (défaut : ~/.aosp/references.jsonl).")
 
 
 def add(projet, requete, choisi, usage="noyau", raison="", alternatives=None, auteur="claude-code"):
+    _private()
     rows = read_jsonl(JOURNAL)
     entry = {"id": max((r["id"] for r in rows), default=0) + 1, "date": dt.date.today().isoformat(), "projet": projet,
              "requete": requete, "choisi": choisi, "usage": usage, "raison": raison, "alternatives": alternatives or [],
@@ -21,6 +32,7 @@ def add(projet, requete, choisi, usage="noyau", raison="", alternatives=None, au
 
 
 def close(entry_id, issue, jours_mvp=None, note=""):
+    _private()
     rows = read_jsonl(JOURNAL)
     for r in rows:
         if r["id"] == entry_id:
@@ -63,12 +75,15 @@ def main(argv=None):
     c_.add_argument("--note", default="")
     sub.add_parser("stats")
     a = p.parse_args(argv)
-    if a.cmd == "add":
-        r = add(a.projet, a.requete, a.choisi, a.usage, a.raison, a.alternative, a.auteur)
-    elif a.cmd == "close":
-        r = close(a.id, a.issue, a.jours_mvp, a.note)
-    else:
-        r = stats()
+    try:
+        if a.cmd == "add":
+            r = add(a.projet, a.requete, a.choisi, a.usage, a.raison, a.alternative, a.auteur)
+        elif a.cmd == "close":
+            r = close(a.id, a.issue, a.jours_mvp, a.note)
+        else:
+            r = stats()
+    except JournalPublic as e:
+        p.error(str(e))
     print(json.dumps(r, ensure_ascii=False, indent=1))
     return 0
 

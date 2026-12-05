@@ -1,6 +1,6 @@
 # Données & infrastructure
 
-[← Retour au README](../README.md) · 477 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 475 projets, triés par qualité (licence, activité, popularité).
 
 ## Auto-hébergement, DevOps, réseau
 
@@ -226,7 +226,6 @@
 - [henrypp/simplewall](https://github.com/henrypp/simplewall) - Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. `GPL-3.0` · C/C++ · ★9.4k · 2026-12
 - [fleetdm/fleet](https://github.com/fleetdm/fleet) - Open-source platform for IT and security teams with thousands of computers. Designed for APIs, GitOps, webhooks, YAML, and humans. `CC-BY-SA` · Go · ★7.3k · 2026-12
 - [9001/copyparty](https://github.com/9001/copyparty) - Your own portable file server with uploads, dedup, WebDAV, FTP, media indexing, ... `MIT` · Python · ★? · 2026-12
-- [actualbudget/actual](https://github.com/actualbudget/actual) - Manage your entire budget with a tool that never sends data to the cloud. `MIT` · JavaScript/TypeScript · ★? · 2026-12
 - [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) - Spring Cloud Alibaba provides a one-stop solution for application development fo... `Apache-2.0` · Java/Maven · ★? · 2026-12
 - [AmruthPillai/Reactive-Resume](https://github.com/AmruthPillai/Reactive-Resume) - Open source resume builder. No account. No data leaving your server. `MIT` · JavaScript/TypeScript · ★? · 2026-12
 - [apache/logging-log4net](https://github.com/apache/logging-log4net) - Log4net: the Apache logging library that graduated from the Incubator in 2007. `Apache-2.0` · JavaScript/TypeScript/Maven · ★? · 2026-12
@@ -307,7 +306,6 @@
 - [Kozea/Radicale](https://github.com/Kozea/Radicale) - Radicale: a small CalDAV/CardDAV server that just works, no setup fuss. `GPL-3.0` · Python · ★? · 2026-12
 - [leiweibau/pi.alert](https://github.com/leiweibau/pi.alert) - Pi.Alert: watch your network, get notified when devices change. `GPL-3.0` · Non précisé · ★? · 2026-10
 - [proxifly/free-proxy-list](https://github.com/proxifly/free-proxy-list) - Free HTTP, SOCKS4, &amp; SOCKS5 Proxy List. `GPL-3.0` · Non précisé · ★? · 2026-12
-- [serversideup/financial-freedom](https://github.com/serversideup/financial-freedom) - Budget your way. Own your data. `GPL-3.0` · PHP/Laravel · ★? · 2026-09
 - [teamclouday/AndroidMic](https://github.com/teamclouday/AndroidMic) - Use your Android phone as a microphone for your PC. `GPL-3.0` · Kotlin/Android · ★? · 2026-12
 - [torvalds/linux](https://github.com/torvalds/linux) - The open-source engine that powers every modern server and device. `GPL-2.0` · Non précisé · ★? · 2026-12
 - [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) - KeepChatGPT: fixes ChatGPT errors, audits, and network issues automatically. `GPL-2.0` · JavaScript/TypeScript · ★? · 2026-11

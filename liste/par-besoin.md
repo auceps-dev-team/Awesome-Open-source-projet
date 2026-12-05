@@ -4,7 +4,7 @@
 
 ## Facturation, devis, comptabilité
 
-`facturation` · 27 projets · mots-clés : facture, factures, facturation, devis, comptabilité, comptable, dépenses, recouvrement
+`facturation` · 27 projets · mots-clés : facture, factures, facturation, devis, comptabilité, comptable, notes de frais, recouvrement
 
 - [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
 - [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.7k · 2026-12
@@ -24,23 +24,38 @@
 
 ## Paiement, mobile money, fintech
 
-`paiement` · 39 projets · mots-clés : paiement, payer, mobile money, orange money, wave, mtn momo, portefeuille, tontine
+`paiement` · 13 projets · mots-clés : paiement, payer, mobile money, orange money, wave, mtn momo, portefeuille, tontine
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★90.9k · 2026-12
 - [juspay/hyperswitch](https://github.com/juspay/hyperswitch) - Hyperswitch: open-source payments infrastructure that routes across Stripe, Adyen and 120+ processors. `Apache-2.0` · Rust · ★46k · 2026-12
-- [vercel-labs/skills](https://github.com/vercel-labs/skills) - The CLI for the open agent skills ecosystem. `MIT` · JavaScript/TypeScript · ★42.3k · 2026-12
-- [slopus/happy](https://github.com/slopus/happy) - Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for. `MIT` · JavaScript/TypeScript · ★25k · 2026-12
-- [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) - Paradev (formerly Superset) is an agentic IDE to orchestrate 100+ coding agents in parallel. Run any agent with your own subscription. `MIT` · JavaScript/TypeScript · ★17.1k · 2026-12
-- [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) - A context-compression plugin for small context windows (a 100K context is enough), token savings (5x fewer tokens), and month-long single sessions (billions… `MIT` · JavaScript/TypeScript · ★9k · 2026-12
-- [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) - Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained. `MIT` · JavaScript/TypeScript · ★8.8k · 2026-12
-- [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) - Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more. `MIT` · Go · ★8.6k · 2026-12
-- [momenbasel/puremac](https://github.com/momenbasel/puremac) - Free, open-source Mac care: cleanup, app management, storage exploration, and system checks. No subscription or telemetry. `MIT` · Swift/iOS · ★8.1k · 2026-12
 - [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) - Accept Bitcoin payments. Free, open-source self-hosted, Bitcoin payment processor. `MIT` · C#/.NET · ★7.9k · 2026-12
 - [Mak5er/AirCard](https://github.com/Mak5er/AirCard) - Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required). `MIT` · Swift/iOS · ★7.3k · 2026-10
-- [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) - AI-powered bug bounty hunting toolkit that works with or without subscription. `MIT` · Python · ★6.2k · 2026-11
-- [nguyenphutrong/quotio](https://github.com/nguyenphutrong/quotio) - Quotio helps you see what quota remains, manage provider accounts, operate CLIProxyAPI, and connect your coding agents, from a native macOS app or the terminal. `MIT` · Rust · ★4.9k · 2026-11
-- [robinebers/openusage](https://github.com/robinebers/openusage) - OpenUsage shows how much of your AI coding plans you've used: session and weekly limits, credits, and spend, all in one popover. Pin your most important metr… `MIT` · Swift/iOS · ★4.7k · 2026-12
 - [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-11
+- [paymenter/paymenter](https://github.com/paymenter/paymenter) - Free and open-source webshop solution for hostings. `MIT` · PHP/Laravel · ★2.9k · 2026-12
+- [coinbase/x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-10
+- [markdoc/markdoc](https://github.com/markdoc/markdoc) - Markdoc: the Markdown-based authoring framework powering Stripe's docs. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [polarsource/polar](https://github.com/polarsource/polar) - Deploy a complete payments and licensing system for digital goods. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) - Open SaaS is a free, open-source starter kit with Stripe, auth, and AI tools bui... `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) - Complete Ethereum library and wallet implementation in JavaScript. `MIT` · JavaScript/TypeScript · ★? · 2026-06
+- [getlago/lago](https://github.com/getlago/lago) - The best alternative to Chargebee, Recurly or Stripe Billing. `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [saleor/storefront](https://github.com/saleor/storefront) - Paper: Saleor’s minimal storefront with a server-first checkout v2. `FSL-1.1` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+
+## Finances personnelles, budget, épargne
+
+`finances-personnelles` · 12 projets · mots-clés : budget, budgets, dépenses, suivi des dépenses, gestion de budget, finances personnelles, argent de poche, épargne
+
+- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
+- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★8.9k · 2026-12
+- [actualbudget/actual](https://github.com/actualbudget/actual) - Manage your entire budget with a tool that never sends data to the cloud. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - Firefly III: a personal finances manager. `AGPL-3.0` · PHP/Laravel · ★25.4k · 2026-12
+- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone). `AGPL-3.0` · Ruby/Rails · ★19.1k · 2026-12
+- [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. `AGPL-3.0` · Rust · ★9.9k · 2026-12
+- [jameskokoska/cashew](https://github.com/jameskokoska/cashew) - An app created to help users manage a budget and purchases. `GPL-3.0` · Dart/Flutter · ★4.9k · 2026-03
+- [serversideup/financial-freedom](https://github.com/serversideup/financial-freedom) - Budget your way. Own your data. `GPL-3.0` · PHP/Laravel · ★? · 2026-09
+- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - A privacy-first, open-source wealth management tool. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [Kaashier-Dev/Pursenal](https://github.com/Kaashier-Dev/Pursenal) - A FOSS, Cross-Platform Money Management App. `NOASSERTION` · Dart/Flutter/Flutter · ★? · 2026-09
+- [DumbWareio/DumbBudget](https://github.com/DumbWareio/DumbBudget) - A stupid simple budget app! `GPL-3.0` · JavaScript/TypeScript · ★? · 2025-11
 
 ## E-commerce, boutique, marketplace
 

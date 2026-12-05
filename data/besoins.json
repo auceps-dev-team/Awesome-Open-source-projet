@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre, les topics et les fichiers des projets. Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin).",
+ "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre, les topics et les fichiers des projets. Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin.",
  "besoins": [
   {
    "id": "facturation",
@@ -12,7 +12,7 @@
     "devis",
     "comptabilité",
     "comptable",
-    "dépenses",
+    "notes de frais",
     "recouvrement",
     "fne",
     "tva",
@@ -46,7 +46,6 @@
     "portefeuille",
     "tontine",
     "microfinance",
-    "épargne",
     "crédit"
    ],
    "en": [
@@ -57,11 +56,52 @@
     "paystack",
     "flutterwave",
     "checkout",
-    "subscription",
     "fintech",
     "\\bloan",
-    "microfinance",
-    "savings"
+    "microfinance"
+   ]
+  },
+  {
+   "id": "finances-personnelles",
+   "label": "Finances personnelles, budget, épargne",
+   "domaine": "Commerce & finance",
+   "fr": [
+    "budget",
+    "budgets",
+    "dépenses",
+    "suivi des dépenses",
+    "gestion de budget",
+    "finances personnelles",
+    "argent de poche",
+    "épargne",
+    "patrimoine",
+    "valeur nette"
+   ],
+   "en": [
+    "personal.financ",
+    "\\bbudget(s|ing)? ?(app|tracker|manager|planner)",
+    "manage (a|your)( \\w+)? budget",
+    "\\bbudget your\\b",
+    "money.?manag",
+    "financ\\w* (manager|tracker)",
+    "expenses?.?track",
+    "net.?worth",
+    "wealth.?(manag|track)",
+    "savings? goals?",
+    "subscriptions? track",
+    "(share|split)\\w* (the )?(expenses|bills|costs)|splitwise"
+   ],
+   "termes": [
+    "budget",
+    "budgeting",
+    "personal finance",
+    "finances",
+    "expenses",
+    "expense tracker",
+    "savings",
+    "wealth",
+    "net worth",
+    "money manager"
    ]
   },
   {
@@ -782,6 +822,14 @@
   "paiements": "payments",
   "portefeuille": "wallet",
   "epargne": "savings",
+  "patrimoine": "wealth",
+  "notes de frais": "expense reports reimbursement",
+  "petit budget": "lightweight low-cost",
+  "faible budget": "lightweight low-cost",
+  "budget serre": "lightweight low-cost",
+  "budget limite": "lightweight low-cost",
+  "investissement": "investment",
+  "investissements": "investments",
   "credit": "loan credit",
   "tontine": "savings group",
   "boutique": "shop store",

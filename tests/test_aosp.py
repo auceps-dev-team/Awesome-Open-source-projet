@@ -101,6 +101,21 @@ class TestTaxonomy(unittest.TestCase):
         self.assertIn("facturation", taxonomy.needs_for("Open source invoicing for small businesses"))
         self.assertNotIn("immobilier", taxonomy.needs_for("current parent torrent client"))
 
+    def test_personal_finance_need_and_tree(self):
+        # Fiches réelles du catalogue (correctif du 2026-12-05).
+        cashew = "An app created to help users manage a budget and purchases"
+        self.assertIn("finances-personnelles", taxonomy.needs_for(cashew))
+        self.assertEqual(taxonomy.tree_node(cashew + " flutter android"), ("Commerce & finance", "Finances personnelles, budget"))
+        self.assertEqual(taxonomy.tree_node("ghostfolio A privacy-first, open-source wealth management tool")[1], "Finances personnelles, budget")
+        # « budget » seul ne suffit pas : un planificateur de voyages n'est pas une appli de budget.
+        trek = "Plan group trips with real-time maps and budgets in one place"
+        self.assertNotIn("finances-personnelles", taxonomy.needs_for(trek))
+        self.assertNotEqual(taxonomy.tree_node(trek)[1], "Finances personnelles, budget")
+        # Une facture reste de la facturation ; « no subscription » n'est pas un paiement.
+        self.assertEqual(taxonomy.tree_node("Open source invoicing for small businesses")[1], "Facturation, comptabilité, ERP")
+        self.assertNotIn("paiement", taxonomy.needs_for("Edit professional videos without subscriptions"))
+        self.assertNotIn("paiement", taxonomy.needs_for("token savings (5x fewer tokens)"))
+
     def test_tech_from_files(self):
         fam, fw, dep = taxonomy.tech_for("", ["artisan", "composer.json", "package.json", "docker-compose.yml"], "")
         self.assertEqual(fam, "PHP")
@@ -151,6 +166,22 @@ class TestSearch(unittest.TestCase):
         self.assertIn("invoicing", u["direct"])
         self.assertIn("Laravel", u["techs"])
 
+    def test_understands_personal_finance_and_platforms(self):
+        u = search.understand("gestion de budget et suivi des dépenses sur mobile android")
+        self.assertEqual(u["needs"][0], "finances-personnelles", "le premier besoin cité compte double")
+        self.assertNotIn("facturation", u["needs"], "« dépenses » ne mène plus à la facturation B2B")
+        epargne = search.understand("objectifs d'épargne")["needs"]
+        self.assertIn("finances-personnelles", epargne)
+        self.assertNotIn("paiement", epargne, "« épargne » ne mène plus au paiement")
+        self.assertIn("Dart/Flutter", u["techs"], "android = plateforme : Kotlin ou Flutter")
+        self.assertIn("Kotlin/Android", u["techs"])
+        self.assertIn("Dart/Flutter", search.understand("x", tech=["android"])["techs"])
+        self.assertIn("personal finance", u["terms"], "les 'termes' du besoin servent à l'expansion")
+        self.assertNotIn("your", u["terms"], "pas de mot parasite tiré d'un motif regex")
+        self.assertIn("facturation", search.understand("notes de frais des employés")["needs"])
+        self.assertNotIn("finances-personnelles", search.understand("site vitrine pour petit budget")["needs"])
+        self.assertIn("wealth", search.understand("suivi de patrimoine")["direct"])
+
     def test_ranking_and_exclusions(self):
         res = self.find("facturation")
         repos = [r["projet"]["repo"] for r in res["resultats"]]
@@ -188,7 +219,9 @@ class TestSearch(unittest.TestCase):
 
 class TestPlatformAndPackaging(unittest.TestCase):
     def test_cp1252_cli_and_help_flags(self):
-        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252"}
+        # journal vide et jetable : le test ne doit jamais lire le journal privé de la machine
+        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252",
+               "AOSP_JOURNAL": str(Path(tempfile.gettempdir()) / "aosp-test-journal-absent.jsonl")}
         cwd = str(store.ROOT)
         for cmd in (["find", "facturation", "-n", "2"], ["journal", "stats"],
                     ["build", "--help"], ["readme", "--help"], ["eval", "--help"]):
@@ -243,6 +276,21 @@ class TestJournalAndScrape(unittest.TestCase):
                 self.assertEqual((s["decisions"], s["adoptees"], s["jours_mvp_median"]), (1, 1, 21))
             finally:
                 journal.JOURNAL = old
+
+    def test_journal_is_private(self):
+        # Par défaut le journal vit hors du dépôt : un projet consigné ne part jamais sur GitHub.
+        env = {k: v for k, v in os.environ.items() if k != "AOSP_JOURNAL"}
+        run = lambda args, e: subprocess.run([sys.executable, *args], cwd=str(store.ROOT), capture_output=True,
+                                             encoding="utf-8", errors="replace", env=e)
+        r = run(["-c", "from aosp import store; print(store.journal_in_repo())"], env)
+        self.assertEqual(r.stdout.strip(), "False", r.stderr)
+        # Pointé dans le dépôt par erreur : add refuse d'écrire et ne crée rien.
+        inside = store.ROOT / "docs" / "journal" / "test-fuite.jsonl"
+        r = run(["-m", "aosp", "journal", "add", "--projet", "Secret", "--requete", "x", "--choisi", "a/b"],
+                {**env, "AOSP_JOURNAL": str(inside)})
+        self.assertEqual(r.returncode, 2, r.stderr)
+        self.assertIn("AOSP_JOURNAL", r.stderr)
+        self.assertFalse(inside.exists())
 
     def test_incremental_scrape_stops_on_known_pages(self):
         class FakeFetcher:

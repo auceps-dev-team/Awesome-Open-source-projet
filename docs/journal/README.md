@@ -2,7 +2,7 @@
 
 La question 4 (« quelle preuve ni toi ni moi ne pourrons fournir ? ») a une réponse honnête : **personne ne peut prouver aujourd'hui** que ce catalogue fera gagner du temps. Seuls les projets livrés le diront. Ce journal en garde la trace.
 
-Fichier : [`references.jsonl`](references.jsonl), une décision par ligne.
+**Le journal est privé.** Il nomme vos projets ; il ne vit donc pas dans ce dépôt public, mais dans `~/.aosp/references.jsonl` (Windows : `%USERPROFILE%\.aosp\references.jsonl`), une décision par ligne. Pour le partager en équipe, pointez la variable `AOSP_JOURNAL` vers un fichier d'un dépôt **privé**. `journal add` et `journal close` refusent d'écrire si le journal se trouve dans ce dépôt.
 
 ```bash
 # au démarrage d'un projet, une fois la référence validée
@@ -22,6 +22,6 @@ python -m aosp journal stats
 | `jours_mvp` | Jours calendaires entre `date` et la première version utilisable par un client |
 | `note` | Ce qui a réellement servi, ce qui a dû être réécrit |
 
-Les références **adoptées** deviennent automatiquement des requêtes de contrôle dans `python -m aosp eval` : si une mise à jour du classement fait disparaître une référence qui a fait ses preuves, le contrôle échoue.
+Les références **adoptées** deviennent automatiquement des requêtes de contrôle dans `python -m aosp eval`, sur votre machine : si une mise à jour du classement fait disparaître une référence qui a fait ses preuves, le contrôle échoue. La CI publique, qui n'a pas le journal, ne les voit pas.
 
-Le journal démarre vide : chaque `python -m aosp journal add` y ajoute une décision. Dans ce dépôt public, une décision consignée devient publique au commit suivant.
+Ce qui reste public : le code, le catalogue et `eval/golden.json`. N'y écrivez pas le nom, le client ou la description d'un projet réel : pour qu'un cas réel devienne un cas de contrôle public, reformulez-le en besoin générique.

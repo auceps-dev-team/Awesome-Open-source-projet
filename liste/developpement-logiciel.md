@@ -1,6 +1,6 @@
 # Développement logiciel
 
-[← Retour au README](../README.md) · 677 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 676 projets, triés par qualité (licence, activité, popularité).
 
 ## Outils dev, CLI, frameworks
 
@@ -113,7 +113,6 @@
 - [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) - Headunit App for displaying Android Auto. `AGPL-3.0` · Kotlin/Android/Gradle · ★3.6k · 2026-12
 - [darusc/VCamdroid](https://github.com/darusc/VCamdroid) - Convert your Android device into a wireless webcam for Windows. `MIT` · Kotlin/Android · ★? · 2026-01
 - [marshallrichards/turbodrone](https://github.com/marshallrichards/turbodrone) - Reverse-engineering cheap Amazon drones to replace their closed-source mobile ap... `Apache-2.0` · Non précisé · ★? · 2026-06
-- [jameskokoska/cashew](https://github.com/jameskokoska/cashew) - An app created to help users manage a budget and purchases. `GPL-3.0` · Dart/Flutter · ★4.9k · 2026-03
 - [termux/termux-app](https://github.com/termux/termux-app) - Termux is an Android terminal application and Linux environment. `NOASSERTION` · Java/Gradle · ★66.3k · 2026-09
 - [GlassHaven/Haven](https://github.com/GlassHaven/Haven) - Free SSH, VNC, RDP & SFTP client for Android. `AGPL-3.0` · Kotlin/Android/Gradle · ★1.5k · 2026-12
 - [xmz28/CarWithin](https://github.com/xmz28/CarWithin) - CarWithin runs CarPlay on the same iPhone that generates its interface. `AGPL-3.0` · Swift/iOS · ★1.3k · 2026-12

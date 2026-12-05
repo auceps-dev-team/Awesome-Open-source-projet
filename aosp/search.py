@@ -34,6 +34,8 @@ TECH_WORDS.update({"js": "JavaScript/TypeScript", "ts": "JavaScript/TypeScript",
                    "react": "JavaScript/TypeScript", "vue": "JavaScript/TypeScript", "golang": "Go", "flutter": "Flutter", "dotnet": "C#/.NET"})
 for k in ("c", "go"):  # trop ambigus en langage naturel ; utiliser --tech
     TECH_WORDS.pop(k, None)
+# Une plateforme n'est pas une pile : une appli Android peut être écrite en Kotlin ou en Flutter.
+PLATFORMS = {"android": ["Kotlin/Android", "Dart/Flutter"], "ios": ["Swift/iOS", "Dart/Flutter"]}
 
 
 def norm(s):
@@ -78,22 +80,24 @@ def understand(query, tech=None):
         if (b["id"] in found or re.search(r"(?<![a-z0-9-])" + re.escape(b["id"]) + r"(?![a-z0-9-])", q)
                 or b["_rx"].search(rest_n)):  # requête en anglais
             needs.append(b["id"])
-            for pat in b["en"]:
-                expanded += _plain_terms(pat)
+            expanded += b.get("termes") or [t for pat in b["en"] for t in _plain_terms(pat)]
     rest = q
     for fr in sorted((k for k in lex if " " in k or "-" in k), key=len, reverse=True):
         if re.search(r"(?<![a-z0-9])" + re.escape(fr) + r"(?![a-z0-9])", rest):
             direct += lex[fr].split()
             rest = re.sub(r"(?<![a-z0-9])" + re.escape(fr) + r"(?![a-z0-9])", " ", rest)
     for w in re.findall(r"[a-z0-9][a-z0-9+#.]*", rest):
-        if w in TECH_WORDS:
+        if w in PLATFORMS:
+            techs += PLATFORMS[w]
+        elif w in TECH_WORDS:
             techs.append(TECH_WORDS[w])
         elif w in lex:
             direct += lex[w].split()
         elif w not in STOP and len(w) >= 2:
             direct.append(EXTRA_FR_EN.get(w, w))
     if tech:
-        techs += [TECH_WORDS.get(t.lower(), t) for t in tech]
+        for t in tech:
+            techs += PLATFORMS.get(t.lower()) or [TECH_WORDS.get(t.lower(), t)]
     clean = lambda ts: list(dict.fromkeys(t.strip(".-") for t in ts if t.strip(".-")))
     direct = clean(direct)
     return {"needs": needs, "direct": direct, "terms": clean(direct + expanded), "expanded": [t for t in clean(expanded) if t not in direct],

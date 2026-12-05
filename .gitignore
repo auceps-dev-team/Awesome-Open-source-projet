@@ -5,4 +5,6 @@ build/
 dist/
 data/index.sqlite
 data/*.tmp
+# journal privé : jamais versionné, même si AOSP_JOURNAL pointe ici par erreur
+docs/journal/*.jsonl
 .venv/

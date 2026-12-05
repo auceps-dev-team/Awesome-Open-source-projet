@@ -1,6 +1,6 @@
 # Sécurité
 
-[← Retour au README](../README.md) · 89 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 88 projets, triés par qualité (licence, activité, popularité).
 
 ## Cybersécurité, vie privée
 
@@ -73,7 +73,6 @@
 - [infobyte/faraday](https://github.com/infobyte/faraday) - Open Source Vulnerability Management Platform. `GPL-3.0` · Python · ★? · 2026-11
 - [zettlr/zettlr](https://github.com/zettlr/zettlr) - A privacy-first writing app with Pandoc exports and Zotero citations. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
 - [tenable/terrascan](https://github.com/tenable/terrascan) - Detect compliance and security violations across Infrastructure as Code to mitig... `Apache-2.0` · Go · ★? · 2025-11
-- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - A privacy-first, open-source wealth management tool. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
 - [logseq/logseq](https://github.com/logseq/logseq) - Privacy-first, open-source knowledge management and collaboration platform. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
 - [peergos/peergos](https://github.com/peergos/peergos) - Peergos: a p2p encrypted filesystem that puts users in control of their data. `AGPL-3.0` · Non précisé · ★? · 2026-12
 - [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - Open-source security framework that signals threats inside your application. Eve... `AGPL-3.0` · PHP · ★? · 2026-10

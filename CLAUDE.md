@@ -24,8 +24,9 @@ Quand l'utilisateur demande un nouveau produit, module ou fonctionnalité d'ampl
    ```
 2. Présente les 3 meilleurs candidats avec licence, activité, pile technique et alertes, et recommande-en un. Dis pourquoi les autres sont écartés.
 3. **Vérifie la licence du commit exact** avant tout fork commercial (fichier LICENSE du commit, dossiers `ee/` ou `enterprise/`, clauses d'attribution). La classe de licence du catalogue est un tri automatique, pas un avis juridique.
-4. Consigne la décision : `python -m aosp journal add --projet ... --requete ... --choisi owner/repo --usage ... --raison ...`. À la livraison ou à l'abandon : `python -m aosp journal close <id> --issue adopte|abandonne|remplace --jours-mvp N --note ...`.
+4. Consigne la décision : `python -m aosp journal add --projet ... --requete ... --choisi owner/repo --usage ... --raison ...`. À la livraison ou à l'abandon : `python -m aosp journal close <id> --issue adopte|abandonne|remplace --jours-mvp N --note ...`. Le journal est privé (`~/.aosp/references.jsonl` ou `AOSP_JOURNAL`), hors de ce dépôt.
 5. Si aucun candidat ne dépasse 70/100, dis-le, propose une recherche hors catalogue (topics GitHub du meilleur candidat) et seulement ensuite un départ de zéro justifié.
+6. **Ce dépôt est public.** N'y recopie jamais le projet de l'utilisateur (nom, client, description, requête exacte, mention d'un « vrai projet ») : ni fichier, ni message de commit, ni issue. Une amélioration du catalogue tirée d'un projet réel se décrit comme un besoin générique.
 
 Usages : `noyau` = forker et vendre (licences non libres et dépôts sans licence exclus) ; `pile` = dépendance ; `reference` = s'inspirer sans copier de code.
 

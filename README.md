@@ -32,39 +32,27 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 ## Sommaire
 
 - [Par besoin](liste/par-besoin.md)
-- [Commerce & finance](#commerce--finance) (86)
+- [Commerce & finance](#commerce--finance) (91)
 - [Relation client & ventes](#relation-client--ventes) (177)
 - [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (59)
 - [Éducation & savoirs](#éducation--savoirs) (243)
 - [Contenu & médias](#contenu--médias) (455)
 - [Productivité & collaboration](#productivité--collaboration) (169)
-- [Données & infrastructure](#données--infrastructure) (477)
-- [Sécurité](#sécurité) (89)
+- [Données & infrastructure](#données--infrastructure) (475)
+- [Sécurité](#sécurité) (88)
 - [IA & agents](#ia--agents) (1223)
-- [Développement logiciel](#développement-logiciel) (677)
-- [Divers & expérimental](#divers--expérimental) (571)
+- [Développement logiciel](#développement-logiciel) (676)
+- [Divers & expérimental](#divers--expérimental) (570)
 - [Méthode et limites](docs/METHODE.md)
 - [Contribuer](CONTRIBUTING.md)
 
 
 ## Commerce & finance
 
-86 projets · [liste complète](liste/commerce-finance.md)
-
-### Facturation, comptabilité, ERP
-
-- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
-- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.7k · 2026-12
-- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
-- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-11
-- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★8.9k · 2026-12
-- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) - Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, account… `GPL-3.0` · PHP · ★7.9k · 2026-12
-- [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - The self-hosted desktop engine for creating professional invoices offline. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+91 projets · [liste complète](liste/commerce-finance.md)
 
 ### Trading & marchés
 
-- [ErTasselli/OpenTerminal](https://github.com/ErTasselli/OpenTerminal) - A Terminal-style trading dashboard built entirely on free public market data. No API keys, no subscriptions. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-10
 - [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) - TradingAgents is a multi-agent trading framework that mirrors the dynamics of real-world trading firms. By deploying specialized LLM-powered agents: from fun… `Apache-2.0` · Python · ★124.7k · 2026-12
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free sche… `MIT` · Python · ★75.9k · 2026-12
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) - Vibe-Trading: Your Personal Trading Agent. `MIT` · Python · ★39.6k · 2026-12
@@ -72,6 +60,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Build, test, and deploy ML-driven trading strategies, from data sourcing to live execution. `MIT` · Python · ★22.2k · 2026-12
 - [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) - Hummingbot is an open-source framework that helps you design and deploy automated trading strategies, or bots, that can run on many centralized or decentrali… `Apache-2.0` · Python · ★21.5k · 2026-11
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) - NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset, multi-venue trading systems. `LGPL-3.0` · Rust · ★32k · 2026-12
+- [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) - PanWatch , AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港… `MIT` · Python · ★2.6k · 2026-12
 
 ### Paiement & fintech
 
@@ -84,6 +73,17 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [markdoc/markdoc](https://github.com/markdoc/markdoc) - Markdoc: the Markdown-based authoring framework powering Stripe's docs. `MIT` · JavaScript/TypeScript · ★? · 2026-12
 - [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Metering and Billing for AI, API and DevOps. `Apache-2.0` · Go · ★? · 2026-12
 
+### Facturation, comptabilité, ERP
+
+- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
+- [n8n-io/nod](https://github.com/n8n-io/nod) - It chases invoices, preps your calls and cancels trials, on real websites. `Apache-2.0` · JavaScript/TypeScript · ★6.7k · 2026-12
+- [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) - A self-hosted open source application for managing your invoices, clients and payments. `MIT` · PHP · ★3.3k · 2026-11
+- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) - Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, account… `GPL-3.0` · PHP · ★7.9k · 2026-12
+- [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - The self-hosted desktop engine for creating professional invoices offline. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [yunaiv/ruoyi-vue-pro](https://github.com/yunaiv/ruoyi-vue-pro) - Fully open-source Spring Boot platform with workflow, CRM, ERP, and AI modules. `MIT` · Java/Maven · ★? · 2026-12
+- [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
+- [kimai/kimai](https://github.com/kimai/kimai) - Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, cr… `AGPL-3.0` · PHP/Symfony · ★5.2k · 2026-11
+
 ### E-commerce & boutique
 
 - [bagisto/bagisto](https://github.com/bagisto/bagisto) - Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs. `MIT` · PHP/Laravel · ★28.5k · 2026-12
@@ -94,6 +94,17 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) - A cloud-native e-commerce demo with 11 polyglot microservices on GKE. `Apache-2.0` · Non précisé · ★? · 2026-10
 - [lunarphp/lunar](https://github.com/lunarphp/lunar) - Lunar brings Shopify-style e-commerce backend to Laravel, with full storefront f... `MIT` · PHP · ★? · 2026-11
 - [medusajs/medusa](https://github.com/medusajs/medusa) - The open-source engine to build your own Shopify alternative. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+
+### Finances personnelles, budget
+
+- [mayswind/ezbookkeeping](https://github.com/mayswind/ezbookkeeping) - EzBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use. `MIT` · Go · ★6.2k · 2026-12
+- [ellite/Wallos](https://github.com/ellite/Wallos) - Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money. `GPL-3.0` · PHP · ★8.9k · 2026-12
+- [actualbudget/actual](https://github.com/actualbudget/actual) - Manage your entire budget with a tool that never sends data to the cloud. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [spliit-app/spliit](https://github.com/spliit-app/spliit) - Share expenses with your friends and family. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - Firefly III: a personal finances manager. `AGPL-3.0` · PHP/Laravel · ★25.4k · 2026-12
+- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone). `AGPL-3.0` · Ruby/Rails · ★19.1k · 2026-12
+- [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations. `AGPL-3.0` · Rust · ★9.9k · 2026-12
+- [jameskokoska/cashew](https://github.com/jameskokoska/cashew) - An app created to help users manage a budget and purchases. `GPL-3.0` · Dart/Flutter · ★4.9k · 2026-03
 
 ## Relation client & ventes
 
@@ -216,7 +227,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Données & infrastructure
 
-477 projets · [liste complète](liste/donnees-infrastructure.md)
+475 projets · [liste complète](liste/donnees-infrastructure.md)
 
 ### Auto-hébergement, DevOps, réseau
 
@@ -242,7 +253,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Sécurité
 
-89 projets · [liste complète](liste/securite.md)
+88 projets · [liste complète](liste/securite.md)
 
 ### Cybersécurité, vie privée
 
@@ -272,7 +283,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Développement logiciel
 
-677 projets · [liste complète](liste/developpement-logiciel.md)
+676 projets · [liste complète](liste/developpement-logiciel.md)
 
 ### Outils dev, CLI, frameworks
 
@@ -287,7 +298,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Divers & expérimental
 
-571 projets · [liste complète](liste/divers-experimental.md)
+570 projets · [liste complète](liste/divers-experimental.md)
 
 ### Divers
 
