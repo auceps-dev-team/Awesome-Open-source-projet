@@ -9,9 +9,16 @@ from pathlib import Path
 
 from .index import connect
 from .search import find
-from .store import JOURNAL, ROOT, read_jsonl, utf8_stdio
+from .store import ENRICHMENT, JOURNAL, ROOT, read_jsonl, utf8_stdio
 
 GOLDEN = ROOT / "eval" / "golden.json"
+
+
+def renames():
+    """Ancien nom → nom actuel, d'après l'API GitHub (champ canonical de l'enrichissement). Mesuré le
+    2026-12-05 : calcom/cal.com répond calcom/cal.diy, et le catalogue range le projet sous ce nom. Sans
+    ce suivi, un renommage comptait comme un raté, y compris pour les références adoptées du journal."""
+    return {e["repo"].lower(): e["canonical"].lower() for e in read_jsonl(ENRICHMENT) if e.get("canonical")}
 
 
 def cases():
@@ -27,13 +34,14 @@ def run(verbose=True):
     con = connect()
     try:
         cs, seuil = cases()
+        alias = renames()
         ok, rr = 0, 0.0
         lines = []
         for c in cs:
             k = c.get("k", 5)
             res = find(c["requete"], usage=c.get("usage", "noyau"), tech=c.get("tech"), limit=max(k, 20), con=con)
             ranked = [r["projet"]["repo"].lower() for r in res["resultats"]]
-            want = [w.lower() for w in c["attendus"]]
+            want = [alias.get(w.lower(), w.lower()) for w in c["attendus"]]
             pos = next((i for i, r in enumerate(ranked, 1) if r in want), None)
             hit = pos is not None and pos <= k
             ok += hit

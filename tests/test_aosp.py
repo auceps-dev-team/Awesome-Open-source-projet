@@ -13,7 +13,7 @@ from contextlib import redirect_stderr
 from pathlib import Path
 from unittest import mock
 
-from aosp import fetch, index, journal, licenses, readme, scrape, search, store, taxonomy
+from aosp import evaluate, fetch, index, journal, licenses, readme, scrape, search, store, taxonomy
 from aosp.dom import parse
 from aosp.sources import bgr, github_slug, osp, stars_to_int
 
@@ -340,6 +340,22 @@ class TestJournalAndScrape(unittest.TestCase):
         f = fetcher("robots_bgr.txt")
         self.assertFalse(f.allowed("https://x/search/suggest?q=crm"))
         self.assertTrue(f.allowed("https://x" + bgr.page_url(3).split(".com", 1)[1]), "les pages que la collecte lit")
+
+    def test_eval_follows_github_renames(self):
+        # Mesuré le 2026-12-05 : l'API GitHub répond calcom/cal.diy pour calcom/cal.com et le catalogue range
+        # le projet sous ce nom. Le contrôle comptait ce renommage comme un raté et bloquait le robot.
+        with tempfile.TemporaryDirectory() as d:
+            enr = Path(d) / "enrichment.jsonl"
+            enr.write_text(json.dumps({"repo": "Old/Name", "canonical": "New/Name"}) + "\n", encoding="utf-8")
+            found = {"resultats": [{"projet": {"repo": "Other/Repo"}}, {"projet": {"repo": "New/Name"}}]}
+            con = mock.Mock()
+            with mock.patch.object(evaluate, "ENRICHMENT", enr), \
+                    mock.patch.object(evaluate, "cases", lambda: ([{"requete": "q", "attendus": ["old/name"]}], 0.8)), \
+                    mock.patch.object(evaluate, "connect", lambda: con), \
+                    mock.patch.object(evaluate, "find", lambda *a, **k: found):
+                s = evaluate.run(verbose=False)
+        self.assertEqual((s["reussite_a_k"], s["mrr"]), (1.0, 0.5), "l'ancien nom retrouve le projet renommé, au rang 2")
+        con.close.assert_called_once()
 
     def test_incremental_scrape_stops_on_known_pages(self):
         class FakeFetcher:
