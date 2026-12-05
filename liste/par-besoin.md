@@ -217,23 +217,23 @@
 
 ## Formulaires, enquêtes, collecte terrain
 
-`formulaires` · 25 projets · mots-clés : formulaire, formulaires, enquête, sondage, collecte, terrain, questionnaire, recensement
+`formulaires` · 17 projets · mots-clés : formulaire, formulaires, enquête, sondage, collecte, terrain, questionnaire, recensement
 
 - [PostHog/posthog](https://github.com/PostHog/posthog) - PostHog, the open-source product analytics platform with 800+ contributors. `MIT` · Python/Django · ★41.4k · 2026-12
 - [filamentphp/filament](https://github.com/filamentphp/filament) - An open-source framework for building polished, maintainable business software with Laravel. `MIT` · PHP · ★32.6k · 2026-12
-- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
-- [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) - 🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data… `Apache-2.0` · C/C++ · ★16.2k · 2026-12
 - [datalab-to/chandra](https://github.com/datalab-to/chandra) - OCR model that handles complex tables, forms, handwriting with full layout. `Apache-2.0` · Python · ★12.8k · 2026-12
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) - FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platform… `MIT` · JavaScript/TypeScript · ★8.6k · 2026-11
 - [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) - A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and… `MIT` · Python · ★7.7k · 2026-10
-- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in… `MIT` · JavaScript/TypeScript · ★4k · 2026-12
-- [lissy93/networking-toolbox](https://github.com/lissy93/networking-toolbox) - 🛜 100+ offline-first networking tools and utilities. `MIT` · JavaScript/TypeScript/SvelteKit · ★2.7k · 2026-10
 - [laravel/prompts](https://github.com/laravel/prompts) - Beautiful and user-friendly forms for your command-line PHP applications. `MIT` · PHP · ★736 · 2026-12
 - [javahuang/SurveyKing](https://github.com/javahuang/SurveyKing) - One command to deploy a more powerful, self‑hosted alternative to SurveyMonkey. `MIT` · Java · ★4k · 2026-08
 - [loresoft/Blazilla](https://github.com/loresoft/Blazilla) - A library for using FluentValidation with Blazor EditForm components. Provides seamless integration between FluentValidation and Blazor forms with support fo… `MIT` · C#/.NET · ★125 · 2026-11
 - [AutoTrustAI/PaperGuru-Benchmark](https://github.com/AutoTrustAI/PaperGuru-Benchmark) - Lifecycle-Aware Memory for long-horizon LLM agents — 66.05% on PaperBench, 94.66% on SurveyBench, 10 peer-reviewed acceptances at FSE/ICML/TOSEM/AEI/ICoGB. `MIT` · Non précisé · ★1.3k · 2026-06
 - [streetcomplete/StreetComplete](https://github.com/streetcomplete/StreetComplete) - Easy to use OpenStreetMap editor for Android and iOS. `GPL-3.0` · Kotlin/Android/Gradle · ★5.2k · 2026-11
-- [julyx10/lap](https://github.com/julyx10/lap) - An offline-first photo manager for large local libraries. `GPL-3.0` · Rust · ★4.7k · 2026-12
+- [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) - Free and open-source PDF editor for Windows with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and… `GPL-3.0` · C#/.NET · ★4.5k · 2026-11
+- [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) - 🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create… `GPL-2.0` · JavaScript/TypeScript · ★3.8k · 2026-12
+- [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - Beautiful Open-Source Form Builder. `AGPL-3.0` · PHP · ★4k · 2026-12
+- [Budibase/budibase](https://github.com/Budibase/budibase) - AI agents, automations and apps that run your operations. Model agnostic. `BUSL-1.1` · JavaScript/TypeScript · ★28.5k · 2026-12
+- [Tencent-Hunyuan/MovieRoll](https://github.com/Tencent-Hunyuan/MovieRoll) - MovieRoll is a systematic framework for rolling out long-form videos, from a supervised Base model to a few-step Distilled model. `NOASSERTION` · Python · ★594 · 2026-11
 
 ## Vidéo, audio, image, voix
 

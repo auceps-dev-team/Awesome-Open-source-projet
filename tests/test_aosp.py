@@ -129,12 +129,27 @@ class TestTaxonomy(unittest.TestCase):
         self.assertIn("messagerie", tags("whatsapp-api"))
         self.assertNotIn("formulaires", tags("offline-first"), "étiquette d'architecture, pas un outil de formulaire")
         self.assertIn("mobile-hors-ligne", tags("offline-first"))
-        self.assertIn("formulaires", taxonomy.needs_for("An offline-first app"), "la prose garde sa règle d'origine")
         # Domaine : la prose décide ; les topics ne classent que ce qu'elle laisse en « Divers ».
         invoicing = "Open source invoicing for small businesses"
         self.assertEqual(taxonomy.tree_node(invoicing, ["machine-learning", "crm"]), taxonomy.tree_node(invoicing))
         self.assertEqual(taxonomy.tree_node("zzz", []), taxonomy.DEFAULT_NODE)
         self.assertNotEqual(taxonomy.tree_node("zzz", ["crm"]), taxonomy.DEFAULT_NODE)
+
+    def test_forms_need_field_collection_not_negations(self):
+        # Descriptions réelles du catalogue (2026-12-05) : les règles « offline-first » et « data collection »
+        # attrapaient 8 projets, dont aucun outil de formulaire, et deux négations.
+        for desc in ("An offline-first photo manager for large local libraries",
+                     "The open-source, offline-first Notion, Obsidian & Confluence alternative",
+                     "No ads, no tracking, no data collection, no crapware",
+                     "All-in-one IoT platform for data collection, processing, visualization"):
+            self.assertNotIn("formulaires", taxonomy.needs_for(desc), desc)
+        # L'intention d'origine (collecte de terrain, recensement) reste couverte.
+        for desc in ("Offline data collection app for health workers", "ODK Collect for Android", "KoBoToolbox server"):
+            self.assertIn("formulaires", taxonomy.needs_for(desc), desc)
+        # Les mots génériques ne servent plus à élargir une requête de formulaires.
+        u = search.understand("créateur de formulaires et enquêtes")
+        self.assertEqual(u["needs"], ["formulaires"])
+        self.assertFalse({"first", "offline", "data", "collection", "builder"} & set(u["expanded"]), u["expanded"])
 
     def test_tech_from_files(self):
         fam, fw, dep = taxonomy.tech_for("", ["artisan", "composer.json", "package.json", "docker-compose.yml"], "")

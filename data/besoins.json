@@ -356,11 +356,22 @@
     "form builder",
     "survey",
     "questionnaire",
-    "data collection",
-    "offline-first"
+    "(field|mobile|offline) data collection",
+    "data collection (apps?|tools?|forms?|surveys?)",
+    "\\bodk\\b",
+    "open ?data ?kit",
+    "kobo ?toolbox"
    ],
-   "topics_exclus": [
-    "offline-first"
+   "termes": [
+    "forms",
+    "form",
+    "form builder",
+    "survey",
+    "surveys",
+    "questionnaire",
+    "data collection",
+    "odk",
+    "kobotoolbox"
    ]
   },
   {
