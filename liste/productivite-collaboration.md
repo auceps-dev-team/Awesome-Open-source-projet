@@ -1,175 +1,189 @@
 # Productivité & collaboration
 
-[← Retour au README](../README.md) · 169 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 183 projets, triés par qualité (licence, activité, popularité).
 
 ## Notes, docs, gestion de projet
 
-- [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) - There can be more than Notion and Miro. AFFiNE(pronounced ə‘fain) is a next-gen knowledge base that brings planning, sorting and creating all together. Priva… `MIT` · JavaScript/TypeScript · ★82.3k · 2026-12
-- [usememos/memos](https://github.com/usememos/memos) - Memos is a timeline for your notes, and it belongs to you. Write in Markdown, post in seconds, and choose who sees each memo: just you, the people you invite… `MIT` · Go · ★64.9k · 2026-12
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
+- [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) - There can be more than Notion and Miro. AFFiNE(pronounced ə‘fain) is a next-gen knowledge base that brings planning, sorting and creating all together. Priva… `MIT` · JavaScript/TypeScript · ★82.4k · 2026-12
+- [usememos/memos](https://github.com/usememos/memos) - Memos is a timeline for your notes, and it belongs to you. Write in Markdown, post in seconds, and choose who sees each memo: just you, the people you invite… `MIT` · JavaScript/TypeScript · ★64.9k · 2026-12
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git h… `MIT` · Go · ★59.5k · 2026-12
+- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
+- [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your… `MIT` · JavaScript/TypeScript · ★17k · 2026-12
+- [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) - The malleable knowledge base for you and your team. Powered by Markdown and Lua. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-12
+- [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) - 花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览. `MIT` · Rust · ★5.7k · 2026-11
+- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in… `MIT` · JavaScript/TypeScript · ★4k · 2026-12
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed. `MIT` · Rust · ★3.4k · 2026-12
-- [opf/openproject](https://github.com/opf/openproject) - OpenProject is a web-based open source project management software for teams and organizations that require transparency, flexibility, and data sovereignty. `GPL-3.0` · Ruby/Rails · ★18k · 2026-12
-- [Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper) - Stop wrestling with bloated note apps when all you need is a quick note on the d... `MIT` · JavaScript/TypeScript · ★? · 2026-11
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - An open source hand-drawn style whiteboard, collaborative and end-to-end encrypt... `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) - Your Self-Hosted Knowledge Base. `MIT` · Python · ★? · 2026-11
-- [johannesjo/super-productivity](https://github.com/johannesjo/super-productivity) - Open source Todoist alternative and more. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [Kohei-Wada/taskdog](https://github.com/Kohei-Wada/taskdog) - Terminal task manager with intelligent schedule optimization. Keyboard-only. No ... `MIT` · Python · ★? · 2026-11
-- [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) - Build a personal knowledge base with Markdown and Lua scripts. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [suitenumerique/docs](https://github.com/suitenumerique/docs) - A collaborative note-taking and documentation platform developed jointly by the ... `MIT` · Non précisé · ★? · 2026-12
-- [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - A todo app with timeboxing, time tracking, and calendar/Jira/GitHub imports. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [usekaneo/kaneo](https://github.com/usekaneo/kaneo) - Kaneo: an open-source project management tool that stays out of your way. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [saber-notes/saber](https://github.com/saber-notes/saber) - Saber is the notes app built for handwriting. `GPL-3.0` · Dart/Flutter/Flutter · ★5.1k · 2026-11
+- [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) - Your Self-Hosted Knowledge Base. `MIT` · JavaScript/TypeScript · ★2.9k · 2026-12
+- [Lemxy/WinRust](https://github.com/Lemxy/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. `Apache-2.0` · Rust · ★2.2k · 2026-12
+- [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) - Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness, bringing Arc-inspired eleganc… `MIT` · Go · ★1k · 2026-12
+- [colanode/colanode](https://github.com/colanode/colanode) - Open-source and local-first Slack and Notion alternative that puts you in control of your data. `Apache-2.0` · JavaScript/TypeScript · ★5.2k · 2026-04
+- [dullage/flatnotes](https://github.com/dullage/flatnotes) - A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage. `MIT` · JavaScript/TypeScript · ★3.3k · 2026-08
+- [makeplane/plane](https://github.com/makeplane/plane) - 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. `AGPL-3.0` · JavaScript/TypeScript · ★63.7k · 2026-12
+- [laurent22/joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. `AGPL-3.0` · JavaScript/TypeScript · ★57.5k · 2026-12
+- [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) - Build your personal knowledge base with Trilium Notes. `AGPL-3.0` · JavaScript/TypeScript · ★39.3k · 2026-12
+- [saber-notes/saber](https://github.com/saber-notes/saber) - Saber is the notes app built for handwriting. `GPL-3.0` · Dart/Flutter/Flutter · ★5.1k · 2026-12
+- [freeplane/freeplane](https://github.com/freeplane/freeplane) - Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way. `GPL-2.0` · Java/Gradle · ★4.6k · 2026-12
+- [DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer) - Power full Task Manager for Windows and Linux. `GPL-3.0` · C/C++ · ★3.9k · 2026-11
 - [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) - Desktop app to manage markdown knowledge bases. `AGPL-3.0` · JavaScript/TypeScript · ★20.7k · 2026-12
-- [Leantime/leantime](https://github.com/Leantime/leantime) - Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind. `AGPL-3.0` · PHP · ★12.2k · 2026-11
-- [hcengineering/platform](https://github.com/hcengineering/platform) - All-in-One Project Management Platform. `EPL-2.0` · Non précisé · ★? · 2026-11
+- [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) - ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place. `AGPL-3.0` · JavaScript/TypeScript · ★20.6k · 2026-12
+- [kanriapp/kanri](https://github.com/kanriapp/kanri) - Modern offline Kanban board app for Windows, MacOS and Linux made with Tauri and Nuxt. Built with simplicity and user experience in mind. `GPL-3.0` · JavaScript/TypeScript/Nuxt · ★2.1k · 2026-12
+- [Leantime/leantime](https://github.com/Leantime/leantime) - Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind. `AGPL-3.0` · PHP · ★12.2k · 2026-12
+- [kiwix/kiwix-android](https://github.com/kiwix/kiwix-android) - Kiwix for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★1.6k · 2026-12
+- [InlitX/streak](https://github.com/InlitX/streak) - Streak is an open source habit tracker for Android, Windows and Linux. `GPL-3.0` · Dart/Flutter/Flutter · ★1.3k · 2026-12
+- [massCodeIO/massCode](https://github.com/massCodeIO/massCode) - A free, open-source developer workspace. Snippets, notes, HTTP requests, calculations, and dev tools in one local-first app. `AGPL-3.0` · JavaScript/TypeScript · ★7.1k · 2026-11
 - [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) - The task manager you actually own. `AGPL-3.0` · Go · ★6.3k · 2026-12
-- [dullage/flatnotes](https://github.com/dullage/flatnotes) - Database-less note-taking web app. `MIT` · Python · ★? · 2026-08
-- [DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer) - Build a powerful task management system in C. `GPL-3.0` · C/C++ · ★? · 2026-11
-- [kanriapp/kanri](https://github.com/kanriapp/kanri) - Deploy a fast and simple Kanban application using Tauri and Nuxt. `GPL-3.0` · JavaScript/TypeScript/Nuxt · ★? · 2026-10
-- [kiwix/kiwix-android](https://github.com/kiwix/kiwix-android) - Access Wikipedia and thousands of sites offline on your phone. `GPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-12
-- [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) - A scalable, distributed, collaborative, document-graph database, for the realtime web. `BUSL-1.1` · Rust · ★33.4k · 2026-11
-- [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden) - Self-hosted collaborative bookmark manager. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [triliumnext/trilium](https://github.com/triliumnext/trilium) - A hierarchical note-taking app for building large personal knowledge bases. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [Lemxy/WinRust](https://github.com/Lemxy/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. `sans licence` · Rust · ★2.2k · 2026-12
-- [GitJournal/GitJournal](https://github.com/GitJournal/GitJournal) - Open-source note-taking app built on top of Git. `AGPL-3.0` · Dart/Flutter/Flutter · ★? · 2026-05
-- [hudy9x/namviek](https://github.com/hudy9x/namviek) - Self-hosted project management that saves 90% on costs compared to Jira and Trel... `GPL-3.0` · JavaScript/TypeScript · ★? · 2025-06
-- [owlistic-notes/owlistic](https://github.com/owlistic-notes/owlistic) - Open-source notetaking app with real-time sync. `GPL-3.0` · Non précisé · ★? · 2025-06
-- [outline/outline](https://github.com/outline/outline) - Outline's source: a self-hostable collaborative knowledge base built with React ... `BUSL-1.1` · JavaScript/TypeScript · ★? · 2026-12
-- [vanzan01/cursor-memory-bank](https://github.com/vanzan01/cursor-memory-bank) - Memory Bank v0.8: token-optimized hierarchical task management using Cursor 2.0 ... `sans licence` · Non précisé · ★? · 2026-01
-- [poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) - ⭐️  Companies that don't have a broken hiring process. `MIT` · JavaScript/TypeScript · ★53.9k · 2026-11
+- [owlistic-notes/owlistic](https://github.com/owlistic-notes/owlistic) - 🦉 Free open-source notetaking app with real-time sync 🔄⚡️🚀. `GPL-3.0` · Dart/Flutter · ★434 · 2026-12
+- [dongdongbh/Mindwtr](https://github.com/dongdongbh/Mindwtr) - Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed. `AGPL-3.0` · JavaScript/TypeScript · ★2.5k · 2026-12
+- [hudy9x/namviek](https://github.com/hudy9x/namviek) - The open-source project management tool for tiny teams. `GPL-3.0` · JavaScript/TypeScript · ★2.6k · 2026-05
+- [GitJournal/GitJournal](https://github.com/GitJournal/GitJournal) - Mobile first Note Taking integrated with Git. `AGPL-3.0` · Dart/Flutter/Flutter · ★4.3k · 2026-05
+- [CollaboraOnline/online](https://github.com/CollaboraOnline/online) - Issue tracker only. Active development is on Gerrit at https://gerrit.collaboraoffice.com/. `NOASSERTION` · Shell · ★3.4k · 2026-12
+- [outline/outline](https://github.com/outline/outline) - The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible. `BUSL-1.1` · JavaScript/TypeScript · ★41.5k · 2026-12
+- [snownico0722/PaperTodo](https://github.com/snownico0722/PaperTodo) - A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-… `PolyForm` · C#/.NET · ★2.9k · 2026-12
+- [journiv/journiv-app](https://github.com/journiv/journiv-app) - Journiv - Self hosted private journaling app. `PolyForm` · JavaScript/TypeScript · ★1.3k · 2026-09
+- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel,… `MIT` · Shell · ★191.1k · 2026-12
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) - Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation. `MIT` · JavaScript/TypeScript · ★91.9k · 2026-12
+- [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders. `MIT` · C#/.NET · ★47k · 2026-12
+- [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O. `MIT` · Rust · ★43.9k · 2026-12
 - [jdx/mise](https://github.com/jdx/mise) - Mise (pronounced "meez", short for mise-en-place) installs a project's tools, sets its environment variables, and runs its tasks from one mise.toml that work… `MIT` · Rust · ★36.8k · 2026-12
 - [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) - Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native mac… `MIT` · Swift/iOS · ★34.9k · 2026-10
+- [carbon-language/carbon-lang](https://github.com/carbon-language/carbon-lang) - Carbon Language's main repository: documents, design, implementation, and related tools. (NOTE: Carbon Language is experimental; see README). `Apache-2.0` · C/C++ · ★34k · 2026-12
 - [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) - A launch point for your personal nvim configuration. `MIT` · Lua · ★31.7k · 2026-11
 - [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) - Rectangle is a window management app for macOS based on Spectacle. `MIT` · Swift/iOS · ★30.4k · 2026-12
-- [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) - UniGetUI is a Windows-first, intuitive GUI for the most common CLI package managers on Windows 10 and 11. Cross-platform builds are also available for macOS… `MIT` · C#/.NET · ★27.5k · 2026-12
+- [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) - OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Sp… `Apache-2.0` · Java/Maven · ★26.9k · 2026-12
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - A native, local-first alternative to Logitech Options+, written in Rust, remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. `Apache-2.0` · Rust · ★26.6k · 2026-12
 - [temporalio/temporal](https://github.com/temporalio/temporal) - Temporal is a durable execution platform that enables developers to build scalable applications without sacrificing productivity or reliability. `MIT` · Go · ★24.9k · 2026-12
 - [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) - AeroSpace is an i3-like tiling window manager for macOS. `MIT` · Swift/iOS · ★24k · 2026-12
 - [p0deje/Maccy](https://github.com/p0deje/Maccy) - Maccy is a lightweight clipboard manager for macOS. It keeps the history of what you copy and lets you quickly navigate, search, and use previous clipboard c… `MIT` · Swift/iOS · ★22.6k · 2026-11
+- [joke2k/faker](https://github.com/joke2k/faker) - Faker is a Python package that generates fake data for you. `MIT` · Python · ★19.5k · 2026-12
 - [dortania/OpenCore-Legacy-Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher) - Experience macOS just like before. `BSD-3-Clause` · Python · ★19.2k · 2026-11
+- [storytold/wordcraft](https://github.com/storytold/wordcraft) - Writing and document design; an open-source, clean-room reimplementation of Microsoft Word, rebuilt in pure Rust. `Apache-2.0` · Rust · ★19k · 2026-12
+- [pyscript/pyscript](https://github.com/pyscript/pyscript) - An open source platform for Python in the browser. https://pyscript.net Docs: https://docs.pyscript.net/ Try it: https://pyscript.com/ Community: https://dis… `Apache-2.0` · Python · ★18.7k · 2026-11
 - [Automattic/harper](https://github.com/Automattic/harper) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered. `Apache-2.0` · Rust · ★18.2k · 2026-12
-- [consolelabs/hidden](https://github.com/consolelabs/hidden) - Hidden Bar lets you hide menu bar items to give your Mac a cleaner look. `MIT` · Swift/iOS · ★15.7k · 2026-11
+- [scalar/scalar](https://github.com/scalar/scalar) - Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API… `MIT` · JavaScript/TypeScript · ★16.5k · 2026-12
+- [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - :mag: Quick file search & app launcher for Windows with community-made plugins. `MIT` · C#/.NET · ★16.2k · 2026-12
+- [consolelabs/hidden](https://github.com/consolelabs/hidden) - Hidden Bar lets you hide menu bar items to give your Mac a cleaner look. `MIT` · Swift/iOS · ★15.7k · 2026-12
 - [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) - No clever tagline needed. `Apache-2.0` · Java/Gradle · ★14.1k · 2026-12
 - [Alexays/Waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway and wlroots-based compositors. `MIT` · C/C++ · ★12.2k · 2026-12
-- [crmne/fastpotify](https://github.com/crmne/fastpotify) - Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows. `MIT` · Rust · ★11.1k · 2026-12
+- [Cysharp/UniTask](https://github.com/Cysharp/UniTask) - Provides an efficient allocation free async/await integration for Unity. `MIT` · C#/.NET · ★11.3k · 2026-10
+- [google/skia](https://github.com/google/skia) - Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.  See documentation for contribution instructions. `BSD-3-Clause` · C/C++ · ★11.1k · 2026-12
+- [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) - NetNewsWire is a free and open-source feed reader for macOS and iOS. `MIT` · Swift/iOS · ★10.6k · 2026-12
+- [miniflux/v2](https://github.com/miniflux/v2) - Minimalist and opinionated feed reader. `Apache-2.0` · Go · ★10k · 2026-12
 - [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) - The RSS feed for websites missing it. `Unlicense` · PHP · ★9.4k · 2026-12
-- [mg-chao/snow-apps](https://github.com/mg-chao/snow-apps) - Snow Apps: Snow Apps repository, providing source code for Snow Shot and Snow Image Viewer. `Apache-2.0` · C/C++ · ★8.2k · 2026-12
-- [momenbasel/puremac](https://github.com/momenbasel/puremac) - Free, open-source Mac care: cleanup, app management, storage exploration, and system checks. No subscription or telemetry. `MIT` · Swift/iOS · ★8.1k · 2026-12
+- [momenbasel/PureMac](https://github.com/momenbasel/PureMac) - Free, open-source Mac care: cleanup, app management, storage exploration, and system checks. No subscription or telemetry. `MIT` · Swift/iOS · ★8.1k · 2026-12
 - [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) - FluentCleaner is the transparent, community-powered CCleaner alternative for Windows. `MIT` · C#/.NET · ★8k · 2026-12
+- [ohmybash/oh-my-bash](https://github.com/ohmybash/oh-my-bash) - A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it easy to keep up with the latest update… `MIT` · Shell · ★7.8k · 2026-10
 - [Orbmu2k/nvidiaProfileInspector](https://github.com/Orbmu2k/nvidiaProfileInspector) - NVIDIA Profile Inspector is a Windows tool for editing NVIDIA driver profiles through the NVIDIA Driver Settings API. It exposes the driver profile database… `MIT` · C#/.NET · ★7.7k · 2026-10
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) - The mouse and trackpad utility for Mac. `MIT` · Swift/iOS · ★7.3k · 2026-12
+- [gpbl/react-day-picker](https://github.com/gpbl/react-day-picker) - DayPicker is a customizable date picker component for React. Add date pickers, calendars, and date inputs to your web applications. `MIT` · JavaScript/TypeScript · ★6.9k · 2026-12
+- [rundeck/rundeck](https://github.com/rundeck/rundeck) - Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts. `Apache-2.0` · Java/Gradle · ★6.4k · 2026-12
+- [Pouzor/homelable](https://github.com/Pouzor/homelable) - Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring. `MIT` · JavaScript/TypeScript · ★5.7k · 2026-12
+- [TomBadash/Mouser](https://github.com/TomBadash/Mouser) - A lightweight, open-source, fully local alternative to Logitech Options+ for remapping Logitech HID++ mice. `MIT` · Python · ★5.4k · 2026-11
+- [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. `ISC` · Rust · ★5.3k · 2026-11
+- [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser. `MPL-2.0` · Ruby/Rails · ★39.7k · 2026-12
+- [swiftbar/SwiftBar](https://github.com/swiftbar/SwiftBar) - Powerful macOS menu bar customization tool. `MIT` · Swift/iOS · ★4.9k · 2026-11
 - [lay295/TwitchDownloader](https://github.com/lay295/TwitchDownloader) - Twitch VOD/Clip Downloader - Chat Download/Render/Replay. `MIT` · C#/.NET · ★4.2k · 2026-12
-- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in… `MIT` · Non précisé · ★4k · 2026-11
+- [nkanaev/yarr](https://github.com/nkanaev/yarr) - Yet another rss reader. `MIT` · Go · ★4.1k · 2026-12
+- [hyperion-project/hyperion.ng](https://github.com/hyperion-project/hyperion.ng) - The successor to Hyperion aka Hyperion Next Generation. `MIT` · C/C++ · ★4k · 2026-12
+- [remvze/moodist](https://github.com/remvze/moodist) - Ambient sounds for focus and calm. `MIT` · JavaScript/TypeScript/Astro · ★4k · 2026-09
+- [reactjs/react-docgen](https://github.com/reactjs/react-docgen) - A CLI and library to extract information from React component files for documentation generation purposes. `MIT` · JavaScript/TypeScript · ★3.8k · 2026-12
 - [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) - An open-source native macOS screenshot and screen recording app. A CleanShot X alternative. `BSD-3-Clause` · Swift/iOS · ★3.7k · 2026-12
-- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder al… `MIT` · Rust · ★3.5k · 2026-12
+- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder al… `MIT` · Rust · ★3.6k · 2026-12
+- [git-town/git-town](https://github.com/git-town/git-town) - Git branches made easy. `MIT` · JavaScript/TypeScript · ★3.4k · 2026-12
+- [Genivia/ugrep](https://github.com/Genivia/ugrep) - 🔍 ugrep 7.8 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Includes a TUI, Google-like Boolean search with AND/OR/NOT, fuzz… `BSD-3-Clause` · C/C++ · ★3.3k · 2026-11
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop) - A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free. `CC0-1.0` · Swift/iOS · ★2.6k · 2026-12
+- [antonmedv/textarea](https://github.com/antonmedv/textarea) - A minimalist text editor that lives in URL. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-10
+- [ramnes/notion-sdk-py](https://github.com/ramnes/notion-sdk-py) - Notion API client SDK, rewritten in Python! (sync + async). `MIT` · Python · ★2.2k · 2026-12
+- [CorentinTh/enclosed](https://github.com/CorentinTh/enclosed) - Minimalistic web app designed for sending private and secure notes. `Apache-2.0` · JavaScript/TypeScript · ★2.1k · 2026-12
+- [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) - 【Unofficial】Excalidraw app for mac. Powered by pure SwiftUI. `MIT` · Swift/iOS · ★2k · 2026-12
 - [woniuniuniu/dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) - Media Desk is a page in the DeepSeek Harness sidebar. It opens on a wall of your ideas, one line each. `MIT` · JavaScript/TypeScript · ★1.9k · 2026-11
+- [zephyr4123/snug](https://github.com/zephyr4123/snug) - Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk and Sunlogin (official port), with a dedicated screen for… `MIT` · Swift/iOS · ★1.8k · 2026-12
+- [igorescodro/alkaa](https://github.com/igorescodro/alkaa) - Kotlin multiplatform app to manage your tasks. `Apache-2.0` · Kotlin/Android/Gradle · ★1.6k · 2026-12
+- [cupcakearmy/cryptgeon](https://github.com/cupcakearmy/cryptgeon) - Cryptgeon is a secure, open source note / file sharing service inspired by PrivNote written in rust & svelte. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-10
+- [uvarov-frontend/vanilla-calendar-pro](https://github.com/uvarov-frontend/vanilla-calendar-pro) - Lightweight, framework-agnostic date and time picker with TypeScript support and zero dependencies. `MIT` · JavaScript/TypeScript · ★1.4k · 2026-11
+- [surajverma/homehub](https://github.com/surajverma/homehub) - A private, lightweight, no-login, self-hosted family utility for your home and it comes with no config PWA. `MIT` · Python · ★1.3k · 2026-11
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) - 307 procedural graphics studies for GLSL ES 3.00 and WebGL2. The project’s GLSL source, documentation, and rendered previews are available under the MIT Lice… `MIT` · Non précisé · ★1.2k · 2026-11
+- [floccusaddon/floccus](https://github.com/floccusaddon/floccus) - :cloud: Sync your bookmarks privately across browsers and devices. `MPL-2.0` · JavaScript/TypeScript · ★8.8k · 2026-12
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns. `MIT` · C/C++ · ★1.1k · 2026-12
-- [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) - Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness, bringing Arc-inspired eleganc… `MIT` · Go · ★1k · 2026-12
-- [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click. `MIT` · C#/.NET · ★1k · 2026-12
-- [crafter-station/Muelle](https://github.com/crafter-station/Muelle) - A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. `MIT` · Rust · ★903 · 2026-12
+- [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click. `MIT` · C#/.NET · ★1.1k · 2026-12
+- [crafter-station/Muelle](https://github.com/crafter-station/Muelle) - A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect. `MIT` · Rust · ★941 · 2026-12
 - [nilbuild/tinyhand](https://github.com/nilbuild/tinyhand) - A tiny hand on a stick that points at things on your Mac screen. `MIT` · Swift/iOS · ★861 · 2026-11
-- [starman-tech/Mousepods](https://github.com/starman-tech/Mousepods) - Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP). `Apache-2.0` · Python · ★591 · 2026-11
+- [starman-tech/Mousepods](https://github.com/starman-tech/Mousepods) - Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public documentation of Apple RemoteHID (HID over AACP). `Apache-2.0` · Python · ★592 · 2026-11
+- [eslint/markdown](https://github.com/eslint/markdown) - Lint JavaScript code blocks in Markdown documents. `MIT` · JavaScript/TypeScript · ★582 · 2026-12
 - [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) - OpenTabletDriver is an open source, cross platform, user mode tablet driver. The goal of OpenTabletDriver is to be as cross platform as possible with the hig… `LGPL-3.0` · C#/.NET · ★4.3k · 2026-12
-- [pawelmalak/flame](https://github.com/pawelmalak/flame) - Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-04
-- [colanode/colanode](https://github.com/colanode/colanode) - Open-source and local-first Slack and Notion alternative that puts you in control of your data. `Apache-2.0` · JavaScript/TypeScript · ★5.2k · 2026-04
+- [pawelmalak/flame](https://github.com/pawelmalak/flame) - Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-06
+- [berbyte/sinkzone](https://github.com/berbyte/sinkzone) - Block everything. Allow only what matters. A DNS tool for productivity, focus, and child safety. Allowlist-only internet for distraction-free work. `MIT` · Go · ★347 · 2026-12
 - [t4t5/rencal](https://github.com/t4t5/rencal) - A modern desktop calendar. Built for Omarchy. `MIT` · JavaScript/TypeScript · ★239 · 2026-12
-- [dubrovskiy-yevhen-stakelogic/gt-2-pc](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) - A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR. `MIT` · C/C++ · ★226 · 2026-12
-- [pauljoda/crest](https://github.com/pauljoda/crest) - An open source browser for Mac, iPhone, and iPad. `MPL-2.0` · Swift/iOS · ★1.5k · 2026-12
-- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) - QBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. `GPL-2.0` · C/C++ · ★42.2k · 2026-11
+- [dubrovskiy-yevhen-stakelogic/gt-2-pc](https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc) - A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR. `MIT` · C/C++ · ★230 · 2026-12
+- [crest-browser/Crest](https://github.com/crest-browser/Crest) - An open source browser for Mac, iPhone, and iPad. `MPL-2.0` · Swift/iOS · ★1.5k · 2026-12
+- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) - QBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. `GPL-2.0` · C/C++ · ★42.2k · 2026-12
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. `GPL-3.0` · Swift/iOS · ★37.5k · 2026-12
 - [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) - This project aims to enhance the working environment on Windows. `GPL-2.0` · C/C++ · ★34.5k · 2026-11
-- [deskflow/deskflow](https://github.com/deskflow/deskflow) - Share a single keyboard and mouse between multiple computers. `GPL-2.0` · C/C++ · ★32.1k · 2026-11
+- [deskflow/deskflow](https://github.com/deskflow/deskflow) - Share a single keyboard and mouse between multiple computers. `GPL-2.0` · C/C++ · ★32.2k · 2026-12
 - [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software. `GPL-3.0` · C/C++ · ★31.8k · 2026-12
-- [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) - A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform, built with Golang and Flutter. `GPL-3.0` · Dart/Flutter · ★28.7k · 2026-12
-- [xiaoyouchr/ghost-downloader-3](https://github.com/xiaoyouchr/ghost-downloader-3) - The only downloader you need. `GPL-3.0` · Python · ★24.6k · 2026-12
-- [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - A lightweight (uses a few MB of RAM and almost no CPU) utility that makes the Windows taskbar translucent/transparent on Windows 10 and Windows 11. `GPL-3.0` · C/C++ · ★21.1k · 2026-11
+- [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Ice is a powerful menu bar management tool. While its primary function is hiding and showing menu bar items, it aims to cover a wide variety of additional fe… `GPL-3.0` · Swift/iOS · ★30.2k · 2026-10
+- [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) - A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform, built with Golang and Flutter. `GPL-3.0` · Go · ★28.8k · 2026-12
+- [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) - Bring macOS “Quick Look” feature to Windows. `GPL-3.0` · C#/.NET · ★26.1k · 2026-12
+- [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - The only downloader you need. `GPL-3.0` · Python · ★24.7k · 2026-12
+- [zeabur/zeabur](https://github.com/zeabur/zeabur) - A platform that helps you deploy services with one click. `MPL-2.0` · JavaScript/TypeScript · ★758 · 2026-11
+- [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - A lightweight (uses a few MB of RAM and almost no CPU) utility that makes the Windows taskbar translucent/transparent on Windows 10 and Windows 11. `GPL-3.0` · C/C++ · ★21.1k · 2026-12
+- [nzbdav-dev/nzbdav](https://github.com/nzbdav-dev/nzbdav) - Usenet streaming with a WebDAV server and a SABnzbd-compatible API. `MIT` · C#/.NET · ★1.2k · 2026-09
+- [Jackett/Jackett](https://github.com/Jackett/Jackett) - API Support for your favorite torrent trackers. `GPL-2.0` · C#/.NET · ★16.5k · 2026-12
 - [seerge/g-helper](https://github.com/seerge/g-helper) - Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook,… `GPL-3.0` · C#/.NET · ★16.3k · 2026-11
-- [tisfeng/Easydict](https://github.com/tisfeng/Easydict) - A concise and elegant Dictionary and Translator macOS App for looking up words and translating text. `GPL-3.0` · Swift/iOS · ★15.5k · 2026-12
-- [d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) - ImageGlass is a fast, modern, open-source image viewer for Windows, macOS, and Linux. `GPL-3.0` · C#/.NET · ★15.2k · 2026-11
+- [Tichau/FileConverter](https://github.com/Tichau/FileConverter) - File Converter is a very simple tool which allows you to convert and compress one or several file(s) using the context menu of windows explorer. `GPL-3.0` · C#/.NET · ★15.9k · 2026-10
+- [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust. `GPL-3.0` · Rust · ★14.9k · 2026-11
 - [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) - Free, open-source Windows optimization tool for performance, privacy, and simplicity. `GPL-3.0` · C#/.NET · ★13.9k · 2026-12
 - [fishjar/kiss-translator](https://github.com/fishjar/kiss-translator) - A simple, open source bilingual translation extension & Greasemonkey script. `GPL-3.0` · JavaScript/TypeScript · ★13.6k · 2026-12
-- [hluk/CopyQ](https://github.com/hluk/CopyQ) - Clipboard manager with advanced features. `GPL-3.0` · Python · ★12.8k · 2026-11
+- [danrhodes/AutoKeywordLinker](https://github.com/danrhodes/AutoKeywordLinker) - Stop manually typing brackets around recurring terms. Configure keywords with variations once, and automatically link them as you write or across your entire… `MIT` · JavaScript/TypeScript · ★61 · 2026-10
+- [hluk/CopyQ](https://github.com/hluk/CopyQ) - Clipboard manager with advanced features. `GPL-3.0` · C/C++ · ★12.8k · 2026-12
 - [zyronon/TypeWords](https://github.com/zyronon/TypeWords) - Practice English, one strike, one step forward. `GPL-3.0` · JavaScript/TypeScript/Nuxt · ★12.5k · 2026-10
+- [mrkai77/Loop](https://github.com/mrkai77/Loop) - Window management made elegant. `GPL-3.0` · Swift/iOS · ★12.1k · 2026-12
 - [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead) - An open-source browser extension for bilingual translation. `GPL-3.0` · JavaScript/TypeScript · ★11.3k · 2026-12
-- [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) - A Minecraft Launcher which is multi-functional, cross-platform and popular. `GPL-3.0` · Kotlin/Android/Gradle · ★11.1k · 2026-12
-- [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) - A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets. `GPL-3.0` · C#/.NET · ★10.3k · 2026-11
+- [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) - A Minecraft Launcher which is multi-functional, cross-platform and popular. `GPL-3.0` · Java/Gradle · ★11.1k · 2026-12
+- [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible. `GPL-3.0` · C/C++ · ★10.8k · 2026-12
+- [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) - A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets. `GPL-3.0` · C#/.NET · ★10.4k · 2026-12
 - [bitwarden/android](https://github.com/bitwarden/android) - Bitwarden mobile apps (Password Manager and Authenticator) for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★9.7k · 2026-12
-- [CorentinTh/enclosed](https://github.com/CorentinTh/enclosed) - Send private and secure notes. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-10
-- [cupcakearmy/cryptgeon](https://github.com/cupcakearmy/cryptgeon) - Secure, open source note / file sharing service. `MIT` · JavaScript/TypeScript · ★? · 2026-09
-- [danrhodes/AutoKeywordLinker](https://github.com/danrhodes/AutoKeywordLinker) - Stop manually typing brackets around recurring terms in your notes. `MIT` · JavaScript/TypeScript · ★? · 2026-10
-- [eslint/markdown](https://github.com/eslint/markdown) - Lint JavaScript code blocks in Markdown documents. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [github/spec-kit](https://github.com/github/spec-kit) - Spec-driven development turns specs into executable code, not just documentation. `MIT` · Python · ★? · 2026-12
-- [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) - Schedule and execute tasks across a cluster with zero effort. `MIT` · Go · ★? · 2026-12
-- [hyperion-project/hyperion.ng](https://github.com/hyperion-project/hyperion.ng) - Hyperion: ambient lighting for your screen, with docs, forum, and Discord. `MIT` · C/C++ · ★? · 2026-12
-- [igorescodro/alkaa](https://github.com/igorescodro/alkaa) - Kotlin multiplatform app to manage your tasks. `Apache-2.0` · Kotlin/Android/Gradle · ★? · 2026-12
-- [joke2k/faker](https://github.com/joke2k/faker) - Faker generates fake data for bootstrapping databases, XML documents, and stress... `MIT` · Python · ★? · 2026-12
-- [kreuzberg-dev/kreuzberg](https://github.com/kreuzberg-dev/kreuzberg) - Build document intelligence into your polyglot applications. `MIT` · PHP · ★? · 2026-12
-- [microsoft/PowerToys](https://github.com/microsoft/PowerToys) - Windows system utilities to maximize productivity. `MIT` · Non précisé · ★? · 2026-12
-- [nkanaev/yarr](https://github.com/nkanaev/yarr) - Yarr: a single-binary RSS reader that runs as a desktop app or self-hosted. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [plait-board/drawnix](https://github.com/plait-board/drawnix) - Darwnix: Open-source infinite whiteboard tool with mind, flowchart, freehand dra... `MIT` · JavaScript/TypeScript · ★? · 2026-09
-- [pouzor/homelable](https://github.com/pouzor/homelable) - Self-hosted homelab docs that scan, monitor, and draw your network. `MIT` · Non précisé · ★? · 2026-12
-- [ramnes/notion-sdk-py](https://github.com/ramnes/notion-sdk-py) - The official Notion API, in Python, sync and async. `MIT` · Python · ★? · 2026-12
-- [reactjs/react-docgen](https://github.com/reactjs/react-docgen) - Auto generate docs from your React components. `MIT` · JavaScript/TypeScript · ★? · 2026-12
-- [rundeck/rundeck](https://github.com/rundeck/rundeck) - Rundeck: open source runbook automation for standardizing operational tasks. `Apache-2.0` · Java/Gradle · ★? · 2026-11
-- [uvarov-frontend/vanilla-calendar-pro](https://github.com/uvarov-frontend/vanilla-calendar-pro) - Vanilla Calendar Pro is a lightweight, dependency-free date picker with TypeScri... `MIT` · JavaScript/TypeScript · ★? · 2026-11
-- [VoidenHQ/voiden](https://github.com/VoidenHQ/voiden) - Define test and document your APIs with Markdown and Git. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
-- [ejbills/dockdoor](https://github.com/ejbills/dockdoor) - Window peeking, alt-tab and other enhancements for macOS. `GPL-3.0` · Swift/iOS · ★6.7k · 2026-12
 - [OWASP/Top10](https://github.com/OWASP/Top10) - Official OWASP Top 10 Document Repository. `CC-BY-SA` · JavaScript/TypeScript · ★6.7k · 2026-09
-- [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) - Turn your spare Apple devices into second monitors for your Mac, free, open source, no subscription. `GPL-3.0` · Swift/iOS · ★6.7k · 2026-12
-- [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) - Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, an… `GPL-3.0` · Rust · ★6.5k · 2026-11
+- [ejbills/DockDoor](https://github.com/ejbills/DockDoor) - Window peeking, alt-tab and other enhancements for macOS. `GPL-3.0` · Swift/iOS · ★6.7k · 2026-12
+- [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) - Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, an… `GPL-3.0` · Rust · ★6.6k · 2026-11
 - [tasks/tasks](https://github.com/tasks/tasks) - Bringing Astrid Tasks back from the dead. `GPL-3.0` · Kotlin/Android/Gradle · ★5.8k · 2026-12
-- [ebullioscopic/atoll](https://github.com/ebullioscopic/atoll) - Dynamic Island for macOS. `GPL-3.0` · Swift/iOS · ★5.4k · 2026-12
-- [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) - Fold Craft Launcher, an Android Minecraft : Java Edition launcher. `GPL-3.0` · Kotlin/Android/Gradle · ★5.3k · 2026-12
+- [Ebullioscopic/Atoll](https://github.com/Ebullioscopic/Atoll) - Dynamic Island for macOS. `GPL-3.0` · Swift/iOS · ★5.4k · 2026-12
+- [FCL-Team/FoldCraftLauncher](https://github.com/FCL-Team/FoldCraftLauncher) - Fold Craft Launcher, an Android Minecraft : Java Edition launcher. `GPL-3.0` · Java/Gradle · ★5.3k · 2026-12
 - [greenshot/greenshot](https://github.com/greenshot/greenshot) - Greenshot is a light-weight screenshot software tool for Windows with the following key features:. `GPL-3.0` · C#/.NET · ★5.3k · 2026-12
+- [Kozea/Radicale](https://github.com/Kozea/Radicale) - A simple CalDAV (calendar) and CardDAV (contact) server. `GPL-3.0` · Python · ★5.3k · 2026-12
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A self-hosted dashboard that puts all your feeds in one place. `AGPL-3.0` · Go · ★38.5k · 2026-11
-- [unchihugo/FluentFlyout](https://github.com/unchihugo/FluentFlyout) - FluentFlyout is the modern Flyout app for Windows, built with Fluent 2 Design principles. `GPL-3.0` · C#/.NET · ★5k · 2026-12
-- [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) - AirPods desktop user experience enhancement program, for Windows and Linux (WIP). `GPL-3.0` · C/C++ · ★4k · 2026-11
-- [Belphemur/SoundSwitch](https://github.com/Belphemur/SoundSwitch) - C# application to switch default playing device. Download: https://soundswitch.aaflalo.me/. `GPL-3.0` · C#/.NET · ★3.6k · 2026-12
-- [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game) - A free, open-source runtime resource orchestrator for Windows games. `GPL-3.0` · C#/.NET · ★2.8k · 2026-12
-- [docusealco/docuseal](https://github.com/docusealco/docuseal) - Open source DocuSign alternative. Create, fill, and sign digital documents. `AGPL-3.0` · Ruby/Rails · ★19.2k · 2026-11
-- [freshrss/freshrss](https://github.com/freshrss/freshrss) - A free, self-hostable news aggregator. `AGPL-3.0` · PHP · ★16.7k · 2026-12
-- [brisklydev/brisk](https://github.com/brisklydev/brisk) - Ultra-fast, modern download manager for desktop. `GPL-3.0` · Dart/Flutter/Flutter · ★1.8k · 2026-12
+- [SpriteOvO/AirPodsDesktop](https://github.com/SpriteOvO/AirPodsDesktop) - AirPods desktop user experience enhancement program, for Windows and Linux (WIP). `GPL-3.0` · C/C++ · ★4k · 2026-12
+- [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game) - A free, open-source runtime resource orchestrator for Windows games. `GPL-3.0` · C#/.NET · ★2.9k · 2026-12
+- [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) - A free, self-hostable news aggregator. `AGPL-3.0` · PHP · ★16.7k · 2026-12
+- [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore) - Omnivore is a complete, open source read-it-later solution for people who like reading. `AGPL-3.0` · JavaScript/TypeScript · ★16.4k · 2026-12
+- [yoshi-code-bot/elixir-google-api](https://github.com/yoshi-code-bot/elixir-google-api) - Elixir client libraries for accessing Google APIs. `Apache-2.0` · Elixir/Phoenix · ★122 · 2026-06
+- [BrisklyDev/brisk](https://github.com/BrisklyDev/brisk) - Ultra-fast, modern download manager for desktop. `GPL-3.0` · Dart/Flutter/Flutter · ★1.8k · 2026-12
+- [jocmp/capyreader](https://github.com/jocmp/capyreader) - A smallish Android RSS reader. `GPL-3.0` · Kotlin/Android/Gradle · ★1.5k · 2026-11
 - [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios. `GPL-3.0` · C/C++ · ★1.4k · 2026-11
 - [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A tiny, fully native macOS launcher. One hotkey, everything you reach for all day, under 100 MB of RAM. `AGPL-3.0` · Swift/iOS · ★10.2k · 2026-12
 - [kalkman-code/beamer](https://github.com/kalkman-code/beamer) - One keyboard and mouse for a Mac and a Windows PC over the local network, in either direction. `GPL-3.0` · Python · ★1.3k · 2026-11
-- [floccusaddon/floccus](https://github.com/floccusaddon/floccus) - Sync your native browser bookmarks privately via Nextcloud, Git, or WebDAV. `MPL-2.0` · JavaScript/TypeScript · ★? · 2026-12
-- [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - Combines multiple API documentations in a fast, organized, searchable interface. `MPL-2.0` · JavaScript/TypeScript/Rails · ★? · 2026-12
+- [IJHack/QtPass](https://github.com/IJHack/QtPass) - QtPass is a multi-platform GUI for pass, the standard unix password manager. `GPL-3.0` · C/C++ · ★1.2k · 2026-12
+- [coderamp-labs/pad.ws](https://github.com/coderamp-labs/pad.ws) - Whiteboard as an IDE, draw and code in your browser. `MIT` · JavaScript/TypeScript · ★4.2k · 2025-08
+- [christo-auer/eilmeldung](https://github.com/christo-auer/eilmeldung) - Hand-made terminal RSS reader supporting many RSS providers, written in rust with love. `GPL-3.0` · Rust · ★1.1k · 2026-12
+- [scanopy/scanopy](https://github.com/scanopy/scanopy) - Network diagrams that update themselves. `AGPL-3.0` · Rust · ★6k · 2026-12
 - [Hmily-LCG/FlowMouse](https://github.com/Hmily-LCG/FlowMouse) - An open-source mouse gesture extension designed for ultimate smoothness. Swipe your fingertips, enter the Flow. `GPL-3.0` · JavaScript/TypeScript · ★753 · 2026-11
-- [estebanarosemena/StellarHub](https://github.com/estebanarosemena/StellarHub) - StellarHub brings together the tools that are usually spread across half a dozen programs: a system monitor, a driver and app updater, an uninstaller that re… `GPL-3.0` · Python · ★559 · 2026-12
-- [cooderl/wewe-rss](https://github.com/cooderl/wewe-rss) - WeWe RSS turns WeChat official accounts into stable, self-hosted RSS feeds. `MIT` · JavaScript/TypeScript · ★? · 2026-03
-- [feeddeck/feeddeck](https://github.com/feeddeck/feeddeck) - Your RSS feed but in tweet-deck style. `MIT` · Non précisé · ★? · 2026-03
-- [nzbdav-dev/nzbdav](https://github.com/nzbdav-dev/nzbdav) - Mount NZB documents as a WebDAV filesystem without downloading. `MIT` · Non précisé · ★? · 2026-09
-- [yoshi-code-bot/elixir-google-api](https://github.com/yoshi-code-bot/elixir-google-api) - Generated Elixir clients for every Google API, straight from discovery docs. `Apache-2.0` · Elixir/Phoenix · ★? · 2026-02
+- [bramble-sh/bramble](https://github.com/bramble-sh/bramble) - Local-first password manager with direct device-to-device sync. `GPL-3.0` · JavaScript/TypeScript · ★721 · 2026-12
+- [estebanarosemena/StellarHub](https://github.com/estebanarosemena/StellarHub) - StellarHub brings together the tools that are usually spread across half a dozen programs: a system monitor, a driver and app updater, an uninstaller that re… `GPL-3.0` · Python · ★571 · 2026-12
 - [IgorMundstein/WinMemoryCleaner](https://github.com/IgorMundstein/WinMemoryCleaner) - This free RAM cleaner uses native Windows features to optimize memory areas. It's a compact, portable, and smart application. `GPL-3.0` · C#/.NET · ★5.5k · 2025-12
-- [AutomaApp/automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks. `AGPL-3.0` · JavaScript/TypeScript · ★21.7k · 2026-02
-- [Tichau/FileConverter](https://github.com/Tichau/FileConverter) - File Converter is a very simple tool which allows you to convert and compress one or several file(s) using the context menu of windows explorer. `NOASSERTION` · C#/.NET · ★15.8k · 2026-10
-- [jordanbaird/Ice](https://github.com/jordanbaird/Ice) - Ice is a powerful menu bar management tool. While its primary function is hiding and showing menu bar items, it aims to cover a wide variety of additional fe… `GPL-3.0` · Swift/iOS · ★30.2k · 2025-09
-- [christo-auer/eilmeldung](https://github.com/christo-auer/eilmeldung) - This terminal RSS reader consolidates all your news sources instantly. `GPL-3.0` · Rust · ★? · 2026-12
-- [flythenimbus/bramble](https://github.com/flythenimbus/bramble) - A password manager that syncs peer-to-peer, with no server holding your vault. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [hiddify/hiddify-manager](https://github.com/hiddify/hiddify-manager) - A panel for managing multiple proxy protocols, with multi-language docs. `GPL-3.0` · Non précisé · ★? · 2026-12
-- [jocmp/capyreader](https://github.com/jocmp/capyreader) - A smallish Android RSS reader for Feedbin, FreshRSS, Miniflux and local feeds. `GPL-3.0` · Ruby/Gradle · ★? · 2026-11
-- [mrsibe/knownote](https://github.com/mrsibe/knownote) - NotebookLM-style document chat without Docker, built with Electron. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-10
-- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported supercharged document management system: scan, index and a... `GPL-3.0` · Python · ★? · 2026-12
-- [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders. `sans licence` · C#/.NET · ★47k · 2026-12
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - A native, local-first alternative to Logitech Options+, written in Rust, remap buttons, DPI, and SmartShift over HID++. No account, no telemetry. `sans licence` · Rust · ★26.5k · 2026-12
-- [pad-ws/pad.ws](https://github.com/pad-ws/pad.ws) - Whiteboard as an IDE, draw and code in your browser at same time. `MIT` · Non précisé · ★? · 2025-06
-- [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) - Bring macOS “Quick Look” feature to Windows. `sans licence` · C#/.NET · ★26.1k · 2026-12
-- [storytold/wordcraft](https://github.com/storytold/wordcraft) - Writing and document design; an open-source, clean-room reimplementation of Microsoft Word, rebuilt in pure Rust. `sans licence` · Rust · ★19k · 2026-12
-- [memstechtips/Winhance](https://github.com/memstechtips/Winhance) - Application designed to optimize, customize and enhance your Windows experience. `PolyForm` · C#/.NET · ★15.4k · 2026-11
-- [dongdongbh/Mindwtr](https://github.com/dongdongbh/Mindwtr) - A minimalist cross-platform system to manage your entire productivity workflow. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [laurent22/joplin](https://github.com/laurent22/joplin) - Organize, and sync notes &amp; tasks. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [LeslieLeung/glean](https://github.com/LeslieLeung/glean) - A self-hosted RSS reader and personal knowledge management tool. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [nextcloud/passman](https://github.com/nextcloud/passman) - Open source password manager for Nextcloud where vault keys never touch the serv... `AGPL-3.0` · PHP · ★? · 2026-12
-- [ranuts/document](https://github.com/ranuts/document) - Open-source, online Office file editor, no server required. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
-- [rakheOmar/Markdrop](https://github.com/rakheOmar/Markdrop) - Markdown just got a visual editor. Create stunning docs and READMEs without touc... `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-03
-- [taskctl/taskctl](https://github.com/taskctl/taskctl) - A concurrent task runner alternative to GNU Make, with DAG pipelines. `GPL-3.0` · Go · ★? · 2026-07
+- [Timmoth/RackPeek](https://github.com/Timmoth/RackPeek) - CLI tool to discover, manage, and document your IT infrastructure and home lab. `AGPL-3.0` · C#/.NET · ★1.9k · 2026-10
+- [AutomaApp/automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks. `AGPL-3.0` · JavaScript/TypeScript · ★21.7k · 2026-03
+- [nextcloud/passman](https://github.com/nextcloud/passman) - 🔐 Open source password manager with Nextcloud integration. `AGPL-3.0` · JavaScript/TypeScript · ★831 · 2026-12
+- [asbru-cm/asbru-cm](https://github.com/asbru-cm/asbru-cm) - Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive tasks. `GPL-3.0` · Non précisé · ★1.3k · 2026-08
+- [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) - Public documentation for Visual Studio Code. `CC-BY` · JavaScript/TypeScript · ★6.7k · 2026-12
+- [taskctl/taskctl](https://github.com/taskctl/taskctl) - Concurrent task runner, developer's routine tasks automation toolkit. Simple modern alternative to GNU Make 🧰. `GPL-3.0` · Go · ★435 · 2026-07
+- [rakheOmar/Markdrop](https://github.com/rakheOmar/Markdrop) - Markdrop - A powerful visual markdown editor and builder. Create beautiful README files, documentation, and markdown content with an intuitive drag-and-drop… `GPL-3.0` · JavaScript/TypeScript · ★360 · 2026-03
+- [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passkeys, works offline, and runs a Watchtow… `NOASSERTION` · Kotlin/Android/Gradle · ★3.7k · 2026-12
+- [memstechtips/Winhance](https://github.com/memstechtips/Winhance) - Application designed to optimize, customize and enhance your Windows experience. `PolyForm` · C#/.NET · ★15.4k · 2026-12
+- [ConvoyPanel/panel](https://github.com/ConvoyPanel/panel) - A modern platform tailored for hosting providers and enthusiasts to effortlessly interact with their servers. Seamlessly wrapping around Proxmox, Convoy is e… `NOASSERTION` · PHP/Laravel · ★531 · 2026-11
 - [tgeorgiadis/quiver-launcher](https://github.com/tgeorgiadis/quiver-launcher) - A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, an… `BUSL-1.1` · JavaScript/TypeScript · ★4.8k · 2026-12
-- [snownico0722/papertodo](https://github.com/snownico0722/papertodo) - A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-… `PolyForm` · C#/.NET · ★2.9k · 2026-12
 - [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) - Scope Sentry is a tool with functions such as asset mapping, subdomain enumeration, information leakage detection, vulnerability scanning, directory scanning… `sans licence` · Go · ★2.8k · 2026-10
 - [remote-android/redroid-doc](https://github.com/remote-android/redroid-doc) - Redroid (Remote-Android) is a multi-arch, GPU enabled, Android in Cloud solution. Track issues / docs here. `sans licence` · Shell · ★7.3k · 2026-05
-- [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) - Public documentation for Visual Studio Code. `CC-BY` · JavaScript/TypeScript · ★? · 2026-12
 - [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag) - This document describes the Dirty Frag vulnerability class, first discovered and reported by Hyunwoo Kim (@v4bel), which can obtain root privileges on major… `sans licence` · C/C++ · ★5.4k · 2026-05
+- [designsbymuzeer/Bye-Mac-App](https://github.com/designsbymuzeer/Bye-Mac-App) - Close your running apps easily. One click, and they're gone. Say Bye to the mess. `GPL-3.0` · Swift/iOS · ★94 · 2025-11
 - [KiwiCanopy/KiwiDesk](https://github.com/KiwiCanopy/KiwiDesk) - Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility… `BUSL-1.1` · Swift/iOS · ★302 · 2026-12
-- [Brramble/Homie](https://github.com/Brramble/Homie) - A simple family utility app for managing household tasks with secure authenticat... `sans licence` · Python · ★? · 2025-12
-- [bytez-com/docs](https://github.com/bytez-com/docs) - One API key for 175k+ serverless models and 440k+ papers. `sans licence` · Non précisé · ★? · 2026-03
+- [Brramble/Homie](https://github.com/Brramble/Homie) - The house homie. `sans licence` · JavaScript/TypeScript · ★176 · 2025-12
