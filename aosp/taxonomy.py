@@ -70,6 +70,7 @@ def besoins():
     data = json.loads((DATA / "besoins.json").read_text(encoding="utf-8"))["besoins"]
     for b in data:
         b["_rx"] = re.compile("|".join(b["en"]), re.I)
+        b["_topics_exclus"] = {t.lower() for t in b.get("topics_exclus", [])}
     return data
 
 
@@ -79,15 +80,27 @@ def lexique():
     return json.loads((DATA / "besoins.json").read_text(encoding="utf-8")).get("lexique", {})
 
 
-def tree_node(text):
+def tree_node(text, topics=()):
+    """Domaine tiré de la prose ; les topics GitHub ne servent qu'à classer ce que la prose laisse en « Divers »."""
     for d, s, rx in TREE:
         if rx.search(text):
+            return d, s
+    for d, s, rx in TREE:
+        if any(rx.match(t) for t in topics):
             return d, s
     return DEFAULT_NODE
 
 
-def needs_for(text):
-    return [b["id"] for b in besoins() if b["_rx"].search(text)]
+def needs_for(text, topics=()):
+    """Besoins tirés de la prose (description, titre, nom), puis des topics GitHub lus comme des étiquettes.
+
+    Mesuré le 2026-12-05, premier enrichissement GraphQL : versés dans le texte, les topics changeaient le
+    domaine de 675 dépôts sur 4 264 et apportaient jusqu'à 64 % des étiquettes d'un besoin, souvent par un
+    fragment (« machine-learning » → éducation via « e.?learning », « data-warehouse » → caisse-stock). Un
+    topic ne compte donc que si le motif le prend dès son début, et hors des étiquettes trop générales
+    listées dans « topics_exclus » (data/besoins.json)."""
+    return [b["id"] for b in besoins()
+            if b["_rx"].search(text) or any(b["_rx"].match(t) and t.lower() not in b["_topics_exclus"] for t in topics)]
 
 
 def tech_for(language, files, text):

@@ -55,9 +55,10 @@ def build_project(r, e):
     files = e.get("files") or []
     desc = (r["description"] or e.get("gh_description") or r["title"] or "").strip()
     topics = e.get("topics") or []
-    text = " ".join([r["repo"].replace("/", " ").replace("-", " ").replace("_", " "), desc, r["title"],
-                     " ".join(topics), " ".join(r["tags"]), " ".join(r["categories"])])
-    domaine, sous = taxonomy.tree_node(text)
+    prose = " ".join([r["repo"].replace("/", " ").replace("-", " ").replace("_", " "), desc, r["title"],
+                      " ".join(r["tags"]), " ".join(r["categories"])])
+    text = prose + " " + " ".join(topics)  # techno et hébergement : les topics (flutter, laravel…) y restent utiles
+    domaine, sous = taxonomy.tree_node(prose, topics)
     language = e.get("language") or r["language"]
     family, frameworks, deploy = taxonomy.tech_for(language, files, text)
     spdx = e.get("license_api_spdx")
@@ -94,7 +95,7 @@ def build_project(r, e):
         "open_core": licenses.open_core_flags(files),
         "domaine": domaine,
         "sous_domaine": sous,
-        "besoins": taxonomy.needs_for(text),
+        "besoins": taxonomy.needs_for(prose, topics),
         "techno": family,
         "frameworks": frameworks,
         "deploiement": deploy,

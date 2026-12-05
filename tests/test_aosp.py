@@ -118,6 +118,24 @@ class TestTaxonomy(unittest.TestCase):
         self.assertNotIn("paiement", taxonomy.needs_for("Edit professional videos without subscriptions"))
         self.assertNotIn("paiement", taxonomy.needs_for("token savings (5x fewer tokens)"))
 
+    def test_topics_are_labels_not_text(self):
+        # Topics GitHub réels relevés le 2026-12-05 sur le catalogue enrichi.
+        tags = lambda *topics: taxonomy.needs_for("", topics)
+        self.assertNotIn("education", tags("machine-learning"), "« e.?learning » pris au milieu du topic")
+        self.assertIn("education", tags("education"))
+        self.assertNotIn("caisse-stock", tags("data-warehouse"))
+        self.assertIn("caisse-stock", tags("inventory-management"))
+        self.assertNotIn("messagerie", tags("trading-bot", "anti-bot", "chatbot"))
+        self.assertIn("messagerie", tags("whatsapp-api"))
+        self.assertNotIn("formulaires", tags("offline-first"), "étiquette d'architecture, pas un outil de formulaire")
+        self.assertIn("mobile-hors-ligne", tags("offline-first"))
+        self.assertIn("formulaires", taxonomy.needs_for("An offline-first app"), "la prose garde sa règle d'origine")
+        # Domaine : la prose décide ; les topics ne classent que ce qu'elle laisse en « Divers ».
+        invoicing = "Open source invoicing for small businesses"
+        self.assertEqual(taxonomy.tree_node(invoicing, ["machine-learning", "crm"]), taxonomy.tree_node(invoicing))
+        self.assertEqual(taxonomy.tree_node("zzz", []), taxonomy.DEFAULT_NODE)
+        self.assertNotEqual(taxonomy.tree_node("zzz", ["crm"]), taxonomy.DEFAULT_NODE)
+
     def test_tech_from_files(self):
         fam, fw, dep = taxonomy.tech_for("", ["artisan", "composer.json", "package.json", "docker-compose.yml"], "")
         self.assertEqual(fam, "PHP")

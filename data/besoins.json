@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre, les topics et les fichiers des projets. Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin.",
+ "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre et le nom des projets ; un topic GitHub compte s'il commence par un motif, sauf s'il figure dans 'topics_exclus' (étiquettes trop générales, relevées le 2026-12-05 sur le catalogue enrichi). Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin.",
  "besoins": [
   {
    "id": "facturation",
@@ -234,6 +234,9 @@
     "hotel",
     "property management",
     "\\bpms\\b"
+   ],
+   "topics_exclus": [
+    "calendar"
    ]
   },
   {
@@ -266,6 +269,11 @@
     "telegram",
     "chatbot",
     "\\bbot\\b"
+   ],
+   "topics_exclus": [
+    "chatbot",
+    "bot-detection",
+    "telegram-proxy"
    ]
   },
   {
@@ -350,6 +358,9 @@
     "questionnaire",
     "data collection",
     "offline-first"
+   ],
+   "topics_exclus": [
+    "offline-first"
    ]
   },
   {
@@ -410,6 +421,11 @@
     "\\bsign",
     "contract",
     "\\bdms\\b"
+   ],
+   "topics_exclus": [
+    "documentation",
+    "scanner",
+    "signal-processing"
    ]
   },
   {
@@ -509,6 +525,9 @@
     "supply chain",
     "weather",
     "deforestation"
+   ],
+   "topics_exclus": [
+    "crop"
    ]
   },
   {
@@ -565,6 +584,9 @@
     "landlord",
     "\\blease\\b",
     "property management"
+   ],
+   "topics_exclus": [
+    "tenant"
    ]
   },
   {
@@ -729,6 +751,9 @@
     "spreadsheet",
     "\\bsql\\b",
     "\\betl\\b"
+   ],
+   "topics_exclus": [
+    "sql-injection"
    ]
   },
   {
@@ -806,6 +831,9 @@
     "flutter",
     "react native",
     "low bandwidth",
+    "lightweight"
+   ],
+   "topics_exclus": [
     "lightweight"
    ]
   }
