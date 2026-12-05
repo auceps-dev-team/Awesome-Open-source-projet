@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /search/suggest
+Disallow: /*/raw/
+Disallow: /*/archive/
+Disallow: /*.git/
+Allow: /
+
+Sitemap: https://bestgithubrepositories.com/sitemap.xml

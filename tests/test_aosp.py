@@ -320,6 +320,27 @@ class TestJournalAndScrape(unittest.TestCase):
                 f.get("https://example.org/")
             self.assertIn("HTTP 403", str(cm.exception), "le message dit pourquoi : pas une vraie interdiction")
 
+    def test_robots_rules_same_on_every_python(self):
+        # robots.txt réels des deux sites, enregistrés le 2026-12-05. Celui d'opensourceprojects.dev place
+        # « Allow: / » AVANT ses Disallow : CPython 3.10 à 3.12 appliquaient la première règle et autorisaient
+        # /api/. La réponse doit être la même quelle que soit la version (CI : 3.10 et 3.13 ; robot : 3.12).
+        def fetcher(fixture_name):
+            body = (FIX / fixture_name).read_bytes()
+            f = fetch.PoliteFetcher()
+            with mock.patch("aosp.fetch.urllib.request.urlopen", lambda req, timeout=None: io.BytesIO(body)):
+                f.allowed("https://x/")  # lit robots.txt une fois, la suite reste en cache
+            return f
+
+        f = fetcher("robots_osp.txt")
+        for path in ("/api/x", "/bookmarks", "/tracking/a", "/analytics/b"):
+            self.assertFalse(f.allowed("https://x" + path), path)
+        self.assertTrue(f.allowed("https://x/projects/abc"), "le reste du site reste autorisé")
+        self.assertTrue(f.allowed("https://x" + osp.page_url(3).split(".dev", 1)[1]), "les pages que la collecte lit")
+
+        f = fetcher("robots_bgr.txt")
+        self.assertFalse(f.allowed("https://x/search/suggest?q=crm"))
+        self.assertTrue(f.allowed("https://x" + bgr.page_url(3).split(".com", 1)[1]), "les pages que la collecte lit")
+
     def test_incremental_scrape_stops_on_known_pages(self):
         class FakeFetcher:
             calls = 0

@@ -1,0 +1,15 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /bookmarks
+Disallow: /tracking/
+Disallow: /analytics/
+
+User-Agent: GPTBot
+Disallow: /
+
+User-Agent: CCBot
+Disallow: /
+
+Host: https://www.opensourceprojects.dev
+Sitemap: https://www.opensourceprojects.dev/sitemap.xml

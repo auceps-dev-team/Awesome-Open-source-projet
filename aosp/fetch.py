@@ -8,6 +8,18 @@ from urllib.parse import urlsplit
 USER_AGENT = "Awesome-Open-source-projet/1.0 (+https://github.com/auceps-dev-team/Awesome-Open-source-projet)"
 
 
+def longest_rule_first(rp):
+    """RFC 9309 : la règle la plus longue l'emporte, Allow en cas d'égalité. Lu le 2026-12-05 dans le source
+    de CPython (Lib/urllib/robotparser.py, branches 3.10 à 3.12) et constaté le même jour sur 3.13.4 : ces
+    versions appliquent la PREMIÈRE règle du fichier. « Allow: / » placé avant « Disallow: /api/ » (le
+    robots.txt réel d'opensourceprojects.dev) y autorisait donc /api/. Trier les règles donne la même réponse
+    sur toutes les versions. Limite : avant le correctif de 3.13, les jokers (« /*/raw/ ») ne bloquent rien."""
+    for entry in [*rp.entries, rp.default_entry]:
+        if entry is not None:
+            entry.rulelines.sort(key=lambda line: (-len(line.path), not line.allowance))
+    return rp
+
+
 class PoliteFetcher:
     def __init__(self, delay=1.0, retries=3, timeout=30, user_agent=USER_AGENT):
         self.delay, self.retries, self.timeout, self.ua = delay, retries, timeout, user_agent
@@ -24,6 +36,7 @@ class PoliteFetcher:
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as r:
                 rp.parse(r.read().decode("utf-8", "replace").splitlines())
+                longest_rule_first(rp)
         except urllib.error.HTTPError as e:
             self._robots_http[base] = e.code
             if e.code in (401, 403):
