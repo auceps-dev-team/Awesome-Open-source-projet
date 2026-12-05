@@ -8,10 +8,12 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
 from contextlib import redirect_stderr
 from pathlib import Path
+from unittest import mock
 
-from aosp import index, journal, licenses, readme, scrape, search, store, taxonomy
+from aosp import fetch, index, journal, licenses, readme, scrape, search, store, taxonomy
 from aosp.dom import parse
 from aosp.sources import bgr, github_slug, osp, stars_to_int
 
@@ -291,6 +293,32 @@ class TestJournalAndScrape(unittest.TestCase):
         self.assertEqual(r.returncode, 2, r.stderr)
         self.assertIn("AOSP_JOURNAL", r.stderr)
         self.assertFalse(inside.exists())
+
+    def test_robots_read_with_own_user_agent(self):
+        # Mesuré le 2026-12-05 : Cloudflare répond 403 à « Python-urllib » sur robots.txt et
+        # RobotFileParser.read() en concluait « tout interdit » : la collecte hebdomadaire s'arrêtait.
+        seen = []
+
+        def cloudflare(req, timeout=None):
+            seen.append(req.get_header("User-agent"))
+            if seen[-1] != fetch.USER_AGENT:
+                raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+            return io.BytesIO(b"User-Agent: *\nAllow: /\nDisallow: /api/\n")
+
+        with mock.patch("aosp.fetch.urllib.request.urlopen", cloudflare):
+            f = fetch.PoliteFetcher()
+            self.assertTrue(f.allowed("https://example.org/?page=1"))
+            self.assertFalse(f.allowed("https://example.org/api/x"), "les vraies interdictions restent respectées")
+        self.assertEqual(seen, [fetch.USER_AGENT], "robots.txt lu une fois, avec notre User-Agent")
+
+        def deny(req, timeout=None):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+
+        with mock.patch("aosp.fetch.urllib.request.urlopen", deny):
+            f = fetch.PoliteFetcher()
+            with self.assertRaises(PermissionError) as cm:
+                f.get("https://example.org/")
+            self.assertIn("HTTP 403", str(cm.exception), "le message dit pourquoi : pas une vraie interdiction")
 
     def test_incremental_scrape_stops_on_known_pages(self):
         class FakeFetcher:

@@ -5,7 +5,7 @@ import urllib.request
 import urllib.robotparser
 from urllib.parse import urlsplit
 
-USER_AGENT = "Awesome-Open-source-projet/1.0 (+https://github.com/Auceps-Digital/Awesome-Open-source-projet)"
+USER_AGENT = "Awesome-Open-source-projet/1.0 (+https://github.com/auceps-dev-team/Awesome-Open-source-projet)"
 
 
 class PoliteFetcher:
@@ -13,23 +13,42 @@ class PoliteFetcher:
         self.delay, self.retries, self.timeout, self.ua = delay, retries, timeout, user_agent
         self._last = {}
         self._robots = {}
+        self._robots_http = {}
+
+    def _read_robots(self, base):
+        """Lit robots.txt avec NOTRE User-Agent. RobotFileParser.read() envoie « Python-urllib » :
+        mesuré le 2026-12-05, Cloudflare lui répond 403 sur opensourceprojects.dev, et read() traduit
+        tout 401/403 en « tout interdit » alors que le fichier autorise la collecte."""
+        rp = urllib.robotparser.RobotFileParser(base + "/robots.txt")
+        req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": self.ua})
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout) as r:
+                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+        except urllib.error.HTTPError as e:
+            self._robots_http[base] = e.code
+            if e.code in (401, 403):
+                rp.disallow_all = True  # même règle que RobotFileParser.read() : on n'insiste pas
+            elif 400 <= e.code < 500:
+                rp.allow_all = True  # pas de robots.txt : rien n'est interdit
+            else:
+                return False
+        except Exception:
+            return False  # robots illisible : on reste prudent mais on continue
+        return rp
 
     def allowed(self, url):
         p = urlsplit(url)
         base = f"{p.scheme}://{p.netloc}"
-        rp = self._robots.get(base)
-        if rp is None:
-            rp = urllib.robotparser.RobotFileParser(base + "/robots.txt")
-            try:
-                rp.read()
-            except Exception:
-                rp = False  # robots illisible : on reste prudent mais on continue
-            self._robots[base] = rp
+        if base not in self._robots:
+            self._robots[base] = self._read_robots(base)
+        rp = self._robots[base]
         return True if rp is False else rp.can_fetch(self.ua, url)
 
     def get(self, url):
         if not self.allowed(url):
-            raise PermissionError(f"robots.txt interdit : {url}")
+            p = urlsplit(url)
+            code = self._robots_http.get(f"{p.scheme}://{p.netloc}")
+            raise PermissionError(f"robots.txt interdit : {url}" + (f" (robots.txt a répondu HTTP {code})" if code else ""))
         host = urlsplit(url).netloc
         wait = self.delay - (time.time() - self._last.get(host, 0))
         if wait > 0:
