@@ -115,7 +115,7 @@ Python 3.10+ et rien d'autre : pas de dépendance à installer. Options utiles :
 
 | Critère | D'où vient l'information | Poids |
 |---|---|---|
-| Besoin | Mots du client (FR) traduits vers les motifs des projets, voir [data/besoins.json](data/besoins.json) | 45 % (pertinence) |
+| Besoin | Mots du client (FR) traduits vers les motifs cherchés dans la description des projets ; les topics GitHub comptent comme étiquettes. Voir [data/besoins.json](data/besoins.json) | 45 % (pertinence) |
 | Licence | Fichier LICENSE du dépôt ou API GitHub, classé selon l'usage visé | 15 % |
 | Activité | Date du dernier commit, archivage | 15 % |
 | Popularité | Étoiles GitHub | 10 % |
@@ -142,7 +142,9 @@ FOOTER = """
 
 Les sélections viennent de [opensourceprojects.dev](https://www.opensourceprojects.dev) et de [bestgithubrepositories.com](https://bestgithubrepositories.com) ; chaque fiche de `data/projects.jsonl` garde le lien vers la page source. Les descriptions sont celles des sites ou des dépôts. La collecte respecte les `robots.txt` des deux sites, s'identifie par son User-Agent et attend une seconde entre deux pages. Les informations de licence sont indicatives : vérifiez la licence du commit que vous forkez.
 
-Code sous licence MIT, catalogue sous CC0 (voir [LICENSE](LICENSE)).
+## Licence
+
+Code sous licence [MIT](LICENSE). Classement, taxonomie et annotations sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Les descriptions reprises restent la propriété de leurs auteurs. Détail : [docs/LICENCES.md](docs/LICENCES.md).
 """
 
 

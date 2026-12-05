@@ -1,4 +1,4 @@
-Code (dossier aosp/, tests/, scripts et workflows) : licence MIT
+MIT License
 
 Copyright (c) 2026 Auceps Digital
 
@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Classement, taxonomie et annotations (data/besoins.json, data/profils/, docs/) : CC0 1.0.
-Les descriptions et sélections reprises des sites sources restent la propriété de leurs auteurs
-(opensourceprojects.dev, bestgithubrepositories.com et les auteurs des dépôts) ; chaque fiche
-garde le lien vers sa page d'origine. Les pages HTML de tests/fixtures/ sont conservées uniquement
-pour tester les collecteurs.

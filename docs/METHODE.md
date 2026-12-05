@@ -52,15 +52,15 @@ Détection par le texte du fichier LICENSE : on retient la licence dont le titre
 
 ## État au 5 décembre 2026
 
-- 4 260 dépôts (2 368 vus seulement sur opensourceprojects.dev, 1 456 seulement sur bestgithubrepositories.com, 436 sur les deux).
-- 4 260 vérifiés par git (licence, dernier commit, fichiers racine) ; 34 introuvables (supprimés ou devenus privés).
-- Étoiles connues seulement pour les dépôts de bestgithubrepositories.com tant que l'enrichissement GraphQL n'a pas tourné (premier passage de l'Action hebdomadaire).
-- Requêtes de contrôle : 13 sur 14 réussies (0,929), MRR 0,661.
+- 4 207 dépôts (2 320 vus seulement sur opensourceprojects.dev, 1 416 seulement sur bestgithubrepositories.com, 471 sur les deux), après fusion des dépôts renommés sur GitHub.
+- 4 207 vérifiés (git et API GitHub : licence, dernier commit, fichiers racine, étoiles, topics) ; 34 introuvables (supprimés ou devenus privés) ; 55 archivés.
+- Étoiles connues pour 4 179 dépôts, dont 4 173 lues par l'API GitHub.
+- Requêtes de contrôle : 15 sur 17 réussies (0,882), MRR 0,636. Le contrôle suit les dépôts renommés.
 
 ## Limites connues
 
-- **Le catalogue penche vers l'IA et les outils de développeurs** (≈ 28 % IA & agents). Les logiciels métier sont rares : 4 projets pour « caisse et stock », 15 pour « rendez-vous ». Un score faible sur un besoin métier signifie souvent « pas dans le catalogue », pas « n'existe pas ».
-- **Les descriptions sont courtes** : un dépôt mal décrit (ex. `4jean/lav_sms`, gestion scolaire, décrit sans « management ») sort mal classé. Les topics GitHub, ajoutés par l'enrichissement GraphQL, corrigent en partie.
+- **Le catalogue penche vers l'IA et les outils de développeurs** (≈ 30 % IA & agents). Les logiciels métier sont rares : 14 projets pour « caisse et stock », 23 pour « rendez-vous », aucun outil de collecte de terrain (ODK, KoBoToolbox). Un score faible sur un besoin métier signifie souvent « pas dans le catalogue », pas « n'existe pas ».
+- **Les descriptions sont courtes** : un dépôt mal décrit (ex. `4jean/lav_sms`, gestion scolaire, décrit sans « management ») sort mal classé. Les topics GitHub, ajoutés par l'enrichissement GraphQL, corrigent en partie : ils sont lus comme des étiquettes (un topic compte si un motif le prend dès son début, hors des étiquettes trop générales de `topics_exclus`) et ne décident du domaine que si la description ne suffit pas.
 - **Les requêtes de contrôle** ont été écrites à partir de la feuille de route 2027, elle-même tirée de ce catalogue : elles mesurent la cohérence, pas la capacité à découvrir. Le journal des références ajoutera des cas indépendants.
-- **La taxonomie est par mots-clés** : un projet peut tomber dans un domaine voisin. Les besoins (multi-étiquettes) sont plus fiables que le domaine (unique) pour chercher.
+- **La taxonomie est par mots-clés** : un projet peut tomber dans un domaine voisin. Les sens connus d'un mot ambigu sont écartés au cas par cas (« long-form » ou « survey of… » ne font pas un outil de formulaires), mais d'autres restent : un formulaire PDF à remplir ou l'OCR de formulaires papier comptent encore comme « formulaires ». Les besoins (multi-étiquettes) sont plus fiables que le domaine (unique) pour chercher.
 - **La licence est triée automatiquement** : ce n'est pas un avis juridique.
