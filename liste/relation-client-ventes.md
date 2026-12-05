@@ -1,0 +1,189 @@
+# Relation client & ventes
+
+[← Retour au README](../README.md) · 177 projets, triés par qualité (licence, activité, popularité).
+
+## Messagerie (WhatsApp, SMS, e-mail)
+
+- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) - 65+ marketing skills for AI coding agents, from cold email to CRO. `MIT` · JavaScript/TypeScript · ★64.3k · 2026-12
+- [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI… `MIT` · JavaScript/TypeScript · ★47.8k · 2026-12
+- [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - A production-ready fullstack but simple containerized mail server (SMTP, IMAP, LDAP, Anti-spam, Anti-virus, etc.). `MIT` · Shell · ★19.8k · 2026-12
+- [caronc/apprise](https://github.com/caronc/apprise) - Apprise - Push Notifications that work with just about every platform! `BSD-2-Clause` · Python · ★17.9k · 2026-12
+- [Finb/Bark](https://github.com/Finb/Bark) - Bark is a push notification tool app. It's free, simple, and secure, leveraging APNs without draining device battery. `MIT` · Swift/iOS · ★9.7k · 2026-12
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Scrape data  from Google Maps. Extracts data such as the name, address, phone number, website URL, rating,  reviews number, latitude and longitude, reviews,e… `MIT` · Go · ★8.6k · 2026-12
+- [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa) - A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and… `Apache-2.0` · JavaScript/TypeScript · ★7.9k · 2026-11
+- [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed) - FxEmbed fixes broken Twitter/X and Bluesky embeds on Discord and Telegram. `MIT` · JavaScript/TypeScript · ★6.1k · 2026-12
+- [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) - User-scanner scans 1,080+ platforms from a single email or username. `MIT` · Python · ★5.9k · 2026-12
+- [crmne/zapfast](https://github.com/crmne/zapfast) - ZapFast: a fast, native WhatsApp client in Rust and egui. `MIT` · Rust · ★5.6k · 2026-12
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) - The Super Game Agent, the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a fu… `Apache-2.0` · JavaScript/TypeScript · ★5.4k · 2026-12
+- [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) - Resource Radar (freebie-radar) is a lightweight, self-hosted workbench that aggregates, classifies, and routes items from developer communities, gaming platf… `MIT` · JavaScript/TypeScript · ★3.6k · 2026-12
+- [leepokai/Codync](https://github.com/leepokai/Codync) - The open-source Grok Bot alternative: message Claude Code, Codex, Cursor, Gemini and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, L… `Apache-2.0` · Rust · ★2.6k · 2026-12
+- [iainkay/ram-altman](https://github.com/iainkay/ram-altman) - Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI. `Unlicense` · Shell · ★2.5k · 2026-11
+- [mattt/iMCP](https://github.com/mattt/iMCP) - A macOS app that provides an MCP server to your Messages, Contacts, Reminders and more. `MIT` · Swift/iOS · ★2.1k · 2026-11
+- [sleep3r/mtproto.zig](https://github.com/sleep3r/mtproto.zig) - Keep the people you love connected, a tiny self-hosted Telegram proxy that hides in plain HTTPS. `MIT` · Zig · ★2k · 2026-10
+- [Aizistral-Studios/No-Chat-Reports](https://github.com/Aizistral-Studios/No-Chat-Reports) - This mod strips cryptographic signatures which are attached to every chat message sent from 1.19 and onwards. `WTFPL` · Java/Gradle · ★1.3k · 2026-12
+- [warmbly/warmbly](https://github.com/warmbly/warmbly) - The largest open-source B2B cold outreach and email warmup service. `Apache-2.0` · Go · ★1.1k · 2026-12
+- [cassandra/home-information](https://github.com/cassandra/home-information) - Home Information transforms how you manage your property by creating a visual, spatial, centralized hub for everything about your home. Instead of hunting th… `MIT` · Python · ★999 · 2026-12
+- [ZingerLittleBee/Heeler](https://github.com/ZingerLittleBee/Heeler) - Native iOS agent console for herdr, watch and drive the coding agents on your machines over SSH, with a real libghostty terminal, QR pairing, and push notifi… `Apache-2.0` · Swift/iOS · ★975 · 2026-12
+- [avibe-bot/avibe](https://github.com/avibe-bot/avibe) - The local-first Agent OS , your AI partner lives on your own machine. Drive the official Claude Code, Codex & OpenCode from your browser or any chat app. `MIT` · Python · ★660 · 2026-12
+- [WhatsApp/proxy](https://github.com/WhatsApp/proxy) - This repository contains the WhatsApp proxy implementation for users to host their own proxy infrastructure to connect to WhatsApp for chat (VoIP is not curr… `MIT` · Shell · ★2.4k · 2026-08
+- [DrKLO/Telegram](https://github.com/DrKLO/Telegram) - Telegram for Android source. `GPL-2.0` · Java/Gradle · ★30.5k · 2026-12
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. `GPL-3.0` · JavaScript/TypeScript · ★29.1k · 2026-12
+- [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) - Obtainium allows you to install and update apps directly from their releases pages, and receive notifications when new releases are made available. `GPL-3.0` · Dart/Flutter/Flutter · ★22.2k · 2026-11
+- [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) - Roundcube Webmail is a browser-based multilingual IMAP client with an application-like user interface. `GPL-3.0` · PHP · ★7.3k · 2026-12
+- [apache/rocketmq](https://github.com/apache/rocketmq) - Cloud native messaging and streaming platform, making it simple to build event-d... `Apache-2.0` · Java/Maven · ★? · 2026-12
+- [arikchakma/maily.to](https://github.com/arikchakma/maily.to) - An opinionated editor for building emails that render across platforms. `MIT` · JavaScript/TypeScript · ★? · 2026-11
+- [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway) - Programmatically control SMS on any Android device with this open-source gateway. `Apache-2.0` · Java/Gradle · ★? · 2026-12
+- [devlikeapro/waha](https://github.com/devlikeapro/waha) - WAHA is an open-source REST API for WhatsApp that you can easily run on your own... `Apache-2.0` · JavaScript/TypeScript/NestJS · ★? · 2026-12
+- [di-sukharev/opencommit](https://github.com/di-sukharev/opencommit) - Killing lame commits with AI 🤯🔫 – auto-generate meaningful messages in seconds. `MIT` · JavaScript/TypeScript · ★? · 2026-11
+- [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) - Run a free temp email service on Cloudflare Workers with Rust WASM parsing. `MIT` · Rust · ★? · 2026-12
+- [Finb/bark-server](https://github.com/Finb/bark-server) - Send private push notifications to your iOS devices locally. `MIT` · Go · ★? · 2026-11
+- [firecrawl/fire-enrich](https://github.com/firecrawl/fire-enrich) - Turn a list of emails into company profiles with multi-agent AI. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-10
+- [floatpane/matcha](https://github.com/floatpane/matcha) - A minimalist CLI to manage your entire email inbox from anywhere. `MIT` · Go · ★? · 2026-11
+- [jnsahaj/lumen](https://github.com/jnsahaj/lumen) - Automate commit messages with AI from your git diffs. `MIT` · Rust · ★? · 2026-09
+- [jordan-cutler/path-to-senior-engineer-handbook](https://github.com/jordan-cutler/path-to-senior-engineer-handbook) - Curated resources for reaching Senior Software Engineer, from newsletters to com... `MIT` · Non précisé · ★? · 2026-09
+- [keshavbhatt/whatsie](https://github.com/keshavbhatt/whatsie) - WhatSie wraps WhatsApp Web in Qt WebEngine with app lock, tray, and CLI control. `MIT` · C/C++ · ★? · 2026-12
+- [mattermost/mattermost](https://github.com/mattermost/mattermost) - Secure, self-hosted Slack alternative. Enterprise messaging with compliance feat... `MIT` · Non précisé · ★? · 2026-12
+- [nats-io/nats.go](https://github.com/nats-io/nats.go) - Simplify messaging between distributed Go services with NATS. `Apache-2.0` · Go · ★? · 2026-12
+- [pedroslopez/whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js) - WhatsApp client library for NodeJS. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-11
+- [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) - Verify email addresses without sending a single email. `MIT` · Rust · ★? · 2026-11
+- [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) - Ever needed to run multiple WhatsApp accounts without paying per API call? `MIT` · JavaScript/TypeScript/NestJS · ★? · 2026-12
+- [shareefmx/minomeet](https://github.com/shareefmx/minomeet) - Minomeet is a modern AI Minutes of Meeting (MOM) assistant built with React, TypeScript, and Node.js. It captures microphone and system audio, provides live… `MIT` · Rust · ★? · 2026-12
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost) - Publish newsletters blogs and memberships in one place. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [wechaty/wechaty](https://github.com/wechaty/wechaty) - Write a bot once, run it on any messaging platform with Wechaty. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) - Telegram Bot API for NodeJS. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [yihong0618/tg_bot_collections](https://github.com/yihong0618/tg_bot_collections) - A Telegram bot that lets you query Gemini, Claude, GPT, and more from one chat. `MIT` · Python · ★? · 2026-10
+- [yincongcyincong/musebot](https://github.com/yincongcyincong/musebot) - Connect Telegram, Discord, Slack and more to an LLM in one minute. `MIT` · Go · ★? · 2026-12
+- [astrbotdevs/astrbot](https://github.com/astrbotdevs/astrbot) - AstrBot is an open-source all-in-one Agent chatbot platform that integrates with mainstream instant messaging apps. `AGPL-3.0` · Python · ★47.9k · 2026-12
+- [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) - The main repository of Telegram X , official alternative Telegram client for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★6.3k · 2026-12
+- [UnigramDev/Unigram](https://github.com/UnigramDev/Unigram) - Telegram for Windows. `GPL-3.0` · C#/.NET · ★5.6k · 2026-12
+- [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac,… `GPL-3.0` · JavaScript/TypeScript · ★5.5k · 2026-12
+- [Nekogram/Nekogram](https://github.com/Nekogram/Nekogram) - Open-source third-party Telegram client with not many but useful modifications. `GPL-2.0` · Java/Gradle · ★4.1k · 2026-12
+- [knadh/listmonk](https://github.com/knadh/listmonk) - Listmonk is a standalone, self-hosted, newsletter and mailing list manager. It is fast, feature-rich, and packed into a single binary. It uses a PostgreSQL d… `AGPL-3.0` · Go · ★24.6k · 2026-12
+- [roryclear/clearcam](https://github.com/roryclear/clearcam) - Add object detection, tracking, mobile notifications, and search to any security camera. `GPL-3.0` · Python · ★2.9k · 2026-11
+- [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) - WhatsApp MCP server. `MIT` · Non précisé · ★7k · 2025-07
+- [ethanplusai/harvey](https://github.com/ethanplusai/harvey) - Autonomous AI sales agent powered by Claude Code or Codex. Finds prospects, writes cold emails, sends campaigns, handles replies, books meetings. No API keys… `AGPL-3.0` · Python · ★8.2k · 2026-12
+- [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) - Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. `AGPL-3.0` · Go · ★7.1k · 2026-12
+- [0xCodez/DuoDesk](https://github.com/0xCodez/DuoDesk) - All your computers and your phone, working as one desk. Screens, apps, files, clipboard, cameras, calls, texts, notifications, mouse and keyboard, shared bet… `GPL-3.0` · JavaScript/TypeScript · ★757 · 2026-10
+- [aliasvault/aliasvault](https://github.com/aliasvault/aliasvault) - Privacy-first password manager with built-in email aliasing. Fully encrypted and self-hostable. `AGPL-3.0` · JavaScript/TypeScript · ★3.6k · 2026-12
+- [danog/MadelineProto](https://github.com/danog/MadelineProto) - Async PHP client API for the telegram MTProto protocol. `AGPL-3.0` · PHP · ★3.6k · 2026-11
+- [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) - A self-hosted email client with an AI agent, running entirely on Cloudflare Work... `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-04
+- [danielsaidi/systemnotification](https://github.com/danielsaidi/systemnotification) - Mimic native iOS system notifications in SwiftUI with a simple view modifier. `MIT` · Swift/iOS · ★? · 2026-06
+- [LonamiWebs/Telethon](https://github.com/LonamiWebs/Telethon) - Build Telegram bots and clients with pure Python MTProto. `MIT` · Python · ★? · 2026-02
+- [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) - A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. `AGPL-3.0` · Rust · ★1.9k · 2026-12
+- [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) - BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing , fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: h… `AGPL-3.0` · Non précisé · ★16.5k · 2026-06
+- [thtbee/nectarlink](https://github.com/thtbee/nectarlink) - Notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows, between Android and Windows 10 (2004+) or 11. Free and… `CC-BY` · Rust · ★8.5k · 2026-12
+- [briar/briar](https://github.com/briar/briar) - The open-source battle-tested BitChat alternative for secure, offline messaging ... `GPL-3.0` · Java/Gradle · ★? · 2026-12
+- [Foundry376/Mailspring](https://github.com/Foundry376/Mailspring) - Deploy a fast email client across Mac Windows and Linux. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) - A Windows patch that stops WeChat, QQ, and TIM from recalling messages. `GPL-3.0` · Non précisé · ★? · 2026-11
+- [kasteckis/TempFastMail](https://github.com/kasteckis/TempFastMail) - Open-source, Self-host disposable email service to avoid spam and protect privac... `GPL-3.0` · PHP/Symfony · ★? · 2026-11
+- [s1t5/mail-archiver](https://github.com/s1t5/mail-archiver) - Self-hosted email archiver with IMAP, M365, and an MCP server for AI agents. `GPL-3.0` · Non précisé · ★? · 2026-11
+- [bookstairs/bookhunter](https://github.com/bookstairs/bookhunter) - Downloads ebooks from Telegram channels and other popular websites. `MIT` · Go · ★? · 2025-01
+- [Dominux/Pentaract](https://github.com/Dominux/Pentaract) - Unlimited cloud storage using your existing Telegram account as backend. `MIT` · Non précisé · ★? · 2025-01
+- [oluwatunmiisheii/disposable-email-validator](https://github.com/oluwatunmiisheii/disposable-email-validator) - Block throwaway emails smartly. `MIT` · JavaScript/TypeScript · ★? · 2025-07
+- [webmonch/hide-my-mail-cloudflare](https://github.com/webmonch/hide-my-mail-cloudflare) - Create unique email addresses that forward to your real inbox. `MIT` · JavaScript/TypeScript · ★? · 2025-04
+- [postalserver/postal](https://github.com/postalserver/postal) - A fully featured open source mail delivery platform for incoming & outgoing e-mail. `sans licence` · Ruby/Rails · ★17k · 2026-11
+- [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) - All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV). `sans licence` · Rust · ★16.7k · 2026-12
+- [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) - The open-source messaging platform for friends groups and communities. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [Notifuse/notifuse](https://github.com/Notifuse/notifuse) - Open-source &amp; modern emailing platform for business and personal use. Local,... `AGPL-3.0` · Go · ★? · 2026-12
+- [papra-hq/papra](https://github.com/papra-hq/papra) - Papra: open-source document archiving with email ingestion, OCR, and self-hostin... `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [rusq/slackdump](https://github.com/rusq/slackdump) - Archive your private Slack messages without admin privileges. `AGPL-3.0` · Go · ★? · 2026-12
+- [simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat) - The first messaging network operating without user identifiers of any kind. `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [unsend-dev/unsend](https://github.com/unsend-dev/unsend) - Make email sending stress free. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [usesend/useSend](https://github.com/usesend/useSend) - Send transactional email from your own infrastructure not a third party. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [antoniaci/blackbird](https://github.com/antoniaci/blackbird) - An OSINT tool to search for accounts by username and email in social networks. `sans licence` · Python · ★10.4k · 2026-11
+- [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) - We welcome all developers to use our API and source code to create applications on our platform. `sans licence` · Swift/iOS · ★9.6k · 2026-11
+- [rspamd/rspamd](https://github.com/rspamd/rspamd) - Deploy a fast  and open-source spam filtering system for email servers. `NOASSERTION` · JavaScript/TypeScript · ★? · 2026-12
+- [itgoyo/TelegramGroup](https://github.com/itgoyo/TelegramGroup) - A curated directory of 10,000+ Telegram groups, channels, and bots. `sans licence` · Non précisé · ★? · 2026-12
+- [novuhq/novu](https://github.com/novuhq/novu) - The open-source notification Inbox infrastructure. E-mail, SMS, Push and Slack I... `sans licence` · JavaScript/TypeScript · ★? · 2026-12
+- [Zhoros/NortixMail](https://github.com/Zhoros/NortixMail) - Open-source, self-hostable, disposable email server with an easy setup. `PolyForm` · JavaScript/TypeScript · ★? · 2026-11
+- [zudochkin/awesome-newsletters](https://github.com/zudochkin/awesome-newsletters) - A curated list of newsletters for frontend, backend, mobile, and everything in b... `sans licence` · Non précisé · ★? · 2026-10
+- [b16f00t/whapa](https://github.com/b16f00t/whapa) - WhatsApp forensic tools that finally read the current Android schema. `sans licence` · Kotlin/Android · ★? · 2026-08
+- [megadose/holehe](https://github.com/megadose/holehe) - Check if an email is registered on hundreds of sites instantly. `GPL-3.0` · Python · ★? · 2024-09
+- [terranc/claude-telegram-bot-bridge](https://github.com/terranc/claude-telegram-bot-bridge) - A lightweight Telegram bot for remote Claude Code development anywhere. `sans licence` · Python · ★? · 2026-05
+- [soberhacker/obsidian-telegram-sync](https://github.com/soberhacker/obsidian-telegram-sync) - A Sync Plugin for Obsidian & Telegram. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2024-10
+- [CallToSta/TG-All-In-One-Tool](https://github.com/CallToSta/TG-All-In-One-Tool) - Open-source advance telegram scrapper, profiles, groups, members, channels and m... `sans licence` · Non précisé · ★? · 2025-10
+- [kinghacker0/WhatsApp-OSINT](https://github.com/kinghacker0/WhatsApp-OSINT) - Reverse engineer any WhatsApp number for privacy and device analysis. `sans licence` · Python · ★? · 2025-10
+- [google/guava](https://github.com/google/guava) - Guava is a set of core Java libraries from Google that includes new collection types (such as multimap and multiset), immutable collections, a graph library,… `Apache-2.0` · Java/Maven · ★51.9k · 2026-12
+- [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) - CocoIndex turns codebases, meeting notes, inboxes, Slack, PDFs, and videos into live, continuously fresh context for your AI agents and LLM apps to reason ov… `Apache-2.0` · Rust · ★12k · 2026-11
+- [Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios) - A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding age… `MIT` · Go · ★6.9k · 2026-12
+- [beeper/self-host](https://github.com/beeper/self-host) - Connect all your chat apps into a single inbox. `Apache-2.0` · Non précisé · ★? · 2024-02
+
+## Marketing, SEO, réseaux sociaux
+
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and more. `MIT` · Python · ★34.6k · 2026-12
+- [every-app/open-seo](https://github.com/every-app/open-seo) - OpenSEO is an SEO tool for the people. If tools like Semrush or Ahrefs are too expensive or bloated, OpenSEO is a pay-as-you-go alternative that you actually… `MIT` · JavaScript/TypeScript · ★29.6k · 2026-12
+- [mautic/mautic](https://github.com/mautic/mautic) - Mautic: Open Source Marketing Automation Software. `Apache-2.0` · PHP · ★11.2k · 2026-12
+- [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - Debloat macOS: turn off Apple Intelligence, analytics, ads and pop-ups. A native app and CLI, and every change can be undone. `MIT` · Swift/iOS · ★6.5k · 2026-12
+- [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 120 agent skills as one plugin, as portable skills on 70+ hosts, or as an 8-bot AI Staff on Grok Bot and Hermes Bot Mode. Skills and commands are plain Markd… `Apache-2.0` · Python · ★3.2k · 2026-12
+- [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) - AI agent skills for image/video generation and complete visual brand systems via Higgsfield AI, including Marketing Studio and Virality Predictor video scori… `MIT` · Python · ★2.1k · 2026-11
+- [Pluviobyte/saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) - Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack… `MIT` · Python · ★576 · 2026-11
+- [inovector/mixpost](https://github.com/inovector/mixpost) - 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative). `MIT` · PHP · ★4k · 2026-03
+- [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) - Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. `GPL-3.0` · Python · ★37.1k · 2026-12
+- [exa-labs/company-researcher](https://github.com/exa-labs/company-researcher) - Paste in a company URL and get funding, LinkedIn, and news data back. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-12
+- [nowork-studio/toprank](https://github.com/nowork-studio/toprank) - Extract and analyze competitor SEO data using this open-source Python tool. `MIT` · Python · ★? · 2026-12
+- [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks. `MIT` · Python · ★? · 2026-12
+- [supreme-gg-gg/instagram-cli](https://github.com/supreme-gg-gg/instagram-cli) - Use Instagram directly from CLI. `MIT` · JavaScript/TypeScript · ★? · 2026-11
+- [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) - The definitive tool for researching and writing SEO-optimized blog posts. `MIT` · Non précisé · ★? · 2026-10
+- [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account,… `AGPL-3.0` · JavaScript/TypeScript · ★2.6k · 2026-12
+- [misiektoja/instagram_monitor](https://github.com/misiektoja/instagram_monitor) - Track Instagram stories, bio changes, and follower shifts in real time. `GPL-3.0` · Python · ★? · 2026-12
+- [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) - Automate YouTube Shorts and TikTok generation with AI. `AGPL-3.0` · Python · ★? · 2026-09
+- [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) - An open-source tool to crawl and scrape top social media platforms. `sans licence` · Non précisé · ★? · 2026-12
+- [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) - 100+ open-source clones of Airbnb, Netflix, and Instagram in one repo. `AGPL-3.0` · Non précisé · ★? · 2024-08
+- [0x0be/yesitsme](https://github.com/0x0be/yesitsme) - A minimalist Python script to find Instagram profiles instantly. `sans licence` · Python · ★? · 2021-12
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Agent-Reach: give your AI coding agent access to Twitter, Reddit, YouTube, GitHub and more. `MIT` · Python · ★117.1k · 2026-11
+- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) - Algorithm powering the For You feed on X. `Apache-2.0` · Rust · ★34.6k · 2026-12
+- [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) - This repo contains the source code for running an MCP server that interacts with the Google Ads API. `Apache-2.0` · Python · ★1.3k · 2026-12
+- [kgmkm/muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) - A dedicated skill that adds X (formerly Twitter) search to Muse. `MIT` · Non précisé · ★579 · 2026-12
+- [pablostanley/yoinks](https://github.com/pablostanley/yoinks) - Yoinks: download any video from your terminal, no ads, no nonsense. `MIT` · JavaScript/TypeScript · ★7.5k · 2026-07
+- [dmunozv04/isponsorblocktv](https://github.com/dmunozv04/isponsorblocktv) - SponsorBlock client for all YouTube for TV clients. `GPL-3.0` · Python · ★7.4k · 2026-11
+- [cpaczek/skylight](https://github.com/cpaczek/skylight) - Renders ADS-B data at 60 fps by tweening between ~1 Hz fixes with no teleporting... `MIT` · JavaScript/TypeScript · ★? · 2026-10
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Arc’s sidebar and Dia’s polish on real Chromium. Free and open source. Ads and trackers stay out. `GPL-3.0` · JavaScript/TypeScript · ★3.6k · 2026-12
+- [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) - FreeTube is an open source desktop YouTube player built with privacy in mind. `AGPL-3.0` · JavaScript/TypeScript · ★22.6k · 2026-12
+- [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) - Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection. `GPL-3.0` · Kotlin/Android/Gradle · ★2.9k · 2026-12
+- [InlitX/GymMane](https://github.com/InlitX/GymMane) - Offline gym log for Android. No account, no ads, no internet. `GPL-3.0` · Dart/Flutter/Flutter · ★2.1k · 2026-12
+- [justshivv/Opentune](https://github.com/justshivv/Opentune) - A free music player for the YouTube Music catalogue, with no ads, no account and no subscription. `GPL-3.0` · Kotlin/Android/Gradle · ★805 · 2026-12
+- [alexknowshtml/smaug](https://github.com/alexknowshtml/smaug) - Archive your Twitter/X bookmarks to markdown automatically. `MIT` · JavaScript/TypeScript · ★? · 2026-02
+- [benbusby/whoogle-search](https://github.com/benbusby/whoogle-search) - Google Search results without ads, trackers, or JavaScript. `MIT` · Python · ★? · 2026-08
+- [viperrcrypto/Siftly](https://github.com/viperrcrypto/Siftly) - The open-source engine to organize your Twitter bookmarks with AI. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-04
+- [vudovn/antigravity-kit](https://github.com/vudovn/antigravity-kit) - Access your Twitter feed and bookmarks directly from the terminal. `MIT` · JavaScript/TypeScript · ★? · 2026-08
+- [superstreamerapp/superstreamer](https://github.com/superstreamerapp/superstreamer) - Self-host HLS transcoding with stitched bumpers and ads. `MPL-2.0` · JavaScript/TypeScript/Bun · ★? · 2026-02
+- [adguardteam/adguardhome](https://github.com/adguardteam/adguardhome) - AdGuard Home: a network-wide DNS server that blocks ads and trackers for all you... `GPL-3.0` · Go · ★? · 2026-12
+- [KRTirtho/spotube](https://github.com/KRTirtho/spotube) - A lightweight, open-source Spotify client with no ads. `AGPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-12
+- [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) - The official manager to mod and block ads in popular apps. `GPL-3.0` · JavaScript/TypeScript/Gradle · ★? · 2026-05
+- [imputnet/cobalt](https://github.com/imputnet/cobalt) - Save media from any website without ads or trackers. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-04
+- [1337isnot1337/DOPPLERGEIST](https://github.com/1337isnot1337/DOPPLERGEIST) - Python tool for aircraft Doppler audio geolocation using historical ADS-B flight data (Source-available). `PolyForm` · Python · ★817 · 2026-11
+- [Growth-Kinetics/DiffMem](https://github.com/Growth-Kinetics/DiffMem) - Git Based Memory Storage for Conversational AI Agent. `sans licence` · Python · ★? · 2026-11
+- [hotheadhacker/un-grok](https://github.com/hotheadhacker/un-grok) - Remove tweets mentioning Grok from your Twitter feed. `sans licence` · Non précisé · ★? · 2026-01
+- [RhysSullivan/twitter-account-location-in-username](https://github.com/RhysSullivan/twitter-account-location-in-username) - A tool that displays X/Twitter country flag next to usernames in your feed. `sans licence` · Non précisé · ★? · 2025-11
+
+## CRM, support, prise de RDV
+
+- [calcom/cal.diy](https://github.com/calcom/cal.diy) - Scheduling infrastructure for absolutely everyone. `MIT` · JavaScript/TypeScript · ★50.6k · 2026-11
+- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. `MIT` · Ruby/Rails · ★41k · 2026-12
+- [krayin/laravel-crm](https://github.com/krayin/laravel-crm) - Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. `MIT` · PHP/Laravel · ★24.3k · 2026-11
+- [trycompai/crm](https://github.com/trycompai/crm) - Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. `MIT` · JavaScript/TypeScript · ★12.4k · 2026-10
+- [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) - Kubernetes GPU virtualization and heterogeneous accelerator scheduling for AI infrastructure. `Apache-2.0` · Go · ★5.3k · 2026-12
+- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) - De-AI writing at the layer that actually gives AI away. Fiction gets its narrative architecture repaired before anyone touches word choice; professional docu… `MIT` · Python · ★4k · 2026-12
+- [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) - Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yo… `MIT` · PHP · ★1k · 2026-12
+- [twentyhq/twenty](https://github.com/twentyhq/twenty) - Twenty gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves. Twenty is the… `AGPL-3.0` · JavaScript/TypeScript · ★61.9k · 2026-12
+- [calcom/cal.com](https://github.com/calcom/cal.com) - Your open source solution for seamless scheduling. `MIT` · JavaScript/TypeScript · ★? · 2026-11
+- [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - Wake-on-LAN dashboard with cron scheduling and network scanning. `MIT` · Non précisé · ★? · 2026-11
+- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) - Postiz is a social media management platform for scheduling, automating, and analyzing your content. `AGPL-3.0` · JavaScript/TypeScript · ★43k · 2026-12
+- [monicahq/monica](https://github.com/monicahq/monica) - Personal CRM. Remember everything about your friends, family and business relationships. `AGPL-3.0` · PHP/Laravel · ★25.9k · 2026-12
+- [Qloapps/QloApps](https://github.com/Qloapps/QloApps) - QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS),… `OSL-3.0` · PHP · ★14.5k · 2026-11
+- [hieunc229/mailflare](https://github.com/hieunc229/mailflare) - Email for professionals and teams. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★8.6k · 2026-12
+- [macro-inc/macro](https://github.com/macro-inc/macro) - Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM, @-linked together with shared AI memory. `AGPL-3.0` · Rust · ★6.8k · 2026-12
+- [zammad/zammad](https://github.com/zammad/zammad) - Zammad is a web based open source helpdesk/customer support system. `AGPL-3.0` · Ruby/Rails · ★6.2k · 2026-12
+- [SuiteCRM/SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) - SuiteCRM is the award-winning open-source, enterprise-ready Customer Relationship Management (CRM) software application. `AGPL-3.0` · PHP · ★5.9k · 2026-12
+- [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) - FreeScout, Free self-hosted omnichannel AI-powered helpdesk & shared mailbox. `AGPL-3.0` · PHP/Laravel · ★4.7k · 2026-11
+- [HiEventsDev/Hi.Events](https://github.com/HiEventsDev/Hi.Events) - Open-source event management and ticket selling platform, perfect for concerts, conferences, and everything in between. `AGPL-3.0` · PHP · ★4.2k · 2026-12
+- [frappe/crm](https://github.com/frappe/crm) - Fully featured, open source CRM. `AGPL-3.0` · Python · ★4.1k · 2026-12
+- [espocrm/espocrm](https://github.com/espocrm/espocrm) - EspoCRM is a free, open-source CRM platform designed to help organizations build and maintain strong customer relationships. `AGPL-3.0` · PHP · ★3.7k · 2026-12
+- [frappe/helpdesk](https://github.com/frappe/helpdesk) - Modern, Streamlined, Free and Open Source Customer Service Software. `AGPL-3.0` · Python · ★3.5k · 2026-12
+- [relaticle/relaticle](https://github.com/relaticle/relaticle) - Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud. `AGPL-3.0` · PHP/Laravel · ★2k · 2026-12
+- [cossistantcom/cossistant](https://github.com/cossistantcom/cossistant) - Open-source, customer support platform with fully customizable AI support agents for developers / startups shipping SaaS. `AGPL-3.0` · JavaScript/TypeScript · ★746 · 2026-09
+- [CatimaLoyalty/Android](https://github.com/CatimaLoyalty/Android) - Manage your loyalty cards and tickets on Android. `GPL-3.0` · Ruby/Gradle · ★? · 2026-12
+- [osticket/osticket](https://github.com/osticket/osticket) - Open source support ticket system with email, phone, and web integration. `GPL-2.0` · Non précisé · ★? · 2026-12
+- [liketrek/trek](https://github.com/liketrek/trek) - Self-hosted trip planner with live maps, bookings, costs and a built-in AI. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [Peppermint-Lab/peppermint](https://github.com/Peppermint-Lab/peppermint) - The open-source engine for managing customer issues and support tickets. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2025-09
+- [chaskiq/chaskiq](https://github.com/chaskiq/chaskiq) - The open-source engine for live chat and customer support platforms. `Commons-Clause` · JavaScript/TypeScript/Rails · ★? · 2026-06

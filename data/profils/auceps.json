@@ -1,0 +1,12 @@
+{
+  "nom": "Auceps Digital",
+  "familles_preferees": ["PHP"],
+  "frameworks_preferes": ["Laravel", "WordPress"],
+  "familles_acceptables": ["JavaScript/TypeScript", "Python", "Go"],
+  "budget_hebergement": "faible",
+  "contraintes": [
+    "Paiement Mobile Money (Orange, MTN, Wave) via Paystack",
+    "WhatsApp comme canal client principal",
+    "Petite communauté de développeurs freelances : éviter les piles rares"
+  ]
+}

@@ -1,0 +1,464 @@
+# Contenu & médias
+
+[← Retour au README](../README.md) · 455 projets, triés par qualité (licence, activité, popularité).
+
+## Vidéo, audio, image
+
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does no… `Apache-2.0` · C/C++/Gradle · ★156.5k · 2026-11
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.5k · 2026-12
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HyperFrames: write HTML, render video, no React needed. `Apache-2.0` · JavaScript/TypeScript · ★95.6k · 2026-12
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) - AI turns documents or topics into real, native PowerPoint decks,with native shapes, transitions and animations, data-backed charts and tables on demand, audi… `MIT` · Python · ★82.3k · 2026-12
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - Video tools for the agent era. `MIT` · JavaScript/TypeScript · ★77.6k · 2026-12
+- [jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone any voice. Generate speech. Dictate into any app. Talk to agents in voices you own. The full voice I/O stack, running… `MIT` · Python · ★61.8k · 2026-12
+- [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) - Open-Source Frontier Voice AI. `MIT` · Python · ★57.7k · 2026-10
+- [mudler/LocalAI](https://github.com/mudler/LocalAI) - LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. `MIT` · Go · ★50.7k · 2026-12
+- [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) - VoxCPM is a tokenizer-free Text-to-Speech system that directly generates continuous speech representations via an end-to-end diffusion autoregressive archite… `Apache-2.0` · Python · ★43.6k · 2026-11
+- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline. `MIT` · Rust · ★41.4k · 2026-12
+- [sgl-project/sglang](https://github.com/sgl-project/sglang) - SGLang is an open-source inference framework for large language, vision-language, and diffusion models, optimized for agentic workloads, large-scale serving,… `Apache-2.0` · Python · ★39.4k · 2026-12
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) - Unrestricted Open-source alternative to AI video platforms, Free AI image & video generation studio with 600+ models (Flux, Midjourney, Kling, Sora, Veo). No… `MIT` · JavaScript/TypeScript/Next.js · ★37.6k · 2026-12
+- [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) - As a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control… `MIT` · C/C++ · ★34.2k · 2026-12
+- [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) - Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. `MIT` · Python · ★33.1k · 2026-12
+- [browser-use/video-use](https://github.com/browser-use/video-use) - Introducing video-use: edit videos with Claude Code. 100% open source. `MIT` · Python · ★31.9k · 2026-10
+- [tobi/qmd](https://github.com/tobi/qmd) - An on-device search engine for everything you need to remember. Index your markdown notes, meeting transcripts, documentation, and knowledge bases. Search wi… `MIT` · JavaScript/TypeScript · ★31.8k · 2026-11
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF parser for AI data extraction: Extract Markdown, JSON (with bounding boxes), and HTML from any PDF. #1 in benchmarks (0.907 overall). Deterministic local… `Apache-2.0` · Java · ★30.4k · 2026-12
+- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) - Video-shotcraft: AI video skill for Claude Code & Codex: cinematic product videos with Remotion. `Apache-2.0` · JavaScript/TypeScript · ★24.8k · 2026-12
+- [latent-spaces/brag](https://github.com/latent-spaces/brag) - /brag: one command turns the project you just built into a 20-second launch video. `MIT` · Python · ★23.3k · 2026-11
+- [livekit/livekit](https://github.com/livekit/livekit) - LiveKit is an open source platform for building voice, video, and physical AI agents. This repository is the LiveKit server: a scalable, distributed WebRTC S… `Apache-2.0` · Go · ★22.5k · 2026-12
+- [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech) - A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recogni… `Apache-2.0` · Python · ★18.8k · 2026-12
+- [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) - OmniVoice is a state-of-the-art massively multilingual zero-shot text-to-speech (TTS) model supporting over 600 languages. Built on a novel diffusion languag… `Apache-2.0` · Python · ★17.7k · 2026-11
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet co… `Apache-2.0` · C/C++/Maven · ★16.4k · 2026-12
+- [juneyaooo/rea-video](https://github.com/juneyaooo/rea-video) - Reverse-engineer any video, shot by shot: tells whether each shot was filmed, AI-generated or coded, how the captions, cuts and audio were made, and how to r… `Apache-2.0` · Python · ★16.1k · 2026-12
+- [t8rin/imagetoolbox](https://github.com/t8rin/imagetoolbox) - Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wid… `Apache-2.0` · Kotlin/Android/Gradle · ★15.9k · 2026-12
+- [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) - The subtitle editor :). `MIT` · Non précisé · ★15.2k · 2026-12
+- [JosefNemec/Playnite](https://github.com/JosefNemec/Playnite) - An open source video game library manager and launcher with support for 3rd party libraries like Steam, Epic, GOG, EA App, Battle.net and others. Includes ga… `MIT` · C#/.NET · ★14.7k · 2026-11
+- [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) - Bring visual settings, reusable Skills, and Agents together for scripts, video, images, voice, translation, and editing, all in one workspace. `Apache-2.0` · JavaScript/TypeScript · ★14.7k · 2026-12
+- [gotenberg/gotenberg](https://github.com/gotenberg/gotenberg) - A developer-friendly API for converting many document formats into PDF files, and more! `MIT` · Go · ★13.7k · 2026-12
+- [openwhispr/openwhispr](https://github.com/openwhispr/openwhispr) - Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform. `MIT` · JavaScript/TypeScript · ★12.6k · 2026-12
+- [owncast/owncast](https://github.com/owncast/owncast) - Owncast is an open source, self-hosted, decentralized, single user live video streaming and chat server for running your own live streams similar in style to… `MIT` · Go · ★11.7k · 2026-12
+- [pyannote/pyannote-audio](https://github.com/pyannote/pyannote-audio) - Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding. `MIT` · Python · ★10.9k · 2026-12
+- [meituan-longcat/LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) - Meituan open-sourced their video generation model and it handles long videos without falling apart (8,800+ stars). `MIT` · Python · ★9.8k · 2026-11
+- [anomalyco/hex](https://github.com/anomalyco/hex) - Local-first voice dictation for macOS. Hold a shortcut, speak, and paste into any app. Native Rust, on-device speech recognition, and a Linux beta. `MIT` · Rust · ★9.6k · 2026-12
+- [juce-framework/JUCE](https://github.com/juce-framework/JUCE) - JUCE is an open-source cross-platform C++ application framework for creating desktop and mobile applications, including VST, VST3, AU, AUv3, AAX and LV2 audi… `ISC` · C/C++ · ★9.2k · 2026-11
+- [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) - Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained. `MIT` · JavaScript/TypeScript · ★8.8k · 2026-12
+- [STranslate/STranslate](https://github.com/STranslate/STranslate) - A ready-to-go translation ocr tool developed with WPF. `MIT` · C#/.NET · ★8.8k · 2026-12
+- [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) - OpenToonz is a 2D animation software published by DWANGO. It is based on Toonz Studio Ghibli Version, originally developed in Italy by Digital Video, Inc., a… `BSD-3-Clause` · C/C++ · ★8.4k · 2026-12
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and… `Apache-2.0` · C/C++ · ★8.2k · 2026-12
+- [oldcircle/geo-sleuth](https://github.com/oldcircle/geo-sleuth) - An agent skill that finds where a photo was taken — and shows its work. `MIT` · Python · ★8.2k · 2026-12
+- [mackron/miniaudio](https://github.com/mackron/miniaudio) - Audio playback and capture library written in C, in a single source file. `Unlicense` · C/C++ · ★7.8k · 2026-10
+- [ARahim3/DigUp](https://github.com/ARahim3/DigUp) - Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google Deep… `MIT` · Swift/iOS · ★6.6k · 2026-10
+- [flashml-org/freevideo](https://github.com/flashml-org/freevideo) - Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to you… `Apache-2.0` · Python · ★5.8k · 2026-12
+- [nova-video-player/aos-AVP](https://github.com/nova-video-player/aos-AVP) - NOVA opeN sOurce Video plAyer: main repository to build them all. `Apache-2.0` · JavaScript/TypeScript · ★4.9k · 2026-12
+- [scenario-labs/skills](https://github.com/scenario-labs/skills) - Scenario Skills gives your AI coding agent the ability to make images, video, audio, and 3D assets. `MIT` · Python · ★4.8k · 2026-12
+- [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) - An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly… `Apache-2.0` · C/C++ · ★4.6k · 2026-12
+- [DamRsn/NeuralNote](https://github.com/DamRsn/NeuralNote) - Audio Plugin for Audio to MIDI transcription using deep learning. `Apache-2.0` · C/C++ · ★3.6k · 2026-11
+- [vuilabsai/luna-translator](https://github.com/vuilabsai/luna-translator) - Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. `Apache-2.0` · JavaScript/TypeScript · ★3.5k · 2026-12
+- [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) - FluidAudio is a Swift SDK for fully local, low-latency audio AI on Apple devices, with inference offloaded to the Apple Neural Engine (ANE), resulting in les… `Apache-2.0` · Swift/iOS · ★3.4k · 2026-12
+- [tanstack/ai](https://github.com/tanstack/ai) - Type-safe, provider-agnostic TypeScript SDK for building streaming chat, tool-calling agents, structured outputs, realtime voice, media generation, and frame… `MIT` · JavaScript/TypeScript · ★3.4k · 2026-12
+- [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) - A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents. `Apache-2.0` · JavaScript/TypeScript · ★3.3k · 2026-12
+- [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn) - Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup. `MIT` · JavaScript/TypeScript · ★3.2k · 2026-12
+- [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents, PDF Q&A with citations, Vault, writing. `MIT` · JavaScript/TypeScript · ★3.1k · 2026-12
+- [academa-labs/manimgx](https://github.com/academa-labs/manimgx) - The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core. `MIT` · Python · ★3k · 2026-10
+- [Edge0-AI/Audio8_TTS](https://github.com/Edge0-AI/Audio8_TTS) - SOTA-Class TTS at Compact Scale. `Apache-2.0` · Python · ★2.8k · 2026-12
+- [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) - Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, v… `MIT` · Zig · ★2.7k · 2026-12
+- [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat) - A local desktop app that turns videos and images into 3D Gaussian Splats in one click. `Apache-2.0` · Rust · ★2.7k · 2026-11
+- [isair/jarvis](https://github.com/isair/jarvis) - A private, local-first AI assistant with voice and text chat. Talk naturally, as if Jarvis were a third person in the room. `MIT` · Python · ★2.5k · 2026-11
+- [leemysw/yovoice](https://github.com/leemysw/yovoice) - Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores , 100% offline, zero API fees. `Apache-2.0` · Go · ★2.4k · 2026-12
+- [techjarves/Portable-Local-Studio](https://github.com/techjarves/Portable-Local-Studio) - Portable local AI studio for Windows, Linux, and macOS. Zero-setup GUI for Image Generation, GGUF LLMs, Text to Speech & Speech to Text. `MIT` · JavaScript/TypeScript · ★2.2k · 2026-11
+- [FireRedTeam/FireRedAudio](https://github.com/FireRedTeam/FireRedAudio) - FireRedAudio is a general-purpose audio language model built on a shared 9B-parameter LLM with decoupled continuous representations: an Audio Encoder handles… `Apache-2.0` · Python · ★2k · 2026-09
+- [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) - SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage decoding: generation split across heterogeneo… `Apache-2.0` · Python · ★2k · 2026-12
+- [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) - Official PyTorch inference for Breeze TTS 2. `Apache-2.0` · Python · ★1.9k · 2026-11
+- [jacke-pp/open-yoki](https://github.com/jacke-pp/open-yoki) - An AI live-stream host that runs on one server. She talks on camera with a cloned voice and a real-time digital-human face, reads the chat, remembers the peo… `MIT` · JavaScript/TypeScript · ★1.8k · 2026-10
+- [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) - Ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references. `Apache-2.0` · C/C++ · ★1.7k · 2026-12
+- [v-modal/vmodal_sdk_flutter](https://github.com/v-modal/vmodal_sdk_flutter) - V- Modal AI: Visual Video / Image Search - Flutter Video SDK. `MIT` · Dart/Flutter/Flutter · ★1.7k · 2026-10
+- [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) - Scarlet is an AI video editor for macOS and Windows. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-12
+- [OpenBMB/MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) - Fast, accurate OCR with correctness assessment. `Apache-2.0` · JavaScript/TypeScript · ★1.2k · 2026-11
+- [tharunbirla/LibreCuts](https://github.com/tharunbirla/LibreCuts) - LibreCuts is a free, open-source video editor for Android that prioritizes simplicity and efficiency. `MIT` · Kotlin/Android/Gradle · ★1.2k · 2026-09
+- [Lucas0623z/NoteLite](https://github.com/Lucas0623z/NoteLite) - Open-source OMR and guided music practice: turn sheet music PDFs/images into MusicXML/MIDI, refine scores, and practice with MIDI or microphone feedback. `MIT` · Java/Gradle · ★1.1k · 2026-09
+- [neutraltone/awesome-stock-resources](https://github.com/neutraltone/awesome-stock-resources) - A collection of links for free stock photography, video and Illustration websites. `CC0-1.0` · Ruby · ★14.9k · 2026-02
+- [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) - Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch scre… `MIT` · Go · ★984 · 2026-12
+- [n4ze3m/tiny-voca](https://github.com/n4ze3m/tiny-voca) - A 4.5M-parameter two-voice English text-to-speech model, trained from scratch. `Apache-2.0` · Python · ★981 · 2026-12
+- [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai) - Muse4AI, let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth. `MIT` · JavaScript/TypeScript · ★893 · 2026-12
+- [majorminorlabs/hermes-voice](https://github.com/majorminorlabs/hermes-voice) - Talk to a Hermes Agent profile through Home Assistant Assist. `MIT` · Python · ★853 · 2026-11
+- [ersinkoc/AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) - AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge. `MIT` · JavaScript/TypeScript · ★837 · 2026-11
+- [averygan/reclip](https://github.com/averygan/reclip) - Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI. `MIT` · JavaScript/TypeScript · ★11.3k · 2026-07
+- [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style. `MIT` · Python · ★766 · 2026-11
+- [TensaikunYT/Videohub](https://github.com/TensaikunYT/Videohub) - A local studio for videos that your coding agent writes as code: plan, preview, notes and renders in one window. `MIT` · JavaScript/TypeScript · ★766 · 2026-11
+- [agentnativeinc/v2](https://github.com/agentnativeinc/v2) - Version control for video projects made with coding agents. `MIT` · Go · ★673 · 2026-12
+- [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) - Transformer Explainer is an interactive visualization tool designed to help anyone learn how Transformer-based models like GPT work. It runs a live GPT-2 mod… `MIT` · JavaScript/TypeScript/SvelteKit · ★9.3k · 2026-06
+- [paulirish/chrome-capture](https://github.com/paulirish/chrome-capture) - 60-120fps / 2160p tab video/audio capture from Chrome. `Apache-2.0` · JavaScript/TypeScript · ★577 · 2026-11
+- [arpanjot-coding/AVault](https://github.com/arpanjot-coding/AVault) - AVault - Call Recorder (No Root Required)  Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256… `MIT` · Kotlin/Android/Gradle · ★573 · 2026-11
+- [jellyfin/Swiftfin](https://github.com/jellyfin/Swiftfin) - Swiftfin is a modern video client for the Jellyfin media server. Made using Swift to maximize direct play with the power of VLC and look native on all classe… `MPL-2.0` · Swift/iOS · ★4.3k · 2026-12
+- [fendouai/ViralForge](https://github.com/fendouai/ViralForge) - Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-vide… `Apache-2.0` · JavaScript/TypeScript · ★571 · 2026-12
+- [hfwang2001/PhysCapBench](https://github.com/hfwang2001/PhysCapBench) - PhysCapBench evaluates whether video captions describe physical events, objects, actions, interactions, state changes, mechanisms, and temporal relations. `MIT` · Python · ★545 · 2026-12
+- [NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic) - Download web video and audio. `MIT` · C#/.NET · ★7.9k · 2026-06
+- [apekshik/anyscene](https://github.com/apekshik/anyscene) - Give it reference images of a place (or a one-paragraph brief) and it builds a dressed, lit Blender scene: a real room with every prop as its own model, prac… `MIT` · Python · ★526 · 2026-11
+- [mohit67890/imajev](https://github.com/mohit67890/imajev) - Open Jev-style typed-decision model that also takes images: photo + app state + typed questions in, calibrated probabilities out, locally. `Apache-2.0` · Python · ★439 · 2026-10
+- [SakiRinn/LiveCaptions-Translator](https://github.com/SakiRinn/LiveCaptions-Translator) - This is a lightweight tool that seamlessly integrates translation APIs with Windows Live Captions, enabling real-time speech translation without requiring a… `Apache-2.0` · C#/.NET · ★4.2k · 2026-08
+- [hkuds/videorag](https://github.com/hkuds/videorag) - KDD'2026 "VideoRAG: Chat with Your Videos". `MIT` · Non précisé · ★3.5k · 2026-03
+- [iina/iina](https://github.com/iina/iina) - The modern video player for macOS. `GPL-3.0` · Swift/iOS · ★47.4k · 2026-12
+- [mifi/lossless-cut](https://github.com/mifi/lossless-cut) - LosslessCut aims to be the ultimate cross platform FFmpeg GUI for extremely fast and lossless operations on video, audio, subtitle and other related media fi… `GPL-2.0` · JavaScript/TypeScript · ★46.7k · 2026-11
+- [dscripka/openWakeWord](https://github.com/dscripka/openWakeWord) - An open-source audio wake word (or phrase) detection framework with a focus on performance and simplicity. `Apache-2.0` · Python · ★3k · 2025-12
+- [OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) - An open source PDF viewer/editor with it's own blazing fast rust engine. `LGPL-3.0` · JavaScript/TypeScript · ★1.4k · 2026-12
+- [JunkFood02/Seal](https://github.com/JunkFood02/Seal) - Video/Audio Downloader for Android, based on yt-dlp. `GPL-3.0` · Kotlin/Android/Gradle · ★31.3k · 2026-11
+- [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency. `GPL-3.0` · C/C++ · ★20.2k · 2026-11
+- [shikki841/inaudio](https://github.com/shikki841/inaudio) - Inaudio: offline dictation and read-aloud for your desktop, your voice never leaves your machine. `MIT` · JavaScript/TypeScript · ★78 · 2026-11
+- [Stremio/stremio-web](https://github.com/Stremio/stremio-web) - Freedom to Stream: the official web UI of Stremio, a modern media center that's a one-stop solution for your video entertainment. `GPL-2.0` · JavaScript/TypeScript · ★15.7k · 2026-12
+- [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) - MacOS video editor built for AI. `GPL-3.0` · Swift/iOS · ★14.8k · 2026-12
+- [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) - Open source voice-to-text dictation app for macOS with on-device AI enhancement. `GPL-3.0` · Swift/iOS · ★13.4k · 2026-12
+- [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Real time face swap and one-click video deepfake with only a single image. `AGPL-3.0` · Python · ★99.3k · 2026-12
+- [zai-org/GLM-ASR](https://github.com/zai-org/GLM-ASR) - GLM-ASR-Nano: A robust, open-source speech recognition model with 1.5B parameters. `Apache-2.0` · Python · ★870 · 2026-03
+- [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) - OpenMontage: turn your AI coding assistant into a full video production studio. `AGPL-3.0` · Python · ★85.4k · 2026-12
+- [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) - Redefining the YouTube Music Experience on Android. `GPL-3.0` · Kotlin/Android/Gradle · ★9.2k · 2026-11
+- [subhra74/xdm](https://github.com/subhra74/xdm) - Fast, reliable download accelerator and video downloader, trusted for 13+ years. `GPL-3.0` · Kotlin/Android/Maven · ★9k · 2026-11
+- [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod) - A podcast manager for Android. `GPL-3.0` · Java/Gradle · ★8.4k · 2026-12
+- [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - VoiceInk is a native macOS application that transcribes what you say to text almost instantly. You can find all the information and download the app from here. `GPL-3.0` · Swift/iOS · ★7.3k · 2026-12
+- [3b1b/manim](https://github.com/3b1b/manim) - Manim: the animation engine behind 3Blue1Brown's math videos. `MIT` · Python · ★? · 2026-09
+- [adventists-ai/sophon-realtime](https://github.com/adventists-ai/sophon-realtime) - An open full-duplex voice model that hears your tone and answers with one. `Apache-2.0` · Non précisé · ★? · 2026-12
+- [alichherawalla/off-grid-mobile-ai](https://github.com/alichherawalla/off-grid-mobile-ai) - Off Grid Mobile AI Local LLMs Stable Diffusion and Voice AI. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [apache/pdfbox](https://github.com/apache/pdfbox) - Build and manipulate PDF documents with this Java library. `Apache-2.0` · Java/Maven · ★? · 2026-12
+- [archisvaze/arcdlp](https://github.com/archisvaze/arcdlp) - The definitive open-source tool for downloading videos and audio on desktop. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [argmaxinc/argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) - On-device speech-to-text, speaker diarization, and text-to-speech in Swift. `MIT` · Swift/iOS · ★? · 2026-10
+- [asdfghj1237890/WebVideo2NAS](https://github.com/asdfghj1237890/WebVideo2NAS) - Capture and download web video streams from your browser with this open-source t... `MIT` · Non précisé · ★? · 2026-12
+- [BasedHardware/omi](https://github.com/BasedHardware/omi) - AI wearables. Put it on, speak, transcribe, automatically. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [blaizzy/mlx-audio](https://github.com/blaizzy/mlx-audio) - TTS, STT, and music generation on Apple Silicon with MLX. `MIT` · Python · ★? · 2026-12
+- [bpatrik/pigallery2](https://github.com/bpatrik/pigallery2) - A read-only, directory-first photo gallery that runs on a Raspberry Pi. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) - Build a local audio transcription tool using Whisper. `MIT` · Python · ★? · 2026-12
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) - An open-source screen recorder that lets AI agents watch videos and see your scr... `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [collabora/whisperlive](https://github.com/collabora/whisperlive) - Real-time Whisper transcription with word timestamps and speaker diarization. `MIT` · Python · ★? · 2026-12
+- [dmtrkovalenko/fframes](https://github.com/dmtrkovalenko/fframes) - Render videos from Rust code with an SVG tree per frame. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [dnhkng/glados](https://github.com/dnhkng/glados) - Building GLaDOS from Portal as a proactive voice assistant with vision and MCP t... `MIT` · Python · ★? · 2026-10
+- [dograh-hq/dograh](https://github.com/dograh-hq/dograh) - You know how every voice agent platform locks you into their cloud? Dograh is th... `BSD-2-Clause` · Non précisé · ★? · 2026-12
+- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - Generate audiobooks from e-books, voice cloning &amp; 1107+ languages. `Apache-2.0` · Python · ★? · 2026-12
+- [finnvoor/yap](https://github.com/finnvoor/yap) - A CLI for on-device speech transcription using Speech.framework on macOS 26. `CC0-1.0` · Swift/iOS · ★? · 2026-11
+- [freddewitt/CorbeauSplat](https://github.com/freddewitt/CorbeauSplat) - Turn your raw video into a viewable 3D Gaussian Splat on macOS. `MIT` · Python · ★? · 2026-10
+- [GetStream/Vision-Agents](https://github.com/GetStream/Vision-Agents) - Turn any video stream into a real-time AI agent pipeline. `Apache-2.0` · Python · ★? · 2026-12
+- [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) - 16 speech-to-text model families on ggml, one C/C++ library. `MIT` · Python · ★? · 2026-12
+- [icloud-photos-downloader/icloud_photos_downloader](https://github.com/icloud-photos-downloader/icloud_photos_downloader) - A command-line tool to download photos from iCloud. `MIT` · Python · ★? · 2026-12
+- [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) - Host your own encrypted group video chats. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [jsvine/pdfplumber](https://github.com/jsvine/pdfplumber) - Python Library for Easily Extracting Precise PDF Text and Tables. `MIT` · Python · ★? · 2026-11
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Give your coding agent a local video editor, then have it check its own output. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [ken107/read-aloud](https://github.com/ken107/read-aloud) - A text-to-speech browser extension that reads webpages out loud. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [KittenML/KittenTTS](https://github.com/KittenML/KittenTTS) - Integrate high-quality TTS model under 25MB. `Apache-2.0` · Python · ★? · 2026-12
+- [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) - High-speed, local speech-to-text with zero latency. `Apache-2.0` · Python · ★? · 2026-11
+- [kristoferlund/ostt](https://github.com/kristoferlund/ostt) - Open Speech-to-Text recording tool with real-time volume metering and transcript... `MIT` · Rust · ★? · 2026-12
+- [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) - Like Google Photos. But open-source. And yours. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [lightningpixel/modly](https://github.com/lightningpixel/modly) - Photo to 3D mesh on your own GPU, fully local. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [lightricks/ltx-2](https://github.com/lightricks/ltx-2) - The open-source engine for next-generation audio-video generative AI. `Apache-2.0` · Python · ★? · 2026-11
+- [m-bain/whisperX](https://github.com/m-bain/whisperX) - WhisperX: 70x realtime transcription with word-level timestamps and speaker diar... `BSD-2-Clause` · Python · ★? · 2026-11
+- [McCloudS/subgen](https://github.com/McCloudS/subgen) - Subgen ties Whisper to Plex/Emby for automatic subtitle generation. `MIT` · Python · ★? · 2026-12
+- [modelscope/FunClip](https://github.com/modelscope/FunClip) - FunClip clips videos by selecting recognized speech segments or speakers. `MIT` · Python · ★? · 2026-12
+- [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) - Fast and accurate automatic speech recognition (ASR) for edge devices. `MIT` · Non précisé · ★? · 2026-11
+- [mozilla/pdf.js](https://github.com/mozilla/pdf.js) - PDF Reader in JavaScript. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [nexu-io/html-video](https://github.com/nexu-io/html-video) - Stop stitching screenshots and hand-timing keyframes — let your agent generate t... `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-11
+- [nexu-io/openmotion](https://github.com/nexu-io/openmotion) - OpenMotion: recreate videos with your own agent, keys, and brand kit. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [NVlabs/LongLive](https://github.com/NVlabs/LongLive) - You know how generating long videos usually grinds to a halt? This repo from NVI... `Apache-2.0` · Non précisé · ★? · 2026-12
+- [oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) - Turn scanned PDFs into editable Markdown or EPUB with Python. `MIT` · Python · ★? · 2026-12
+- [oop7/YTSage](https://github.com/oop7/YTSage) - YTSage: A clean PySide6 GUI for yt-dlp with SponsorBlock and subtitle merging. `MIT` · Python · ★? · 2026-11
+- [openai/openai-agents-js](https://github.com/openai/openai-agents-js) - OpenAI's TypeScript Agents SDK covers text, sandbox, and voice workflows. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [ozemin/lazycut](https://github.com/ozemin/lazycut) - A simple TUI that turns your terminal into a video editing workstation. `MIT` · Go · ★? · 2026-12
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Turn any PDF or image document into structured data for your AI. `Apache-2.0` · Python · ★? · 2026-12
+- [peonping/peon-ping](https://github.com/peonping/peon-ping) - Warcraft voice lines and banners when your AI coding agent needs attention. `MIT` · Non précisé · ★? · 2026-11
+- [plutoprint/plutoprint](https://github.com/plutoprint/plutoprint) - Turn any HTML template into a PDF or image instantly. `MIT` · Python · ★? · 2026-12
+- [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) - Stop paying for TTS services with this on-device Vietnamese voice engine. `Apache-2.0` · Python · ★? · 2026-12
+- [run-llama/liteparse](https://github.com/run-llama/liteparse) - What happens when your PDF parser has no cloud dependencies or LLM overhead? `Apache-2.0` · Rust · ★? · 2026-12
+- [RunanywhereAI/RCLI](https://github.com/RunanywhereAI/RCLI) - Talk to your Mac and query your documents with on-device voice AI. `MIT` · Rust · ★? · 2026-11
+- [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - 1  min voice cloning. `MIT` · Python · ★? · 2026-11
+- [shaongitbd/doory](https://github.com/shaongitbd/doory) - An open-source Canva alternative you can self-host, with video export. `BSD-2-Clause` · Non précisé · ★? · 2026-11
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - A powerful, self-hosted PDF toolkit for every document need. `MIT` · Java/Gradle · ★? · 2026-12
+- [supertone-inc/supertonic](https://github.com/supertone-inc/supertonic) - Lightning-fast, on-device TTS — running natively via ONNX. `MIT` · Non précisé · ★? · 2026-09
+- [TalAter/annyang](https://github.com/TalAter/annyang) - A tiny JavaScript Speech Recognition library that lets your users control your s... `MIT` · JavaScript/TypeScript · ★? · 2026-10
+- [timoncool/videosos](https://github.com/timoncool/videosos) - AI video editor in the browser. `MIT` · Rust · ★? · 2026-12
+- [toyxyz/toyxyz_rgbmocap](https://github.com/toyxyz/toyxyz_rgbmocap) - Video to editable human animation, with AI processing running locally. `MIT` · Python · ★? · 2026-12
+- [VikParuchuri/surya](https://github.com/VikParuchuri/surya) - Surya: 650M OCR model hitting 83.3% on olmOCR-bench at 5 pages/s. `Apache-2.0` · Python · ★? · 2026-12
+- [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models. `Apache-2.0` · Python · ★? · 2026-09
+- [whyboris/video-hub-app](https://github.com/whyboris/video-hub-app) - Angular and Electron app for browsing your local video library. `MIT` · JavaScript/TypeScript · ★? · 2026-09
+- [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) - Auto-Editor cuts the dead space out of your videos automatically. `Unlicense` · Non précisé · ★? · 2026-12
+- [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - 475 prompts for making videos with Claude Opus 5.5, with the original posts. `MIT` · Non précisé · ★? · 2026-10
+- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader. `Unlicense` · Python · ★? · 2026-12
+- [zai-org/GLM-OCR](https://github.com/zai-org/GLM-OCR) - Extract text from images with high accuracy using this open-source model. `Apache-2.0` · Python · ★? · 2026-10
+- [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - Paste one link, get a vertical video with subtitles and cover. `MIT` · Python · ★? · 2026-12
+- [facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) - Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along… `MIT` · Python · ★24k · 2025-03
+- [jellyfin/jellyfin-desktop](https://github.com/jellyfin/jellyfin-desktop) - Jellyfin desktop client built with Qt WebEngine and libmpv. Supports audio passthrough, hardware decoding, and playback of more formats without transcoding. `GPL-2.0` · C/C++ · ★6.1k · 2026-12
+- [cyanfish/naps2](https://github.com/cyanfish/naps2) - NAPS2 is a document scanning application with a focus on simplicity and ease of use. Scan your documents from WIA, TWAIN, SANE, and ESCL scanners, organize t… `GPL-2.0` · C#/.NET · ★4.9k · 2026-11
+- [julyx10/lap](https://github.com/julyx10/lap) - An offline-first photo manager for large local libraries. `GPL-3.0` · JavaScript/TypeScript · ★4.7k · 2026-12
+- [mpdf/mpdf](https://github.com/mpdf/mpdf) - PHP library generating PDF files from UTF-8 encoded HTML. `GPL-2.0` · PHP · ★4.7k · 2026-12
+- [koreader/koreader](https://github.com/koreader/koreader) - An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices. `AGPL-3.0` · Kotlin/Android · ★31.6k · 2026-12
+- [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge) - Free and open source hybrid synthesizer as a virtual instrument (previously released by Vember Audio as Surge). `GPL-3.0` · C/C++ · ★4.2k · 2026-11
+- [jub0t/concat](https://github.com/jub0t/concat) - The truly free, open-source, local-first, cross-platform CapCut replacement. Scriptable through a JSON-RPC API & MCP. `AGPL-3.0` · Non précisé · ★24.5k · 2026-12
+- [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) - Mobile application for Audiobookshelf. `GPL-3.0` · JavaScript/TypeScript · ★2.9k · 2026-11
+- [harry7557558/spirula-studio](https://github.com/harry7557558/spirula-studio) - Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA. `GPL-3.0` · Python · ★2.7k · 2026-12
+- [hradec/ComfyUI-HR-Endless-Sampler](https://github.com/hradec/ComfyUI-HR-Endless-Sampler) - Chunked  video/audio sampling for ComfyUI with latent continuation, frame-accurate shot prompt rewriting, and reduced VRAM usage. `Apache-2.0` · Python · ★146 · 2026-08
+- [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) - Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required. `GPL-3.0` · Kotlin/Android · ★2k · 2026-12
+- [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) - Fermata Media Player is a free, open source audio, video and TV player with a simple and intuitive interface. `GPL-3.0` · Java/Gradle · ★1.6k · 2026-11
+- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) - An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX. `AGPL-3.0` · JavaScript/TypeScript · ★11.5k · 2026-11
+- [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer) - A hybrid music client for Android focused on usability, clean aesthetics, and audiophile-grade sound. `GPL-3.0` · Kotlin/Android/Gradle · ★1.5k · 2026-12
+- [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) - First open-source AirPlay receiver implementation for Android with mirroring, video and audio support. `GPL-3.0` · Kotlin/Android/Gradle · ★1.1k · 2026-10
+- [halcyon-video/halcyon-video](https://github.com/halcyon-video/halcyon-video) - Your Jellyfin or Plex library as a walkable 1990s video rental store, self-hosted. `GPL-3.0` · JavaScript/TypeScript · ★1k · 2026-11
+- [riyasy/FlyPhotos](https://github.com/riyasy/FlyPhotos) - A blazing fast ultra-light photo viewer replacement for Windows. Works similar to Picasa Photo Viewer. `GPL-3.0` · C#/.NET · ★1k · 2026-12
+- [yashwanthkamireddi/skykeep](https://github.com/yashwanthkamireddi/skykeep) - ICloud, set free: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native apps on Windows, Linux and Android. Works offline. Open sourc… `GPL-3.0` · Rust · ★1k · 2026-12
+- [simulot/immich-go](https://github.com/simulot/immich-go) - Immich-Go is an open-source tool designed to streamline uploading large photo collections to your self-hosted Immich server. `AGPL-3.0` · Go · ★7.3k · 2026-10
+- [giantpinkrobots/varia](https://github.com/giantpinkrobots/varia) - Varia: a frontend for aria2 and yt-dlp that handles files, torrents, and video s... `MPL-2.0` · Non précisé · ★? · 2026-12
+- [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) - A tool that converts regular PDFs into searchable PDF/A files. `MPL-2.0` · Python · ★? · 2026-12
+- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf client for Android and iOS. `GPL-3.0` · Dart/Flutter/Flutter · ★880 · 2026-11
+- [rileytestut/Delta](https://github.com/rileytestut/Delta) - Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices. `AGPL-3.0` · Swift/iOS · ★6.3k · 2026-10
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. `GPL-3.0` · Swift/iOS · ★10.4k · 2026-07
+- [xinatian/mroffice](https://github.com/xinatian/mroffice) - The open-source editors of MR Office, the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser, a… `AGPL-3.0` · JavaScript/TypeScript · ★5k · 2026-12
+- [aarush-io/melo](https://github.com/aarush-io/melo) - A minimal Android music player for Spotify, YouTube Music, and local audio. `GPL-3.0` · Kotlin/Android/Gradle · ★575 · 2026-12
+- [pulsejet/memories](https://github.com/pulsejet/memories) - Fast, modern and advanced photo management suite. Runs as a Nextcloud app. `AGPL-3.0` · JavaScript/TypeScript · ★3.9k · 2026-12
+- [yattee/yattee](https://github.com/yattee/yattee) - Privacy oriented video player for iOS, tvOS and macOS. `AGPL-3.0` · Swift/iOS · ★3.9k · 2026-10
+- [GhostenEditor/Ghosten-Player](https://github.com/GhostenEditor/Ghosten-Player) - A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc. `AGPL-3.0` · Dart/Flutter/Flutter · ★3.5k · 2026-09
+- [aculix/bitplay](https://github.com/aculix/bitplay) - Stream video torrents in your web browser with ease. `MIT` · JavaScript/TypeScript · ★? · 2026-08
+- [AIDC-AI/Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video) - Automate your entire short video workflow with one engine. `Apache-2.0` · Python · ★? · 2026-06
+- [commaai/commavq](https://github.com/commaai/commavq) - Losslessly compress 5,000 minutes of driving video tokens for $500. `MIT` · Python · ★? · 2026-08
+- [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - DeepSeek-OCR – Next-Gen Document AI with Context Optical Compression. `MIT` · Python · ★? · 2026-01
+- [dvcoolarun/web2pdf](https://github.com/dvcoolarun/web2pdf) - A CLI that crawls a site and turns every page into a PDF. `MIT` · Non précisé · ★? · 2026-07
+- [freeman-jiang/beatsync](https://github.com/freeman-jiang/beatsync) - Beatsync: millisecond-accurate, multi-device audio playback that you can self-ho... `MIT` · JavaScript/TypeScript · ★? · 2026-06
+- [FunAudioLLM/CosyVoice](https://github.com/FunAudioLLM/CosyVoice) - Multi-lingual large voice generation model, providing inference, training and de... `Apache-2.0` · Python · ★? · 2026-05
+- [HackUnderway/SearchPhone](https://github.com/HackUnderway/SearchPhone) - SearchPhone: OSINT phone number lookup with parallel API searches and PDF report... `MIT` · Python · ★? · 2026-08
+- [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) - The open-source LLM model for creating videos from text prompts. `Apache-2.0` · Python · ★? · 2026-04
+- [kaifcodec/ytconverter](https://github.com/kaifcodec/ytconverter) - Download and convert YouTube videos directly from your terminal. `MIT` · Python · ★? · 2026-04
+- [kha-white/manga-ocr](https://github.com/kha-white/manga-ocr) - Optical character recognition for  Japanese manga. `Apache-2.0` · Python · ★? · 2026-07
+- [KuekHaoYang/KVideo](https://github.com/KuekHaoYang/KVideo) - Turn any video collection into a personalized streaming service instantly. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-08
+- [naptha/tesseract.js](https://github.com/naptha/tesseract.js) - Tesseract.js brings OCR to the browser and Node.js via WebAssembly. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-05
+- [Nasogaa/immich-drop](https://github.com/Nasogaa/immich-drop) - Open-Source, Zero-login uploader to send photos and videos into your Immich serv... `MIT` · Python · ★? · 2026-02
+- [open-mmlab/Amphion](https://github.com/open-mmlab/Amphion) - Amphion: an open-source toolkit for audio, music, and speech generation. `MIT` · Non précisé · ★? · 2026-03
+- [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) - A Curated Gallery of Microscopic Nano Banana Photography. `Apache-2.0` · Non précisé · ★? · 2026-09
+- [qwenlm/qwen-image](https://github.com/qwenlm/qwen-image) - A 20B MMDiT image model built for complex text rendering. `Apache-2.0` · Non précisé · ★? · 2026-02
+- [qxresearch/qxresearch-event-1](https://github.com/qxresearch/qxresearch-event-1) - 50+ Python apps in 10 lines each, with video walkthroughs. `MIT` · Python · ★? · 2026-07
+- [rednote-hilab/dots.ocr](https://github.com/rednote-hilab/dots.ocr) - Extract structured data from diverse document types and languages. `MIT` · Python · ★? · 2026-03
+- [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - RVC gets real-time voice conversion down to 90ms with ASIO. `MIT` · Non précisé · ★? · 2026-08
+- [scaleflex/filerobot-image-editor](https://github.com/scaleflex/filerobot-image-editor) - Filerobot Image Editor: drop-in image editing with resize, crop, filters, and an... `MIT` · JavaScript/TypeScript · ★? · 2026-06
+- [sherlockchou86/VideoPipe](https://github.com/sherlockchou86/VideoPipe) - VideoPipe: an open-source C++ pipeline for video analysis that’s easier than Dee... `Apache-2.0` · C/C++ · ★? · 2026-02
+- [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) - An Open Source Python alternative to NotebookLM's podcast feature. `Apache-2.0` · Python · ★? · 2026-05
+- [tiajinsha/JKVideo](https://github.com/tiajinsha/JKVideo) - A minimalist React Native client for Bilibili with DASH and danmaku. `MIT` · JavaScript/TypeScript · ★? · 2026-05
+- [x007xyz/flycut-caption](https://github.com/x007xyz/flycut-caption) - A complete video subtitle editing React component with AI-powered speech recogni... `MIT` · JavaScript/TypeScript · ★? · 2026-07
+- [ysharma3501/LuxTTS](https://github.com/ysharma3501/LuxTTS) - Clone any voice in seconds with this open-source TTS engine. `Apache-2.0` · Python · ★? · 2026-06
+- [Zeyi-Lin/HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) - HivisionIDPhoto: an open-source tool for making ID photos with AI. `Apache-2.0` · Python · ★? · 2026-07
+- [umlx5h/LLPlayer](https://github.com/umlx5h/LLPlayer) - The media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation, and more! `GPL-3.0` · C#/.NET · ★4.8k · 2026-07
+- [NomaDamas/CozyClay](https://github.com/NomaDamas/CozyClay) - Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. `AGPL-3.0` · JavaScript/TypeScript · ★1.9k · 2026-12
+- [k4yt3x/video2x](https://github.com/k4yt3x/video2x) - A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018. `AGPL-3.0` · C/C++ · ★23k · 2026-03
+- [raysan5/raylib](https://github.com/raysan5/raylib) - A simple and easy-to-use library to enjoy videogames programming. `NOASSERTION` · C/C++ · ★35.9k · 2026-12
+- [breslee1707/vi-translate](https://github.com/breslee1707/vi-translate) - PDF Translate: translate whole PDFs into 36 languages and keep the layout, tables and formulas intact. `AGPL-3.0` · Python · ★764 · 2026-10
+- [Renakoni/VoiceBag](https://github.com/Renakoni/VoiceBag) - Voicebox brings multiple open-source speech models to Android in one offline app, combining voice cloning, delivery controls, streaming playback, and a local… `AGPL-3.0` · Kotlin/Android · ★574 · 2026-12
+- [Renakoni/Voicebox](https://github.com/Renakoni/Voicebox) - Voicebox brings multiple open-source speech models to Android in one offline app, combining voice cloning, delivery controls, streaming playback, and a local… `AGPL-3.0` · Kotlin/Android · ★574 · 2026-12
+- [aandrew-me/ytDownloader](https://github.com/aandrew-me/ytDownloader) - Open-source, desktop app for downloading Videos and Audios from hundreds of site... `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [aizhimou/pigeon-pod](https://github.com/aizhimou/pigeon-pod) - Turns YouTube Playlists into well organized Audiobooks. `GPL-3.0` · Non précisé · ★? · 2026-10
+- [cgsecurity/testdisk](https://github.com/cgsecurity/testdisk) - Recover deleted files and photos from any disk. `GPL-2.0` · Non précisé · ★? · 2026-11
+- [comfyanonymous/comfyui](https://github.com/comfyanonymous/comfyui) - A node graph for building AI image, video, and 3D workflows. `GPL-3.0` · Python · ★? · 2026-12
+- [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) - An open-source tool that converts videos to work on phones, computers, and TVs. `GPL-2.0` · Non précisé · ★? · 2026-12
+- [IgnisDa/ryot](https://github.com/IgnisDa/ryot) - A self-hosted tracker for your books, movies, and video games. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans) - Open source video translation with voice cloning and multi-role AI dubbing. `GPL-3.0` · Python · ★? · 2026-12
+- [KDE/kdenlive](https://github.com/KDE/kdenlive) - Edit professional videos without subscriptions using this open-source tool. `GPL-3.0` · C/C++ · ★? · 2026-12
+- [likely7/veyra-nrvideo](https://github.com/likely7/veyra-nrvideo) - Real-time GPU video enhancement for capture cards and game streaming on Windows. `GPL-3.0` · C/C++ · ★? · 2026-12
+- [moona3k/macparakeet](https://github.com/moona3k/macparakeet) - Free local-first dictation, transcription, and meeting recording for Apple Silic... `GPL-3.0` · Swift/iOS · ★? · 2026-12
+- [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) - Automate subtitle downloads for your Sonarr and Radarr libraries. `GPL-3.0` · Python · ★? · 2026-10
+- [SteveTheKiller/KillerPDF](https://github.com/SteveTheKiller/KillerPDF) - The open source alternative to paid PDF editors for Windows users. `GPL-3.0` · Non précisé · ★? · 2026-11
+- [tubearchivist/tubearchivist](https://github.com/tubearchivist/tubearchivist) - Your Open-source self hosted YouTube media server. `GPL-3.0` · Non précisé · ★? · 2026-11
+- [tucktuckg00se/INTERSECT](https://github.com/tucktuckg00se/INTERSECT) - Turn any audio sample into a time-stretched intersecting instrument instantly. `GPL-3.0` · C/C++ · ★? · 2026-11
+- [yutto-dev/yutto](https://github.com/yutto-dev/yutto) - Yutto: a CLI Bilibili video downloader with stream selection and ASS danmaku. `GPL-3.0` · Python · ★? · 2026-12
+- [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers. `sans licence` · Rust · ★43k · 2026-12
+- [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif) - ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video. `NOASSERTION` · C#/.NET · ★28k · 2026-07
+- [amanvirparhar/chaplin](https://github.com/amanvirparhar/chaplin) - A real-time silent speech recognition tool. `MIT` · Python · ★? · 2025-11
+- [dimsemenov/PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) - A minimalist JavaScript library for mobile-first responsive image galleries. `MIT` · JavaScript/TypeScript · ★? · 2025-12
+- [doubiiu/tooncrafter](https://github.com/doubiiu/tooncrafter) - Cartoon interpolation between two frames using image-to-video diffusion priors. `Apache-2.0` · Python · ★? · 2025-03
+- [gavrielc/Nano-PDF](https://github.com/gavrielc/Nano-PDF) - Edit PDF files with Nano Banana. `MIT` · Python · ★? · 2025-12
+- [HumanAIGC/AnimateAnyone](https://github.com/HumanAIGC/AnimateAnyone) - Consistent and Controllable Image-to-Video Synthesis for Character Animation. `Apache-2.0` · Non précisé · ★? · 2025-09
+- [makalin/KeyForge3D](https://github.com/makalin/KeyForge3D) - Turn a photo of any key into a 3D-printable key. `MIT` · Non précisé · ★? · 2025-04
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by… `CC-BY-NC` · JavaScript/TypeScript · ★25.2k · 2026-11
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: The PDF workbench; an open-source, clean-room reimplementation of Adobe Acrobat, rebuilt in pure Rust. `sans licence` · Rust · ★22.5k · 2026-12
+- [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust. `sans licence` · Rust · ★19.5k · 2026-12
+- [Pika-Labs/Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex) - Pika H3 Flex: video and audio generation inference. `NOASSERTION` · Python · ★1.2k · 2026-11
+- [storytold/lightcraft](https://github.com/storytold/lightcraft) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust. `sans licence` · Rust · ★16.7k · 2026-12
+- [alam00000/bentopdf](https://github.com/alam00000/bentopdf) - A Privacy First PDF Toolkit. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [debpalash/OmniVoice-Studio](https://github.com/debpalash/OmniVoice-Studio) - Local voice cloning in 646 languages. `AGPL-3.0` · Python · ★? · 2026-12
+- [EgalitarianMonkey/hometube](https://github.com/EgalitarianMonkey/hometube) - The open-source downloader that prepares videos for your home media server. `AGPL-3.0` · Python · ★? · 2026-12
+- [ente-io/ente](https://github.com/ente-io/ente) - 🔒 End-to-end, modern, encrypted cloud for photos, videos and 2FA secrets. `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [fxsound2/fxsound-app](https://github.com/fxsound2/fxsound-app) - FxSound: open-source digital audio processing for Windows with a clean passthrou... `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe) - Minimal Personal Cloud Photo Album Platform. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [immich-app/immich](https://github.com/immich-app/immich) - The ultimate self-hosted alternative to Google Photos. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [murtaza-nasir/speakr](https://github.com/murtaza-nasir/speakr) - Personal, self-hosted web application designed for transcribing your audio recor... `AGPL-3.0` · Python · ★? · 2026-12
+- [snapotter-hq/snapotter](https://github.com/snapotter-hq/snapotter) - Self-hosted 200+ file tools: images, video, audio, PDFs, no cloud. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [team-spotube/spotube](https://github.com/team-spotube/spotube) - Open-source music streaming with plugins for metadata and audio sources. `AGPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-12
+- [koharu-rs/koharu](https://github.com/koharu-rs/koharu) - Koharu introduces a local-first workflow for manga translation, utilizing the power of ML to automate the process. It combines the capabilities of object det… `sans licence` · Rust · ★6.9k · 2026-12
+- [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot) - Turn any Reddit thread into a video with a single command. `GPL-3.0` · Python · ★? · 2026-03
+- [torvalds/AudioNoise](https://github.com/torvalds/AudioNoise) - The definitive open-source engine for managing your proxy configurations. `GPL-2.0` · Non précisé · ★? · 2026-05
+- [snakers4/silero-models](https://github.com/snakers4/silero-models) - Silero Models: pre-trained text-to-speech models made embarrassingly simple. `CC-BY-NC` · Python · ★6.2k · 2026-10
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macO… `FSL-1.1` · JavaScript/TypeScript · ★5.7k · 2026-12
+- [SegFault42/HeliosGen](https://github.com/SegFault42/HeliosGen) - HeliosGen is a free & open source visual AI workflow builder for image and video generation. `sans licence` · JavaScript/TypeScript/Next.js · ★3.5k · 2026-09
+- [video-db/call.md](https://github.com/video-db/call.md) - Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence, before, during, and after calls. `sans licence` · JavaScript/TypeScript · ★2.7k · 2026-12
+- [tphakala/birdnet-go](https://github.com/tphakala/birdnet-go) - Self-hosted, 24/7, local AI inference. BirdNET-Go ingests soundcard input or network audio streams, runs multi-model classification, and presents detections… `CC-BY-NC` · Go · ★2.5k · 2026-12
+- [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) - Open a video. Subtitles follow. Windows player with live dual-language subtitles. `sans licence` · C#/.NET · ★1.7k · 2026-11
+- [Chethan616/Artefact](https://github.com/Chethan616/Artefact) - Open-source Android PDF and document toolkit with PDF tools, Office viewing, XLSX editing, scanning, and image editing. Built with Kotlin and Jetpack Compose. `sans licence` · Rust · ★930 · 2026-12
+- [2noise/ChatTTS](https://github.com/2noise/ChatTTS) - A minimalist Python library for generating realistic dialogue audio. `AGPL-3.0` · Python · ★? · 2026-04
+- [itsjunetime/tdf](https://github.com/itsjunetime/tdf) - A performant terminal PDF viewer with asynchronous rendering and search. `AGPL-3.0` · Rust · ★? · 2026-08
+- [Rishabh-Bajpai/Chanakya-Local-Friend](https://github.com/Rishabh-Bajpai/Chanakya-Local-Friend) - The open-source voice assistant that keeps your data on your machine. `AGPL-3.0` · Python · ★? · 2026-05
+- [cporter202/video-scraping-apis](https://github.com/cporter202/video-scraping-apis) - A collection of video scraping APIs that actually work in 2026. `sans licence` · JavaScript/TypeScript · ★812 · 2026-10
+- [yyfz/Pi4](https://github.com/yyfz/Pi4) - From pixels to a scene in motion. Pi4 brings geometric reconstruction and motion estimation into a single model. It accepts single images, unordered image co… `CC-BY-NC` · Python · ★576 · 2026-11
+- [ashayas/icloud-s3](https://github.com/ashayas/icloud-s3) - An S3-compatible object store backed by iCloud Shared Photo Albums. Quota policy: Apple's Shared Album loophole. `sans licence` · Rust · ★503 · 2026-10
+- [AaronFeng753/Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) - Upscale anime, art, and video with stunning clarity-no code, just clicks. `NOASSERTION` · Non précisé · ★? · 2026-12
+- [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) - Turn text into studio-quality speech with this open-source transformer model. `NOASSERTION` · Python · ★? · 2026-10
+- [koush/scrypted](https://github.com/koush/scrypted) - Build a high performance video automation platform. `NOASSERTION` · Non précisé · ★? · 2026-12
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) - A high-quality tool for convert PDF to Markdown and JSON. `NOASSERTION` · Python · ★? · 2026-12
+- [lza6/video-to-txt](https://github.com/lza6/video-to-txt) - Turn any video into an AI-powered summary and transcript instantly. `GPL-3.0` · Python · ★? · 2025-11
+- [emarsden/dash-mpd-cli](https://github.com/emarsden/dash-mpd-cli) - Download DASH streams from the command line, subtitles included. `sans licence` · Rust · ★? · 2026-11
+- [IgorShadurin/app.yumcut.com](https://github.com/IgorShadurin/app.yumcut.com) - Turn a text prompt into a ready vertical video automatically. `PolyForm` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+- [LYL1015/JarvisArt](https://github.com/LYL1015/JarvisArt) - JarvisArt: Liberating Human Artistic Creativity via an Intelligent Photo Retouch... `NOASSERTION` · Non précisé · ★? · 2026-04
+- [neuphonic/neutts](https://github.com/neuphonic/neutts) - NeuTTS: open-source TTS with instant voice cloning, running locally on-device. `NOASSERTION` · Python · ★? · 2026-07
+- [neuphonic/neutts-air](https://github.com/neuphonic/neutts-air) - Open-source on-device TTS model. `NOASSERTION` · Python · ★? · 2026-07
+- [yauhenkavalchuk/interview-questions](https://github.com/yauhenkavalchuk/interview-questions) - Hundreds of front-end interview questions with video answers, sorted by level. `sans licence` · Non précisé · ★? · 2026-11
+- [jaywcjlove/textsoundsaver](https://github.com/jaywcjlove/textsoundsaver) - TextSound Saver turns text into realistic speech you can export. `sans licence` · Non précisé · ★? · 2026-04
+- [jianchang512/ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) - ChatTTS-ui brings the text-to-speech model to a local web interface with API. `CC-BY-NC` · Python · ★? · 2026-06
+- [remorses/tuitube](https://github.com/remorses/tuitube) - Download videos directly from your terminal with a TUI. `sans licence` · JavaScript/TypeScript · ★? · 2026-01
+- [Saik0s/Whisperboard](https://github.com/Saik0s/Whisperboard) - WhisperBoard brings offline Whisper transcription to iOS with one-tap recording. `GPL-3.0` · Swift/iOS · ★? · 2024-09
+- [stability-ai/generative-models](https://github.com/stability-ai/generative-models) - SV4D 2.0 turns a 12-frame video into 48 novel-view frames with autoregressive 4D... `sans licence` · Python · ★? · 2025-12
+- [mshumer/sora-extend](https://github.com/mshumer/sora-extend) - Generate long Sora 2 videos that exceed OpenAI's native 12-second limit. `sans licence` · Non précisé · ★? · 2025-10
+- [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) - Retro video game emulation for macOS. `sans licence` · Swift/iOS · ★? · 2025-10
+- [skorotkiewicz/youtube-smart-speed](https://github.com/skorotkiewicz/youtube-smart-speed) - Automatically skip silence in YouTube videos with local AI. `sans licence` · Non précisé · ★? · 2025-09
+- [AICPS/Mic-E-Mouse](https://github.com/AICPS/Mic-E-Mouse) - Your computer mouse can be used to record your voice. `sans licence` · Non précisé · ★? · 2024-11
+- [ruvnet/ruview](https://github.com/ruvnet/ruview) - Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movement, and monitor rooms — through… `MIT` · Rust · ★106k · 2026-12
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. `MIT` · JavaScript/TypeScript · ★68k · 2026-12
+- [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) - The fun, functional and stateful way to build terminal apps. A Go framework based on The Elm Architecture. Bubble Tea is well-suited for simple and complex t… `MIT` · Go · ★46k · 2026-12
+- [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) - Vane is a privacy-focused AI answering engine that runs entirely on your own hardware. It combines knowledge from the vast internet with support for local LL… `MIT` · JavaScript/TypeScript/Next.js · ★38.4k · 2026-12
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional W… `MIT` · Non précisé · ★30.4k · 2026-10
+- [ossrs/srs](https://github.com/ossrs/srs) - SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec… `MIT` · C/C++ · ★29.5k · 2026-12
+- [koel/koel](https://github.com/koel/koel) - Koel (also stylized as koel, with a lowercase k) is a free, open-source music streaming solution that turns your personal collection into a sleek, web-based… `MIT` · PHP/Laravel · ★17.4k · 2026-12
+- [google/perfetto](https://github.com/google/perfetto) - Perfetto is an open-source suite of tools for recording, visualizing and analyzing traces: timelines of what software and the system under it were doing. `Apache-2.0` · C/C++ · ★6.9k · 2026-12
+- [gotson/komga](https://github.com/gotson/komga) - Komga is a media server for your comics, mangas, BDs, magazines and eBooks. `MIT` · Kotlin/Android/Gradle · ★6.9k · 2026-12
+- [JetBrains/koog](https://github.com/JetBrains/koog) - Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms, from backend services… `Apache-2.0` · Kotlin/Android/Gradle · ★4.7k · 2026-12
+- [tranxuanthang/lrcget](https://github.com/tranxuanthang/lrcget) - Utility for mass-downloading LRC synced lyrics for your offline music library. `MIT` · JavaScript/TypeScript · ★3.4k · 2026-11
+- [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) - Local AI song generator with an editable score , YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python,… `MIT` · Rust · ★2.8k · 2026-12
+- [sozercan/kaset](https://github.com/sozercan/kaset) - The missing YouTube and YouTube Music macOS app. `MIT` · Swift/iOS · ★2.7k · 2026-11
+- [OpenIPC/firmware](https://github.com/OpenIPC/firmware) - OpenIPC is a rapidly developing open source alternative firmware for popular IP cameras from an open community. `MIT` · C/C++ · ★2.4k · 2026-12
+- [themactep/thingino-firmware](https://github.com/themactep/thingino-firmware) - Thingino is an open-source firmware for Ingenic SoC IP cameras. `MIT` · Shell · ★2.4k · 2026-12
+- [LargeModGames/spotatui](https://github.com/LargeModGames/spotatui) - Spotatui is a music player for the terminal, with a desktop app in preview. Spotify is optional: it is one of seven sources. `MIT` · Rust · ★1.9k · 2026-12
+- [Th0rgal/satmux](https://github.com/Th0rgal/satmux) - TCP multiplexer and 1-RTT HTTP/TLS relay for geostationary (GEO) inflight Wi-Fi (Inmarsat GX, Viasat, Panasonic, SITA). Pure Python 3 stdlib, zero external d… `MIT` · Python · ★1.4k · 2026-11
+- [MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck) - A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more. `Apache-2.0` · C#/.NET · ★1.2k · 2026-11
+- [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) - We present ACE-Step v1.5, a highly efficient open-source music foundation model that brings commercial-grade generation to consumer hardware. On commonly use… `MIT` · Python · ★15.5k · 2026-08
+- [higurashi-ai/Haru](https://github.com/higurashi-ai/Haru) - Haru is a low-latency and multilingual full-duplex spoken dialogue model: it listens and speaks at the same time, the way people do on a phone call. `Apache-2.0` · Python · ★1k · 2026-12
+- [bjzhou/photoncamera](https://github.com/bjzhou/photoncamera) - Open-source Android camera application focused on static photography. `Apache-2.0` · Kotlin/Android/Gradle · ★745 · 2026-12
+- [Sunghwan0112/spritecast](https://github.com/Sunghwan0112/spritecast) - Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on you… `MIT` · Python · ★625 · 2026-12
+- [obsproject/obs-studio](https://github.com/obsproject/obs-studio) - OBS Studio - Free and open source software for live streaming and screen recording. `GPL-2.0` · C/C++ · ★80.5k · 2026-12
+- [maxrave-dev/SimpMusic](https://github.com/maxrave-dev/SimpMusic) - A FOSS YouTube Music client for Android and Desktop with many features from Spotify, SponsorBlock, ReturnYouTubeDislike using Compose Multiplatform to develop. `GPL-3.0` · Kotlin/Android/Gradle · ★14.2k · 2026-12
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) - VoiceStudio: a fully local, open-source ElevenLabs alternative. `AGPL-3.0` · Python · ★122.5k · 2026-12
+- [TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.notch) - Say hello to Boring Notch, the coolest way to make your MacBook’s notch the star of the show! Say goodbye to boring status bars: with Boring Notch, your notc… `GPL-3.0` · Swift/iOS · ★11.5k · 2026-10
+- [kushagrasinghx/bitchord](https://github.com/kushagrasinghx/bitchord) - BitChord is the prettiest YouTube Music client I've seen on Android. `GPL-3.0` · Kotlin/Android/Gradle · ★7.9k · 2026-11
+- [adefossez/demucs](https://github.com/adefossez/demucs) - Demucs v4 brings Hybrid Transformer separation to music source splits. `MIT` · Python · ★? · 2026-10
+- [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) - Automate complex workflows on Kubernetes. `Apache-2.0` · Go · ★? · 2026-12
+- [beetbox/beets](https://github.com/beetbox/beets) - Music library manager and MusicBrainz tagger. `MIT` · Python · ★? · 2026-12
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras. `MIT` · Python · ★? · 2026-12
+- [casey/just](https://github.com/casey/just) - Just: a command runner that saves you from make's complexity and idiosyncrasies. `CC0-1.0` · Rust · ★? · 2026-11
+- [chrisbenincasa/tunarr](https://github.com/chrisbenincasa/tunarr) - Create a classic TV experience using your own media - IPTV backed by Plex/Jellyf... `Zlib` · JavaScript/TypeScript · ★? · 2026-12
+- [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex) - Agent harness for complex codebases: project memory and verified completion in C... `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [dialmasterorg/youtarr](https://github.com/dialmasterorg/youtarr) - Self-hosted YouTube downloader with Plex, Jellyfin, and Emby sync. `ISC` · JavaScript/TypeScript · ★? · 2026-11
+- [directvt/vtm](https://github.com/directvt/vtm) - Vtm: a virtual terminal multiplexer that runs as a single binary on any OS. `MIT` · C/C++ · ★? · 2026-11
+- [hyperdxio/hyperdx](https://github.com/hyperdxio/hyperdx) - HyperDX: search logs and traces across ClickHouse without a complex query langua... `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [involvex/youtube-music-cli](https://github.com/involvex/youtube-music-cli) - Access the entire YouTube Music library from a minimalist terminal interface. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [ItzCrazyKns/Perplexica](https://github.com/ItzCrazyKns/Perplexica) - Vane: A privacy-focused AI answer engine that runs entirely on your own hardware. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-12
+- [jellify-music/app](https://github.com/jellify-music/app) - A React Native music player for your Jellyfin server, with CarPlay support. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [loresoft/Blazilla](https://github.com/loresoft/Blazilla) - Stop managing complex validation state in Blazor use this integrated library. `MIT` · Non précisé · ★? · 2026-11
+- [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) - An Electron and Vue music player with API and sync server support. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-11
+- [mintplex-labs/anything-llm](https://github.com/mintplex-labs/anything-llm) - Chat with your docs, run AI agents, no frustrating setup required. `MIT` · JavaScript/TypeScript · ★? · 2026-11
+- [Nezreka/SoulSync](https://github.com/Nezreka/SoulSync) - Automate your music discovery and playlist management. `MIT` · Python · ★? · 2026-12
+- [Nike-Inc/koheesio](https://github.com/Nike-Inc/koheesio) - Koheesio: Build complex data pipelines from simple, reusable components. `Apache-2.0` · Python · ★? · 2026-10
+- [perplexityai/bumblebee](https://github.com/perplexityai/bumblebee) - When an advisory names a package, how do you know which developer machines have ... `Apache-2.0` · Go · ★? · 2026-12
+- [suzuran0y/cctv-smartphone-ai-monitoring](https://github.com/suzuran0y/cctv-smartphone-ai-monitoring) - Turn an old Android phone into a LAN camera node. `MIT` · Python · ★? · 2026-11
+- [tencentmusic/supersonic](https://github.com/tencentmusic/supersonic) - SuperSonic is the next-generation AI+BI platform that unifies Chat BI and Headle... `Apache-2.0` · Java/Maven · ★? · 2026-11
+- [terryyin/lizard](https://github.com/terryyin/lizard) - Measure code complexity with ease. `MIT` · Python · ★? · 2026-12
+- [th-ch/youtube-music](https://github.com/th-ch/youtube-music) - An open-source YouTube Music client that’s lightweight, ad-free, and fully custo... `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [wez/wezterm](https://github.com/wez/wezterm) - WezTerm: a GPU-accelerated cross-platform terminal emulator and multiplexer writ... `MIT` · Rust · ★? · 2026-12
+- [wizarrrr/wizarr](https://github.com/wizarrrr/wizarr) - Wizarr – automatic user invitations for Plex, Jellyfin, Emby, and more. `MIT` · Python · ★? · 2026-12
+- [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) - Jellyfin for Android TV is a Jellyfin client for Android TV, Nvidia Shield, and Amazon Fire TV devices. `GPL-2.0` · Kotlin/Android/Gradle · ★4.8k · 2026-12
+- [OxygenCobalt/Auxio](https://github.com/OxygenCobalt/Auxio) - A simple, rational music player for android. `GPL-3.0` · Kotlin/Android/Gradle · ★4.6k · 2026-11
+- [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) - The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to YouTube Morphe, YT Music Morphe, and essential open-source tools with… `GPL-3.0` · Kotlin/Android/Gradle · ★4.6k · 2026-12
+- [gokadzev/Musify](https://github.com/gokadzev/Musify) - Unlock the full potential of music: Stream effortlessly with one app! `GPL-3.0` · Dart/Flutter/Flutter · ★4.5k · 2026-12
+- [edde746/plezy](https://github.com/edde746/plezy) - A modern client for Plex, Jellyfin, and Emby on desktop, mobile, and TV. Built with Flutter for native performance and a clean interface. `GPL-3.0` · Dart/Flutter/Flutter · ★4.4k · 2026-11
+- [vivizzz007/vivi-music](https://github.com/vivizzz007/vivi-music) - Vivi-Music is an expressive Material 3–based YouTube Music client for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★4.3k · 2026-11
+- [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) - A modern sleek music player. `GPL-3.0` · Kotlin/Android/Gradle · ★3.7k · 2026-12
+- [damontecres/Wholphin](https://github.com/damontecres/Wholphin) - An OSS Android TV client for Jellyfin. `GPL-2.0` · Kotlin/Android/Gradle · ★3.4k · 2026-12
+- [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) - An YouTube Music Client. `GPL-3.0` · Kotlin/Android/Gradle · ★3k · 2026-12
+- [PimpinPumpkin/Vela](https://github.com/PimpinPumpkin/Vela) - Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones… `GPL-3.0` · Kotlin/Android/Gradle · ★2.9k · 2026-12
+- [DonutWare/Fladder](https://github.com/DonutWare/Fladder) - A cross-platform Jellyfin Frontend built on top of Flutter. `GPL-3.0` · Dart/Flutter/Flutter · ★2.8k · 2026-12
+- [SimoHypers/limusic](https://github.com/SimoHypers/limusic) - Feature rich, native desktop, YouTube Music client. `GPL-3.0` · Rust · ★2.3k · 2026-12
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - Rune is a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming. `GPL-3.0` · Go · ★1.9k · 2026-12
+- [missuo/kumone](https://github.com/missuo/kumone) - 雲の音 , Native macOS NetEase Cloud Music client built with SwiftUI. `GPL-3.0` · Swift/iOS · ★1.5k · 2026-11
+- [GLinnik21/plx-native](https://github.com/GLinnik21/plx-native) - Fast, unofficial Plex client for LG webOS TVs , native 60 fps UI, 4K HEVC/Dolby Vision, no Chromium or WebView. `GPL-3.0` · Non précisé · ★1.3k · 2026-12
+- [Moonfin-Client/Moonfin-Core](https://github.com/Moonfin-Client/Moonfin-Core) - A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows. `GPL-3.0` · Dart/Flutter/Flutter · ★1.2k · 2026-12
+- [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) - FFmpeg: the command line toolbox for manipulating, converting and streaming mult... `LGPL-2.1` · Non précisé · ★? · 2026-12
+- [goudvuur/sonshell](https://github.com/goudvuur/sonshell) - SSH into your Sony camera. `Apache-2.0` · C/C++ · ★? · 2026-04
+- [meshsplatting/mesh-splatting](https://github.com/meshsplatting/mesh-splatting) - Turn a single photograph into a full 3D Gaussian splatting model. `Apache-2.0` · Python · ★? · 2026-06
+- [microsoft/fara](https://github.com/microsoft/fara) - Execute complex computer tasks using natural language instructions. `MIT` · Python · ★? · 2026-07
+- [musicinformationretrieval/musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) - Learn music information retrieval through runnable Jupyter notebooks. `MIT` · Python · ★? · 2026-05
+- [SmooSenseAI/smoosense](https://github.com/SmooSenseAI/smoosense) - Stop using static charts for complex data use this visual explorer. `Apache-2.0` · Non précisé · ★? · 2026-05
+- [valdanylchuk/breezybox](https://github.com/valdanylchuk/breezybox) - Stop using complex IDEs for simple ESP32 command line tasks. `MIT` · Non précisé · ★? · 2026-07
+- [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) - One self-hosted app for your shows, movies and music. `AGPL-3.0` · Go · ★3.2k · 2026-12
+- [andreavolpato/spektrafilm](https://github.com/andreavolpato/spektrafilm) - Spectral simulation of analog photography processes. `GPL-3.0` · Python · ★2.5k · 2026-06
+- [NirDiamant/GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents) - 50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems. `NOASSERTION` · Python · ★25.2k · 2026-11
+- [5rahim/seanime](https://github.com/5rahim/seanime) - Stop paying for anime streaming services with this media server. `GPL-3.0` · Go · ★? · 2026-11
+- [Andbal23/dynamic-music-pill](https://github.com/Andbal23/dynamic-music-pill) - Turn your GNOME Dash into a live waveform visualizer for music. `GPL-3.0` · Non précisé · ★? · 2026-11
+- [diolinux/photogimp](https://github.com/diolinux/photogimp) - PhotoGIMP patches GIMP's config to match Photoshop's layout and shortcuts. `GPL-3.0` · Non précisé · ★? · 2026-10
+- [flex36ty/elefin](https://github.com/flex36ty/elefin) - Integrate your Jellyfin server seamlessly with your Android TV setup. `GPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-11
+- [jeffvli/feishin](https://github.com/jeffvli/feishin) - Deploy a modern self-hosted music player for your personal library. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) - Run your own Netflix. `GPL-2.0` · Non précisé · ★? · 2026-12
+- [luigi311/jellyplex-watched](https://github.com/luigi311/jellyplex-watched) - Sync watched history between Jellyfin, Plex, and Emby locally. `GPL-3.0` · Python · ★? · 2026-12
+- [mostafaalagamy/Metrolist](https://github.com/mostafaalagamy/Metrolist) - YouTube Music client for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-12
+- [outertune/outertune](https://github.com/outertune/outertune) - A Material 3 YouTube Music client and local player, no longer maintained. `GPL-3.0` · Kotlin/Android/Gradle · ★? · 2026-10
+- [ravachol/kew](https://github.com/ravachol/kew) - Kew: a terminal music player with gapless playback and auto-generated playlists. `GPL-2.0` · Non précisé · ★? · 2026-11
+- [rzru/nightingale](https://github.com/rzru/nightingale) - Nightingale: AI Karaoke from Your Own Music Library. `GPL-3.0` · Rust · ★? · 2026-12
+- [streamlabs/desktop](https://github.com/streamlabs/desktop) - Live streaming software built on Electron and OBS, with async IPC and a worker w... `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [zarzet/SpotiFLAC-Mobile](https://github.com/zarzet/SpotiFLAC-Mobile) - Download Spotify tracks in FLAC from multiple music services. `GPL-3.0` · Dart/Flutter/Flutter · ★? · 2026-12
+- [FinanceFlash/unvibecode](https://github.com/FinanceFlash/unvibecode) - Reverse engineer a complex codebase into business workflows, connected code, edge cases, and evidence-backed risks. `NOASSERTION` · Python · ★1.9k · 2026-11
+- [BIT-DataLab/Edit-Banana](https://github.com/BIT-DataLab/Edit-Banana) - Convert complex statistical formats into editable data with one command. `AGPL-3.0` · Python · ★? · 2026-11
+- [connorgallopo/tracearr](https://github.com/connorgallopo/tracearr) - One dashboard for Plex, Jellyfin, and Emby streams. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [temidaradev/rusic](https://github.com/temidaradev/rusic) - Control your personal music collection and Jellyfin server seamlessly. `EUPL-1.2` · Rust · ★? · 2026-12
+- [dayanch96/YTMusicUltimate](https://github.com/dayanch96/YTMusicUltimate) - Enhance YouTube Music on iOS with custom tweaks. `GPL-3.0` · Swift/iOS · ★? · 2026-08
+- [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2) - LingBot-Map 2.0 predicts camera poses and dense geometry from incoming RGB sequences. `CC-BY-NC` · Python · ★673 · 2026-12
+- [Nutlope/restorePhotos](https://github.com/Nutlope/restorePhotos) - Restore your old memories for free. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2024-06
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - A 125B model on a 12 GB GPU, running locally. `NOASSERTION` · JavaScript/TypeScript · ★? · 2026-12
+- [techchipnet/CamPhish](https://github.com/techchipnet/CamPhish) - Grab cam shots &amp; GPS location from target's phone front camera or PC webcam ... `GPL-3.0` · Non précisé · ★? · 2025-04
+- [akudamatata/Solara](https://github.com/akudamatata/Solara) - The open-source music player that uses free APIs for unlimited streaming. `sans licence` · Non précisé · ★? · 2026-11
+- [anandprtp/Antra](https://github.com/anandprtp/Antra) - Antra turns Spotify, Apple Music, and more links into a tagged local FLAC librar... `Elastic-2.0` · Non précisé · ★? · 2026-12
+- [daya0576/nightwatcher](https://github.com/daya0576/nightwatcher) - Watch your IP cameras from any browser with this open-source tool. `sans licence` · Python · ★? · 2026-03
+- [vibe-music/vibe-music-web](https://github.com/vibe-music/vibe-music-web) - The open-source music player that never locks you into a platform. `PolyForm` · JavaScript/TypeScript · ★? · 2026-02
+
+## Sites, CMS, no-code
+
+- [4ian/GDevelop](https://github.com/4ian/GDevelop) - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. `MIT` · JavaScript/TypeScript · ★29.6k · 2026-12
+- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - A full-stack TypeScript CMS built on Astro. EmDash takes the ideas that made WordPress dominant -- extensibility, admin UX, a plugin ecosystem -- and rebuild… `MIT` · JavaScript/TypeScript · ★14.7k · 2026-12
+- [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) - Minimal Mistakes is a flexible two-column Jekyll theme, perfect for building personal sites, blogs, and portfolios. `MIT` · JavaScript/TypeScript · ★13.6k · 2026-12
+- [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) - Orchard Core is an open-source, modular, multi-tenant application framework and CMS for ASP.NET Core. `BSD-3-Clause` · C#/.NET · ★8.2k · 2026-12
+- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) - Ghidra MCP Server , 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operati… `Apache-2.0` · Python/Maven · ★6.4k · 2026-11
+- [manavarya09/design-extract](https://github.com/manavarya09/design-extract) - Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-p… `MIT` · JavaScript/TypeScript · ★5.3k · 2026-12
+- [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) - Vgpu is a TypeScript library for WebGPU: typed shader imports, a tiny gpu-first API, and the same code running in the browser, headless Node, and your test s… `MIT` · JavaScript/TypeScript · ★2.8k · 2026-12
+- [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) - Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. `Apache-2.0` · Non précisé · ★1.1k · 2026-12
+- [laravel/prompts](https://github.com/laravel/prompts) - Beautiful and user-friendly forms for your command-line PHP applications. `MIT` · PHP · ★734 · 2026-12
+- [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) - A workflow framework with a canvas, node forms, and variable scope built in. `MIT` · Rust · ★? · 2026-11
+- [datalab-to/chandra](https://github.com/datalab-to/chandra) - OCR model that handles complex tables, forms, handwriting with full layout. `Apache-2.0` · Python · ★? · 2026-12
+- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping. `Apache-2.0` · Rust · ★? · 2026-12
+- [hexojs/hexo](https://github.com/hexojs/hexo) - A fast, simple &amp; powerful blog framework, powered by Node.js. `MIT` · JavaScript/TypeScript · ★? · 2026-10
+- [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) - Nanocoder: an open coding agent that runs any model, keeps your code local. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [nocobase/nocobase](https://github.com/nocobase/nocobase) - An open-source no-code platform where AI and people build together. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) - A minimalist orchestrator to manage your entire fleet of headless browser instan... `MIT` · Go · ★? · 2026-09
+- [refinedev/refine](https://github.com/refinedev/refine) - Refine CORE: a headless React meta-framework for CRUD-heavy apps. `MIT` · JavaScript/TypeScript · ★? · 2026-09
+- [strapi/strapi](https://github.com/strapi/strapi) - Strapi: the open-source headless CMS that auto-generates your REST and GraphQL A... `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) - A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents, CLI, WASM, and MCP server. `GPL-3.0` · Rust · ★6.3k · 2026-12
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) - Lightpanda: the headless browser designed for AI and automation. `AGPL-3.0` · Zig · ★42.9k · 2026-12
+- [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter) - An MCP adapter that bridges the Abilities API to the Model Context Protocol, enabling MCP clients to discover and invoke WordPress plugin, theme, and core ab… `GPL-2.0` · PHP · ★2k · 2026-12
+- [givanz/VvvebJs](https://github.com/givanz/VvvebJs) - VvvebJs: a drag-and-drop page builder in vanilla JS with no build tools. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-07
+- [javahuang/SurveyKing](https://github.com/javahuang/SurveyKing) - Deploy a self-hosted survey platform with one simple command. `MIT` · Non précisé · ★? · 2026-08
+- [Automattic/wp-calypso](https://github.com/Automattic/wp-calypso) - The open-source engine to build and manage your entire WordPress.com site. `GPL-2.0` · PHP · ★? · 2026-12
+- [directus/directus](https://github.com/directus/directus) - Turns any SQL database into a headless CMS with instant REST/GraphQL APIs, admin... `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [LimeSurvey/LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) - Create surveys your way with open source freedom. `GPL-2.0` · PHP · ★? · 2026-12
+- [sensepost/gowitness](https://github.com/sensepost/gowitness) - Gowitness: a fast, accurate web screenshot tool using Chrome Headless. `GPL-3.0` · Go · ★? · 2026-10
+- [wwwAngHua/KingStudy](https://github.com/wwwAngHua/KingStudy) - Serverless personal homepage with blog, projects, and photo wall. `Apache-2.0` · JavaScript/TypeScript · ★? · 2025-09
+- [lexmount/moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust. `sans licence` · Rust · ★24.9k · 2026-12
+- [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - OpnForm is an open-source form builder with a no-code builder and self-hosting o... `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [webstudio-is/webstudio](https://github.com/webstudio-is/webstudio) - Open source website builder and Webflow alternative. Webstudio is an advanced vi... `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [Tencent-Hunyuan/MovieRoll](https://github.com/Tencent-Hunyuan/MovieRoll) - MovieRoll is a systematic framework for rolling out long-form videos, from a supervised Base model to a few-step Distilled model. `NOASSERTION` · Python · ★565 · 2026-11
+- [jaywebtech/autoshorts](https://github.com/jaywebtech/autoshorts) - AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, vertical short-form clip candidates (9:16 p… `sans licence` · Rust · ★1.6k · 2026-11
+- [staryone/motlab](https://github.com/staryone/motlab) - Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references. `sans licence` · JavaScript/TypeScript · ★680 · 2026-12
+- [pimcore/pimcore](https://github.com/pimcore/pimcore) - Pimcore: PIM, DAM, CMS, and commerce in one API-driven platform. `NOASSERTION` · PHP · ★? · 2026-12
+- [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) - A static site that scores every GTA VI PC port effort on one ladder. `sans licence` · JavaScript/TypeScript · ★? · 2026-12
+- [Budibase/budibase](https://github.com/Budibase/budibase) - Budibase is a low-code platform that saves engineers 100s of hours building form... `BUSL-1.1` · JavaScript/TypeScript · ★? · 2026-12
+- [1rgs/nanocode](https://github.com/1rgs/nanocode) - Minimal Claude Code alternative. Single Python file, zero dependencies, ~250 lin... `sans licence` · Python · ★? · 2026-01
+- [weijunext/landing-page-boilerplate](https://github.com/weijunext/landing-page-boilerplate) - A free, open-source landing page boilerplate you can ship in minutes. `sans licence` · JavaScript/TypeScript/Next.js · ★? · 2026-01

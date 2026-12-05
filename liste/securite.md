@@ -1,0 +1,95 @@
+# Sécurité
+
+[← Retour au README](../README.md) · 89 projets, triés par qualité (licence, activité, popularité).
+
+## Cybersécurité, vie privée
+
+- [nationalsecurityagency/ghidra](https://github.com/nationalsecurityagency/ghidra) - Ghidra is a software reverse engineering (SRE) framework. `Apache-2.0` · Java/Gradle · ★102.1k · 2026-12
+- [keycloak/keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management. `Apache-2.0` · Java/Maven · ★38.2k · 2026-12
+- [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) - Gitleaks: catch passwords, API keys and tokens in your git repos before someone else does. `MIT` · Go · ★31.5k · 2026-10
+- [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) - The Zephyr Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, an… `Apache-2.0` · C/C++ · ★17.3k · 2026-12
+- [ffuf/ffuf](https://github.com/ffuf/ffuf) - Ffuf: the fast Go web fuzzer bug bounty hunters keep in their toolbox. `MIT` · Go · ★17.2k · 2026-09
+- [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) - Small and highly portable detection tests based on MITRE's ATT&CK. `MIT` · C/C++ · ★13k · 2026-11
+- [google/osv-scanner](https://github.com/google/osv-scanner) - Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. `Apache-2.0` · Go · ★11.7k · 2026-12
+- [reconurge/flowsint](https://github.com/reconurge/flowsint) - Flowsint: open-source OSINT with a visual graph interface that actually makes sense. `Apache-2.0` · JavaScript/TypeScript · ★10.3k · 2026-10
+- [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) - Secretive is an app for protecting and managing SSH keys with the Secure Enclave. `MIT` · Swift/iOS · ★9.6k · 2026-12
+- [firezone/firezone](https://github.com/firezone/firezone) - Blazing-fast remote access. `Apache-2.0` · Elixir · ★9.2k · 2026-12
+- [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) - Airgorah is a WiFi security auditing software that can capture nearby WiFi traffic, discover clients connected to access points, perform deauthentication att… `MIT` · Rust · ★7.4k · 2026-12
+- [geo-tp/ESP32-Bit-Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate) - A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol. `MIT` · C/C++ · ★6.5k · 2026-12
+- [zen-browser/desktop](https://github.com/zen-browser/desktop) - Welcome to a calmer internet. `MPL-2.0` · Python · ★46.2k · 2026-12
+- [vimeo/psalm](https://github.com/vimeo/psalm) - A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications. `MIT` · PHP · ★5.9k · 2026-12
+- [XTLS/Xray-core](https://github.com/XTLS/Xray-core) - Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. `MPL-2.0` · Go · ★43.3k · 2026-11
+- [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) - Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain. Dependency… `Apache-2.0` · Java/Maven · ★4.6k · 2026-12
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - Fckdatabrokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. `MIT` · Python · ★4.4k · 2026-12
+- [inspec/inspec](https://github.com/inspec/inspec) - Chef InSpec is an open-source testing framework for infrastructure with a human- and machine-readable language for specifying compliance, security and policy… `Apache-2.0` · Ruby · ★3.1k · 2026-11
+- [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) - A CLI tool to switch and manage Codex accounts. `MIT` · Zig · ★2.9k · 2026-12
+- [semgrep/semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. `LGPL-2.1` · C/C++ · ★18.2k · 2026-12
+- [iliyami/MacSai](https://github.com/iliyami/MacSai) - Mac Sai: the open-source Mac cleaner, optimizer, and malware scanner. A free, Apple-notarized alternative to CleanMyMac, built with Swift 6 and SwiftUI. `BSD-3-Clause` · Swift/iOS · ★2.2k · 2026-12
+- [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) - This software designed to bypass Deep Packet Inspection systems found in many Internet Service Providers which block access to certain websites. `Apache-2.0` · C/C++ · ★28.9k · 2026-01
+- [containers/bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and similar projects. `LGPL-2.1` · C/C++ · ★9.7k · 2026-11
+- [wasi-master/wmkeyboard](https://github.com/wasi-master/wmkeyboard) - A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem. `MIT` · Kotlin/Android/Gradle · ★1.2k · 2026-12
+- [infosave2007/aivpn](https://github.com/infosave2007/aivpn) - AIVPN combines UDP tunnel encryption with traffic masking. Masks define the outer protocol, packet sizes and send intervals. `MIT` · Rust · ★931 · 2026-12
+- [microsoft/zerotrustassessment](https://github.com/microsoft/zerotrustassessment) - The Zero Trust Assessment is a PowerShell module for administrators who want to review their Microsoft 365 tenant and Azure security configuration. `MIT` · JavaScript/TypeScript · ★527 · 2026-11
+- [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation. `GPL-3.0` · Shell · ★48k · 2026-12
+- [digininja/DVWA](https://github.com/digininja/DVWA) - Damn Vulnerable Web Application (DVWA). `GPL-3.0` · PHP · ★14.1k · 2026-11
+- [dweep-desai/FaceGate-Mac](https://github.com/dweep-desai/FaceGate-Mac) - World's first Face Authentication enabled MacOS App-locker, completely free and open-source. Unlock your Mac apps using Face , TouchID or password. Completel… `MIT` · Swift/iOS · ★601 · 2026-09
+- [aquasecurity/tracee](https://github.com/aquasecurity/tracee) - Your open-source guardian for Linux systems. `Apache-2.0` · Go · ★? · 2026-09
+- [casbin/casbin](https://github.com/casbin/casbin) - Build flexible authorization for your Go applications. `Apache-2.0` · Go · ★? · 2026-11
+- [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) - Bulletproof your pentesting toolkit with curated SecLists. `MIT` · Non précisé · ★? · 2026-12
+- [gchq/cyberchef](https://github.com/gchq/cyberchef) - CyberChef: a web app for encoding, encryption, hashing and parsing data. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [google/osv.dev](https://github.com/google/osv.dev) - Open source vulnerability DB and triage service. `Apache-2.0` · Python · ★? · 2026-12
+- [google/security-research](https://github.com/google/security-research) - Stop searching for exploits Find every Google-disclosed proof-of-concept here. `Apache-2.0` · Non précisé · ★? · 2026-12
+- [istio/istio](https://github.com/istio/istio) - Service mesh that connects, secures, controls, and observes microservices. `Apache-2.0` · Go · ★? · 2026-12
+- [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - A new, independent web browser built from scratch for privacy. `BSD-2-Clause` · Python · ★? · 2026-12
+- [mugnavo/cove](https://github.com/mugnavo/cove) - A minimal TanStack Start starter with Drizzle, Better Auth, and Nitro. `Unlicense` · JavaScript/TypeScript · ★? · 2026-12
+- [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - Automate and secure your OpenClaw setup with this NVIDIA integration. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-12
+- [schollz/croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another. `MIT` · Go · ★? · 2026-12
+- [smol-machines/smolvm](https://github.com/smol-machines/smolvm) - Smolvm: A Lightweight MicroVM Runtime for Secure Isolation. `Apache-2.0` · Rust · ★? · 2026-12
+- [typeerror/secure](https://github.com/typeerror/secure) - Define HTTP security headers once, apply them across Python web apps. `MIT` · Python · ★? · 2026-11
+- [rizinorg/rizin](https://github.com/rizinorg/rizin) - Rizin is a reverse engineering framework, born as a fork of the radare2, with a focus on usability, features and cleanliness. `GPL-3.0` · C/C++ · ★4.3k · 2026-12
+- [derv82/wifit3](https://github.com/derv82/wifit3) - Wifite got a full rewrite and it's actually cross-platform now. `GPL-2.0` · Python · ★3.9k · 2026-12
+- [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) - 🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy. `GPL-3.0` · Dart/Flutter/Flutter · ★3.1k · 2026-11
+- [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp) - Magic tool for pentest from your android device! `GPL-3.0` · Java/Gradle · ★2.2k · 2026-10
+- [bkerler/mtkclient](https://github.com/bkerler/mtkclient) - Mediatek Flash and Repair Utility. `GPL-3.0` · Python · ★1.7k · 2026-11
+- [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. `AGPL-3.0` · Python · ★11.5k · 2026-11
+- [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) - Building 70 Projects ranging from beginner to advanced so anyone can, learn from, build upon, use as a reference, or even copy directly. `AGPL-3.0` · Go · ★9.8k · 2026-11
+- [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) - Information gathering framework for phone numbers. `GPL-3.0` · Go · ★18.8k · 2026-08
+- [syncthing/syncthing](https://github.com/syncthing/syncthing) - Syncthing: continuous file sync that prioritizes safety, security, and simplicit... `MPL-2.0` · Go · ★? · 2026-11
+- [mollyim/mollyim-android](https://github.com/mollyim/mollyim-android) - Enhanced and security-focused fork of Signal. `AGPL-3.0` · Kotlin/Android/Gradle · ★3.9k · 2026-12
+- [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Next generation web scanner. `GPL-2.0` · Ruby · ★7.1k · 2026-04
+- [6over3/hako](https://github.com/6over3/hako) - An embeddable, lightweight, secure, high-performance JavaScript engine. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-01
+- [balzack/databag](https://github.com/balzack/databag) - A tiny, federated, E2E‑encrypted messenger you can self‑host, even on a Raspberr... `Apache-2.0` · Non précisé · ★? · 2026-06
+- [fuzzland/ityfuzz](https://github.com/fuzzland/ityfuzz) - ItyFuzz finds 126 vulnerabilities where Echidna finds 0. `MIT` · Rust · ★? · 2025-12
+- [invertase/react-native-apple-authentication](https://github.com/invertase/react-native-apple-authentication) - Apple Authentication for React Native, now with Android support. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-01
+- [kyantech/Palmr](https://github.com/kyantech/Palmr) - Share files with password protection and custom links without tracking. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-02
+- [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - The definitive tool for secure peer-to-peer data transfer over WebRTC. `MIT` · Go · ★? · 2026-06
+- [shipsecai/studio](https://github.com/shipsecai/studio) - Turn security alerts into automated remediation workflows instantly. `Apache-2.0` · JavaScript/TypeScript · ★? · 2026-02
+- [Stanzin7/ExtensionShield](https://github.com/Stanzin7/ExtensionShield) - ExtensionShield Manage and Secure Your Browser Extensions. `MIT` · Python · ★? · 2026-08
+- [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) - Discover in-depth details of any domain with just a few clicks. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★1.6k · 2026-11
+- [aixisstudio/Wiretap](https://github.com/aixisstudio/Wiretap) - The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident f… `AGPL-3.0` · Python · ★977 · 2026-12
+- [ayn2op/discordo](https://github.com/ayn2op/discordo) - A lightweight, secure, and feature-rich Discord terminal (TUI) client. `GPL-3.0` · Go · ★? · 2026-11
+- [goauthentik/authentik](https://github.com/goauthentik/authentik) - The authentication glue you need. `CC-BY-SA` · Python/Django · ★? · 2026-12
+- [imputnet/helium](https://github.com/imputnet/helium) - Google chrome, but no bloat + ad blocker & privacy by default. `GPL-3.0` · Non précisé · ★? · 2026-12
+- [infobyte/faraday](https://github.com/infobyte/faraday) - Open Source Vulnerability Management Platform. `GPL-3.0` · Python · ★? · 2026-11
+- [zettlr/zettlr](https://github.com/zettlr/zettlr) - A privacy-first writing app with Pandoc exports and Zotero citations. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [tenable/terrascan](https://github.com/tenable/terrascan) - Detect compliance and security violations across Infrastructure as Code to mitig... `Apache-2.0` · Go · ★? · 2025-11
+- [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) - A privacy-first, open-source wealth management tool. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [logseq/logseq](https://github.com/logseq/logseq) - Privacy-first, open-source knowledge management and collaboration platform. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-12
+- [peergos/peergos](https://github.com/peergos/peergos) - Peergos: a p2p encrypted filesystem that puts users in control of their data. `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - Open-source security framework that signals threats inside your application. Eve... `AGPL-3.0` · PHP · ★? · 2026-10
+- [capstone-engine/capstone](https://github.com/capstone-engine/capstone) - Capstone is a disassembly framework with the target of becoming the ultimate disasm engine for binary analysis and reversing in the security community. `sans licence` · C/C++ · ★9.2k · 2026-12
+- [m0bilesecurity/rms-runtime-mobile-security](https://github.com/m0bilesecurity/rms-runtime-mobile-security) - Hook Android and iOS methods at runtime with a FRIDA-powered web interface. `GPL-3.0` · JavaScript/TypeScript · ★? · 2026-07
+- [gravitational/teleport](https://github.com/gravitational/teleport) - Secure access and protection for your infrastructure clusters. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-08
+- [nearai/ironclaw](https://github.com/nearai/ironclaw) - Build secure web scrapers that protect your identity and your data. `sans licence` · Rust · ★? · 2026-09
+- [protectai/vulnhuntr](https://github.com/protectai/vulnhuntr) - Zero shot vulnerability discovery using large language models. `AGPL-3.0` · Python · ★? · 2025-02
+- [trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit) - An open-source framework for authorized social-engineering assessments. `sans licence` · Python · ★? · 2026-06
+- [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack) - GhostTrack is an OSINT tool for tracking locations and phone numbers. `sans licence` · Python · ★21.1k · 2024-01
+- [mvt-project/mvt](https://github.com/mvt-project/mvt) - MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise. `GPL-2.0` · Python · ★16.3k · 2026-11
+- [Lissy93/web-check](https://github.com/Lissy93/web-check) - Web-Check: On-demand OSINT for any website's inner workings. `MIT` · JavaScript/TypeScript/SvelteKit · ★? · 2026-12
+- [openziti/zrok](https://github.com/openziti/zrok) - Share localhost through firewalls with zero config, built on OpenZiti. `Apache-2.0` · Go · ★? · 2026-11
+- [ostafen/digler](https://github.com/ostafen/digler) - Open-source tool for forensic disk analysis and deleted file recovery. `MIT` · Go · ★? · 2026-12
+- [peltho/tufw](https://github.com/peltho/tufw) - Terminal UI for ufw firewall. `MIT` · Go · ★? · 2026-11
+- [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) - SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. `MIT` · Python · ★25.2k · 2023-11
+- [cipher387/osint_stuff_tool_collection](https://github.com/cipher387/osint_stuff_tool_collection) - 1000+ OSINT services, collected from tweets since 2021 and still growing. `GPL-3.0` · Non précisé · ★? · 2026-12
+- [mentebinaria/dz6](https://github.com/mentebinaria/dz6) - The definitive open-source TUI hex editor for forensic file inspection. `GPL-3.0` · Rust · ★? · 2026-11
+- [mxrch/GHunt](https://github.com/mxrch/GHunt) - Use OSINT on Google like a pro. `AGPL-3.0` · Python · ★? · 2026-04

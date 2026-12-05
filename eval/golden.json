@@ -1,0 +1,20 @@
+{
+  "_lisez_moi": "Requêtes de contrôle écrites AVANT de régler le classement. Les attendus viennent de la feuille de route 2027 (choix vérifiés à la main : licence, activité). Limite connue : ces choix ont été faits à partir du même catalogue, donc ce jeu mesure la cohérence, pas la découverte. Les références adoptées du journal s'ajoutent automatiquement.",
+  "seuil": 0.8,
+  "requetes": [
+    {"requete": "logiciel de facturation et devis pour PME", "attendus": ["InvoiceShelf/InvoiceShelf", "al1abb/invoify"], "k": 5},
+    {"requete": "support client WhatsApp boîte de réception partagée", "attendus": ["chatwoot/chatwoot"], "k": 5},
+    {"requete": "prise de rendez-vous en ligne", "attendus": ["calcom/cal.com"], "k": 5},
+    {"requete": "gestion d'école : élèves, notes, bulletins", "attendus": ["4jean/lav_sms"], "k": 10},
+    {"requete": "boutique e-commerce multi-vendeurs", "attendus": ["bagisto/bagisto"], "k": 5},
+    {"requete": "caisse et gestion de stock point de vente", "attendus": ["opensourcepos/opensourcepos"], "k": 5},
+    {"requete": "CRM prospects et relances", "tech": ["Laravel"], "attendus": ["krayin/laravel-crm"], "k": 5},
+    {"requete": "billetterie événements", "attendus": ["HiEventsDev/Hi.Events"], "k": 5},
+    {"requete": "gestion locative loyers locataires", "attendus": ["microrealestate/microrealestate"], "k": 5},
+    {"requete": "créateur de formulaires et enquêtes", "attendus": ["OpnForm/OpnForm"], "k": 10},
+    {"requete": "gestion des membres d'église et cotisations", "attendus": ["ChurchCRM/CRM"], "k": 5},
+    {"requete": "réservation hôtel résidences meublées", "attendus": ["Qloapps/QloApps"], "k": 5},
+    {"requete": "transcription de notes vocales hors ligne", "usage": "pile", "attendus": ["k2-fsa/sherpa-onnx"], "k": 10},
+    {"requete": "API WhatsApp auto-hébergée", "usage": "pile", "attendus": ["devlikeapro/waha"], "k": 10}
+  ]
+}

@@ -1,0 +1,65 @@
+# Santé, agriculture & secteurs
+
+[← Retour au README](../README.md) · 59 projets, triés par qualité (licence, activité, popularité).
+
+## Santé, agriculture, géo, énergie
+
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26)  Open Computer History  Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agen… `MIT` · Rust · ★22.7k · 2026-12
+- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - ECCV 2026 Best Paper Award Candidate LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction. `Apache-2.0` · Python · ★19.5k · 2026-12
+- [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - OOMWOO is an open-source home robot vacuum you can build yourself, built using Raspberry Pi, 3D-printing, Home Assistant, Arduino and ROS2. It uses an afford… `Apache-2.0` · Python · ★13.3k · 2026-12
+- [opengeos/geolibre](https://github.com/opengeos/geolibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
+- [traccar/traccar](https://github.com/traccar/traccar) - Open source GPS tracking platform - self-hosted or managed, 200+ device protocols. `Apache-2.0` · Java/Gradle · ★8.3k · 2026-12
+- [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - Claude or Codex reads your codebase and draws an interactive map of it. Every part, file and web request gets a plain-English name, and every connection betw… `MIT` · JavaScript/TypeScript · ★7.6k · 2026-11
+- [Azgaar/Fantasy-Map-Generator](https://github.com/Azgaar/Fantasy-Map-Generator) - Web application generating interactive and highly customizable maps. `MIT` · JavaScript/TypeScript · ★6.3k · 2026-12
+- [farm-fe/farm](https://github.com/farm-fe/farm) - Extremely fast Vite-compatible web build tool written in Rust. `MIT` · JavaScript/TypeScript · ★5.6k · 2026-12
+- [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) - Open source clone of Theme Hospital. `MIT` · Lua · ★4.8k · 2026-12
+- [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) - Tasks, calendar, budget, meals, health and more for a family, a couple or just you, on a server you own. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
+- [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) - A feature-rich weather app with good visualizations and more than 50 sources. `LGPL-3.0` · Kotlin/Android/Gradle · ★12.2k · 2026-12
+- [sodiumsun/agenttrail](https://github.com/sodiumsun/agenttrail) - Local observability for AI coding agents. Agenttrail Map shows project structure and activity; Agenttrail Kitchen visualizes tasks and role contributions in 3D. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-11
+- [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) - OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system (EMR). `MPL-2.0` · Java/Maven · ★2k · 2026-12
+- [deanchensj/jiangshan-map](https://github.com/deanchensj/jiangshan-map) - An interactive historical atlas of China from the Warring States (403 BCE) to the present. `GPL-3.0` · JavaScript/TypeScript · ★10k · 2026-12
+- [bilde2910/Hauk](https://github.com/bilde2910/Hauk) - GPS sharing for people who read privacy policies. `Apache-2.0` · Non précisé · ★? · 2026-11
+- [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) - Open-source cron job and background task monitoring service, written in Python &... `BSD-3-Clause` · Python/Django · ★? · 2026-12
+- [MasonStooksbury/Raijin](https://github.com/MasonStooksbury/Raijin) - A free, simple weather TUI that pulls data without the need for an API key, acco... `MIT` · Rust · ★? · 2026-10
+- [nagix/mini-tokyo-3d](https://github.com/nagix/mini-tokyo-3d) - Tokyo’s transit map, now a real-time 3D digital city you can explore. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) - An open-source, privacy-focused alternative to Google Maps. `Apache-2.0` · Python · ★? · 2026-12
+- [visgl/deck.gl](https://github.com/visgl/deck.gl) - Stunning WebGL-powered geospatial visualizations, straight from your browser. `MIT` · JavaScript/TypeScript · ★? · 2026-12
+- [wenyuchiou/awesome-agentic-ai-zh](https://github.com/wenyuchiou/awesome-agentic-ai-zh) - A staged learning map from LLM basics to reliable Agent systems. `MIT` · Non précisé · ★? · 2026-12
+- [openemr/openemr](https://github.com/openemr/openemr) - The most popular open source electronic health records and medical practice management solution. `GPL-3.0` · PHP · ★5.7k · 2026-12
+- [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP. `AGPL-3.0` · Python · ★8.5k · 2026-12
+- [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) - Open-Meteo is an open-source weather API that offers free access for non-commercial use. No API key is required, so you can start using it immediately. `AGPL-3.0` · Swift/iOS · ★6.8k · 2026-12
+- [ElshadHu/repo-health](https://github.com/ElshadHu/repo-health) - Analyze any open source repository before you contribute code. `Apache-2.0` · JavaScript/TypeScript/Next.js · ★? · 2026-02
+- [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Stop paying for separate health and productivity tools use this. `MIT` · Non précisé · ★? · 2026-06
+- [j3ssie/metabigor](https://github.com/j3ssie/metabigor) - Metabigor maps target infrastructure without a single API key. `MIT` · Go · ★? · 2026-08
+- [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) - Parse Apple Health and Whoop exports into a local SQLite database. `MIT` · Python · ★? · 2026-03
+- [CNCKitchen/ScanRuler](https://github.com/CNCKitchen/ScanRuler) - Check a 3D scan against what it should have been, entirely in your browser: fit spheres, cylinders and planes to the scan and measure between them, paint its… `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-12
+- [OpenStrap/edge](https://github.com/OpenStrap/edge) - App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Exercise, Sleep, Recovery, Stra… `AGPL-3.0` · Dart/Flutter/Flutter · ★1k · 2026-12
+- [borgmatic-collective/borgmatic](https://github.com/borgmatic-collective/borgmatic) - Configuration-driven backups with Borg, database dumps, and healthchecks built i... `GPL-3.0` · Python · ★? · 2026-12
+- [gnss-sdr/gnss-sdr](https://github.com/gnss-sdr/gnss-sdr) - A software-defined GNSS receiver that decodes GPS, Galileo, GLONASS, and BeiDou. `GPL-3.0` · C/C++ · ★? · 2026-10
+- [lifedever/health-tick-release](https://github.com/lifedever/health-tick-release) - Health Tick Release. `GPL-3.0` · Swift/iOS · ★? · 2026-09
+- [qgis/qgis](https://github.com/qgis/qgis) - A full-featured GIS for raster, vector, mesh, and point cloud data. `GPL-2.0` · Python · ★? · 2026-12
+- [mauriceboe/TREK](https://github.com/mauriceboe/TREK) - Plan group trips with real-time maps and budgets in one place. `AGPL-3.0` · JavaScript/TypeScript · ★? · 2026-11
+- [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) - Build your own private map of every place you have ever been. `AGPL-3.0` · Non précisé · ★? · 2026-12
+- [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) - This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 year… `CC-BY-NC` · Shell · ★31k · 2026-06
+- [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL. `sans licence` · Non précisé · ★? · 2026-11
+- [exelban/stats](https://github.com/exelban/stats) - MacOS system monitor in your menu bar. `MIT` · Swift/iOS · ★43.8k · 2026-12
+- [evcc-io/evcc](https://github.com/evcc-io/evcc) - Evcc is an extensible EV Charge Controller and home energy management system. `MIT` · Go · ★7.7k · 2026-12
+- [home-assistant/android](https://github.com/home-assistant/android) - Home Assistant Companion for Android. `Apache-2.0` · Kotlin/Android/Gradle · ★4.1k · 2026-12
+- [mizorewww/laya-coreml](https://github.com/mizorewww/laya-coreml) - Local Laya typed decisions on Apple Core ML and Neural Engine. Validated ports, ~5 ms short decisions on M3 Max, reproducible speed and energy benchmarks. `Apache-2.0` · Python · ★1.7k · 2026-12
+- [mbillow/localthings](https://github.com/mbillow/localthings) - Control your Samsung appliances from Home Assistant over your home network, with no cloud account. `MIT` · Python · ★1.5k · 2026-12
+- [librehardwaremonitor/librehardwaremonitor](https://github.com/librehardwaremonitor/librehardwaremonitor) - Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer. `MPL-2.0` · C#/.NET · ★9.5k · 2026-11
+- [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) - This aims to improve privacy and efficiency (energy, speed, memory) by removing unnecessary and obscure system apps. `GPL-3.0` · Rust · ★10.5k · 2026-11
+- [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) - 145 Home Assistant add-ons, maintained in someone's free time. `MIT` · Non précisé · ★? · 2026-12
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) - A Home Assistant Integration for Bambu Lab printers. `MIT` · Python · ★? · 2026-12
+- [home-assistant/core](https://github.com/home-assistant/core) - Home Assistant: open source home automation built for local control and privacy ... `Apache-2.0` · Python · ★? · 2026-12
+- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - 87 MCP tools for configuring Home Assistant with your AI assistant. `MIT` · Python · ★? · 2026-12
+- [koide3/glim](https://github.com/koide3/glim) - Direct multi-scan registration on factor graphs for any range sensor. `MIT` · C/C++ · ★? · 2026-10
+- [prbonn/rko_lio](https://github.com/prbonn/rko_lio) - LiDAR-inertial odometry that works across platforms without sensor-specific tuni... `MIT` · Python · ★? · 2026-11
+- [samhenrigold/LidAngleSensor](https://github.com/samhenrigold/LidAngleSensor) - MacBook Lid Angle Sensor. `Apache-2.0` · Non précisé · ★? · 2026-11
+- [shmuelzon/home-assistant-floor-plan](https://github.com/shmuelzon/home-assistant-floor-plan) - Sweet Home 3D plugin renders your Home Assistant floor plan with live lighting. `MIT` · Non précisé · ★? · 2026-10
+- [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) - Modern fitness coaching platform with comprehensive exercise database. `MIT` · JavaScript/TypeScript/Next.js · ★? · 2026-11
+- [stamparm/maltrail](https://github.com/stamparm/maltrail) - Automate threat detection with a Python-based sensor system. `MIT` · Python · ★? · 2026-12
+- [openremote/core](https://github.com/openremote/core) - 100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps. `AGPL-3.0` · JavaScript/TypeScript/Gradle · ★2.2k · 2026-12
+- [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) - All-in-one IoT platform for data collection, processing, visualization, and device management. `BUSL-1.1` · Java/Maven · ★22.8k · 2026-12
+- [endurain-project/endurain](https://github.com/endurain-project/endurain) - A self-hosted fitness tracking service designed to give users full control over ... `AGPL-3.0` · Non précisé · ★? · 2026-11
+- [taosdata/TDengine](https://github.com/taosdata/TDengine) - Build high-performance time-series databases for Industrial IoT. `AGPL-3.0` · C/C++ · ★? · 2026-12

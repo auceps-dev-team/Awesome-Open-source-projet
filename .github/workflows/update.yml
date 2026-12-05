@@ -1,0 +1,74 @@
+name: Mise à jour du catalogue
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # chaque lundi, 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Reparcourir toutes les pages des deux sites"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tests (pages figées)
+        run: python -m unittest discover -s tests
+
+      - name: Collecte
+        run: python -m aosp scrape ${{ inputs.full && '--full' || '' }}
+
+      - name: Fusion
+        run: python -m aosp build
+
+      - name: Enrichissement GitHub (GraphQL)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m aosp enrich --github --stale-days 30
+
+      - name: Enrichissement git (dépôts sans licence connue)
+        run: python -m aosp enrich --git --stale-days 30 --workers 16
+
+      - name: Catalogue et README
+        run: |
+          python -m aosp build
+          python -m aosp readme
+
+      - name: Contrôle du classement
+        run: python -m aosp eval
+
+      - name: Commit
+        run: |
+          git config user.name "aosp-bot"
+          git config user.email "aosp-bot@users.noreply.github.com"
+          git add data README.md liste
+          git diff --cached --quiet || git commit -m "catalogue : mise à jour du $(date -u +%F)"
+          git push
+
+      - name: Signaler un collecteur cassé
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title: `Mise à jour du catalogue en échec (${new Date().toISOString().slice(0, 10)})`,
+              body: `Voir ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}. ` +
+                    `Si la collecte a échoué : un site a probablement changé de structure. Enregistrer la nouvelle page dans tests/fixtures/ et adapter aosp/sources/.`
+            })
