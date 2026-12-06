@@ -410,7 +410,6 @@
 - [sparkjsdev/spark](https://github.com/sparkjsdev/spark) - :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js. `MIT` · JavaScript/TypeScript · ★4k · 2026-12
 - [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) - Slack Developer Kit for Python. `MIT` · Python · ★4k · 2026-12
 - [subframe7536/maple-font](https://github.com/subframe7536/maple-font) - Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆… `OFL-1.1` · Python · ★30.1k · 2026-11
-- [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) - The main repository for the development of the evolution game Thrive. `MIT` · C#/.NET · ★3.9k · 2026-12
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes. `Apache-2.0` · Python · ★3.9k · 2026-12
 - [camelot-dev/camelot](https://github.com/camelot-dev/camelot) - A Python library to extract tabular data from PDFs. `MIT` · Python · ★3.9k · 2026-11
 - [strelov1/freehire](https://github.com/strelov1/freehire) - Freehire: the open-source search engine for job seekers. `MIT` · Go · ★3.9k · 2026-12
@@ -453,7 +452,6 @@
 - [apify/fingerprint-suite](https://github.com/apify/fingerprint-suite) - Browser fingerprinting tools for anonymizing your scrapers. Developed by Apify. `Apache-2.0` · JavaScript/TypeScript · ★2.7k · 2026-12
 - [ellisonleao/gruvbox.nvim](https://github.com/ellisonleao/gruvbox.nvim) - Lua port of the most famous vim colorscheme. `MIT` · Lua · ★2.6k · 2026-11
 - [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL) - A free, open source C# framework for making games, or your own game engine. Direct access to native APIs and Vulkan, with the low-level libraries around them… `MIT` · C#/.NET · ★2.6k · 2026-11
-- [AndrewPrifer/liquid-dom](https://github.com/AndrewPrifer/liquid-dom) - Liquid Glass for the Web. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-09
 - [neurocyte/flow](https://github.com/neurocyte/flow) - Flow Control: a programmer's text editor. `MIT` · Zig · ★2.6k · 2026-12
 - [microsoft/TypeScript-Website](https://github.com/microsoft/TypeScript-Website) - The Website and web infrastructure for learning TypeScript. `CC-BY-4.0` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [antonmedv/textarea](https://github.com/antonmedv/textarea) - A minimalist text editor that lives in URL. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-10
@@ -472,7 +470,6 @@
 - [sadmann7/diceui](https://github.com/sadmann7/diceui) - Accessible shadcn/ui components built with React, TypeScript, and Tailwind CSS. Copy-paste ready, and customizable. `MIT` · JavaScript/TypeScript · ★2.1k · 2026-12
 - [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) - Zoekt is a text search engine intended for use with source code. `Apache-2.0` · Go · ★2.1k · 2026-12
 - [ikatson/rqbit](https://github.com/ikatson/rqbit) - A bittorrent client in Rust. `Apache-2.0` · Rust · ★2k · 2026-11
-- [nkzw-tech/athena-crisis](https://github.com/nkzw-tech/athena-crisis) - Athena Crisis is a modern-retro turn-based tactical strategy game. Athena Crisis is open core technology. `MIT` · JavaScript/TypeScript · ★2k · 2026-09
 - [nubskr/walrus](https://github.com/nubskr/walrus) - 🦭 Distributed log streaming engine built from first principles. `MIT` · Rust · ★1.9k · 2026-10
 - [qcad/qcad](https://github.com/qcad/qcad) - QCAD - The Open Source 2D CAD. QCAD is a cross-platform CAD solution for Windows, macOS and Linux. It supports the DXF format and optionally the DWG format (… `CC-BY` · C/C++ · ★1.9k · 2026-12
 - [MadAppGang/dingo](https://github.com/MadAppGang/dingo) - A meta-language for Go that adds Result types, error propagation (?), and pattern matching while maintaining 100% Go ecosystem compatibility. `Apache-2.0` · Go · ★1.9k · 2026-09
@@ -574,11 +571,13 @@
 - [bgreenwell/doxx](https://github.com/bgreenwell/doxx) - Expose the contents of .docx files without leaving your terminal. Fast, safe, and smart — no Office required! `MIT` · Rust · ★3.8k · 2026-08
 - [guillaumeblanc/ozz-animation](https://github.com/guillaumeblanc/ozz-animation) - Open source c++ skeletal animation library and toolset. `MIT` · C/C++ · ★3.2k · 2026-08
 - [glide-browser/glide](https://github.com/glide-browser/glide) - An extensible and keyboard-focused web browser. `MPL-2.0` · JavaScript/TypeScript · ★1.5k · 2026-12
+- [AndrewPrifer/liquid-dom](https://github.com/AndrewPrifer/liquid-dom) - Liquid Glass for the Web. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-09
 - [pollen-robotics/AmazingHand](https://github.com/pollen-robotics/AmazingHand) - Code and model to control the AH! `Apache-2.0` · Python · ★2.6k · 2026-04
 - [vertopolkaLF/silence](https://github.com/vertopolkaLF/silence) - Windows mic mute app. Mute your microphone in every app with a global hotkey, overlay, sounds, gamepad, and hold-to-mute. `Apache-2.0` · Rust · ★170 · 2026-12
 - [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) - ShadPS4 is an early PlayStation 4 emulator for Windows, Linux and macOS written in C++. `GPL-2.0` · C/C++ · ★34.5k · 2026-12
 - [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) - 🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。. `GPL-3.0` · Non précisé · ★29.6k · 2026-12
 - [ChimeraOS/chimeraos](https://github.com/ChimeraOS/chimeraos) - A Steam Big Picture based couch gaming OS. `MIT` · Shell · ★2k · 2026-08
+- [nkzw-tech/athena-crisis](https://github.com/nkzw-tech/athena-crisis) - Athena Crisis is a modern-retro turn-based tactical strategy game. Athena Crisis is open core technology. `MIT` · JavaScript/TypeScript · ★2k · 2026-09
 - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. `GPL-3.0` · Lua · ★28.6k · 2026-10
 - [jchanvfx/NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt) - A node graph UI framework written in python using Qt. `MIT` · Python · ★1.8k · 2026-03
 - [alexmojaki/birdseye](https://github.com/alexmojaki/birdseye) - Graphical Python debugger which lets you easily view the values of all evaluated expressions. `MIT` · JavaScript/TypeScript · ★1.8k · 2026-01
@@ -633,6 +632,7 @@
 - [grafana/k6](https://github.com/grafana/k6) - A modern load testing tool, using Go and JavaScript. `AGPL-3.0` · Go · ★32.5k · 2026-12
 - [DamascenoRafael/reminders-menubar](https://github.com/DamascenoRafael/reminders-menubar) - Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders as a source. `GPL-3.0` · Swift/iOS · ★4k · 2026-11
 - [ran-j/PS2Recomp](https://github.com/ran-j/PS2Recomp) - PS2Recomp: PlayStation 2 Static Recompiler (Experimental). `GPL-3.0` · C/C++ · ★4k · 2026-11
+- [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) - The main repository for the development of the evolution game Thrive. `GPL-3.0` · C#/.NET · ★3.9k · 2026-12
 - [PixelGuys/Cubyz](https://github.com/PixelGuys/Cubyz) - Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects. `GPL-3.0` · Zig · ★3.8k · 2026-12
 - [readest/readest](https://github.com/readest/readest) - Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface… `AGPL-3.0` · JavaScript/TypeScript · ★27k · 2026-12
 - [responsively-org/responsively-app](https://github.com/responsively-org/responsively-app) - A modified web browser that helps in responsive web development. A web developer's must have dev-tool. `AGPL-3.0` · JavaScript/TypeScript · ★25.6k · 2026-11
@@ -711,7 +711,6 @@
 - [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI. `sans licence` · Rust · ★22k · 2026-12
 - [cursor/plugins](https://github.com/cursor/plugins) - Cursor's official plugin repo just went public, and it's already at 9.4k stars. `sans licence` · JavaScript/TypeScript · ★21.7k · 2026-12
 - [LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi) - A tiling window manager for Windows 🍉. `NOASSERTION` · Rust · ★15.4k · 2026-11
-- [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei) - Count your code, quickly. `sans licence` · Rust · ★15.2k · 2026-09
 - [maurosoria/dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner. `sans licence` · Python · ★15.1k · 2026-12
 - [epinna/weevely3](https://github.com/epinna/weevely3) - Weaponized web shell. `GPL-3.0` · Python · ★3.6k · 2025-10
 - [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast.  Free for developers. `NOASSERTION` · JavaScript/TypeScript · ★11.8k · 2026-12
@@ -730,6 +729,7 @@
 - [Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display... `sans licence` · Swift/iOS · ★26.6k · 2026-05
 - [coop-deluxe/sm64coopdx](https://github.com/coop-deluxe/sm64coopdx) - An official continuation of https://github.com/djoslin0/sm64ex-coop on sm64coopdx for the enhancements and progress it already has. `sans licence` · C/C++ · ★1.6k · 2026-11
 - [timburgan/timburgan](https://github.com/timburgan/timburgan) - Play chess via GitHub. `sans licence` · Non précisé · ★1.2k · 2026-12
+- [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei) - Count your code, quickly. `sans licence` · Rust · ★15.2k · 2026-09
 - [niespodd/browser-fingerprinting](https://github.com/niespodd/browser-fingerprinting) - Analysis of Bot Protection systems with available countermeasures 🚿. How to defeat anti-bot system 👻 and get around browser fingerprinting scripts 🕵️‍♂️ when… `sans licence` · JavaScript/TypeScript · ★5.2k · 2026-07
 - [anthropics/original_performance_takehome](https://github.com/anthropics/original_performance_takehome) - Anthropic's original performance take-home, now open for you to try! `sans licence` · Python · ★4.2k · 2026-01
 - [magnum6actual/flipoff](https://github.com/magnum6actual/flipoff) - Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware. `sans licence` · JavaScript/TypeScript · ★3k · 2026-03

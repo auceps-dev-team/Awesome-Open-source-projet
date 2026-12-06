@@ -124,7 +124,7 @@
 
 ## Support client, helpdesk, chat
 
-`support-client` · 34 projets · mots-clés : support, service client, ticket, tickets, assistance, chat, boîte de réception partagée
+`support-client` · 34 projets · mots-clés : support, service client, assistance, chat, boîte de réception partagée, système de tickets, gestion des tickets, gestion de tickets
 
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬. `MIT` · Ruby/Rails · ★41k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
@@ -318,9 +318,9 @@
 - [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) - Pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManage… `Apache-2.0` · Python · ★4.1k · 2026-12
 - [medplum/medplum](https://github.com/medplum/medplum) - Medplum is a healthcare platform that helps you quickly develop high-quality compliant applications. `Apache-2.0` · JavaScript/TypeScript · ★2.8k · 2026-12
 - [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) - Self-hosted family planner with tasks, calendar, budget, meals, shopping, health and more in one app on your own server, with no tracking and optional databa… `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
-- [isair/jarvis](https://github.com/isair/jarvis) - A private, local-first AI assistant with voice and text chat. Talk naturally, as if Jarvis were a third person in the room. `MIT` · Python · ★2.5k · 2026-11
 - [dotnet/spark](https://github.com/dotnet/spark) - .NET for Apache® Spark™ makes Apache Spark™ easily accessible to .NET developers. `MIT` · C#/.NET · ★2.1k · 2026-11
 - [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) - Open-source Linux server OS for self-hosting, handling service discovery, installation, network configuration, backups, and health monitoring through a commu… `MIT` · Rust · ★2k · 2026-12
+- [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) - A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines. `MIT` · Python · ★1.7k · 2026-12
 
 ## Agriculture, élevage, traçabilité
 
@@ -346,7 +346,6 @@
 
 `geo-logistique` · 74 projets · mots-clés : carte, cartographie, gps, géolocalisation, livraison, logistique, flotte, transport
 
-- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. `MIT` · JavaScript/TypeScript · ★68.1k · 2026-12
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26)  Open Computer History  Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agen… `MIT` · Rust · ★22.7k · 2026-12
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - ECCV 2026 Best Paper Award Candidate LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction. `Apache-2.0` · Python · ★19.5k · 2026-12
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
@@ -361,6 +360,7 @@
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples.… `MIT` · Python · ★9.1k · 2026-12
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Scrape data  from Google Maps. Extracts data such as the name, address, phone number, website URL, rating,  reviews number, latitude and longitude, reviews,e… `MIT` · Go · ★8.6k · 2026-12
+- [traccar/traccar](https://github.com/traccar/traccar) - Open source GPS tracking platform - self-hosted or managed, 200+ device protocols. `Apache-2.0` · Java/Gradle · ★8.3k · 2026-12
 
 ## Immobilier, gestion locative
 
@@ -373,7 +373,6 @@
 - [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in… `MIT` · JavaScript/TypeScript · ★4k · 2026-12
 - [orangecoding/fredy](https://github.com/orangecoding/fredy) - ❤️ Fredy - Find Real Estate Damn Easy - Fredy keeps searching for new apartments, houses, and flats in Europe on platforms like ImmoScout24, Immowelt, eBay K… `Apache-2.0` · JavaScript/TypeScript · ★1.7k · 2026-12
 - [aws-samples/bedrock-chat](https://github.com/aws-samples/bedrock-chat) - AWS-native chatbot using Bedrock. `MIT-0` · JavaScript/TypeScript · ★1.3k · 2026-12
-- [microrealestate/microrealestate](https://github.com/microrealestate/microrealestate) - Self-hosted property management app for landlords to manage leases, rents and receipts. `MIT` · JavaScript/TypeScript · ★1.2k · 2026-12
 - [opengeos/streamlit-geospatial](https://github.com/opengeos/streamlit-geospatial) - A multi-page streamlit app for geospatial. `MIT` · Python · ★1k · 2026-11
 - [ZacharyHampton/HomeHarvest](https://github.com/ZacharyHampton/HomeHarvest) - Python library for US property data: for sale, sold, pending, rentals, open houses and listing agents. `MIT` · Python · ★772 · 2026-11
 - [etewiah/property_web_builder](https://github.com/etewiah/property_web_builder) - Create a fully featured real estate website on Rails in minutes! ⛺. `MIT` · Ruby/Rails · ★653 · 2026-11
@@ -381,6 +380,7 @@
 - [grafana/loki](https://github.com/grafana/loki) - Horizontally scalable, multi-tenant log aggregation system designed for cloud-native environments with Prometheus-style labels and low-cost log storage. `AGPL-3.0` · Go · ★29.4k · 2026-12
 - [Qloapps/QloApps](https://github.com/Qloapps/QloApps) - QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS),… `OSL-3.0` · PHP · ★14.5k · 2026-11
 - [halcyon-video/halcyon-video](https://github.com/halcyon-video/halcyon-video) - Your Jellyfin or Plex library as a walkable 1990s video rental store, self-hosted. `GPL-3.0` · JavaScript/TypeScript · ★1k · 2026-12
+- [zornade/visura-api](https://github.com/zornade/visura-api) - Servizio API per l'estrazione automatizzata di dati catastali dal portale SISTER. `AGPL-3.0` · Python · ★683 · 2026-12
 
 ## Événements, billetterie
 
@@ -464,7 +464,7 @@
 
 ## IA, agents, assistants, LLM
 
-`ia-agents` · 1898 projets · mots-clés : ia, intelligence artificielle, agent, agents, assistant, llm, chatbot, rag
+`ia-agents` · 1898 projets · mots-clés : ia, intelligence artificielle, assistant, llm, chatbot, rag, modèle local, agent ia
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Agent Skills: Addy Osmani packaged a senior engineer's workflow so your AI coding agent stops winging it. `MIT` · JavaScript/TypeScript · ★122.7k · 2026-12
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - ECC: the agent performance optimization system that blew up overnight. `MIT` · JavaScript/TypeScript · ★316.7k · 2026-12

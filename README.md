@@ -2,7 +2,7 @@
 
 > Ne jamais commencer un projet de zéro. 4922 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le 2026-12-05 · 4922 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 1 955/1 955 sur bestgithubrepositories.com et 3 205/3 205 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le 2026-12-06 · 4922 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 1 955/1 955 sur bestgithubrepositories.com et 3 205/3 205 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -128,9 +128,9 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [every-app/open-seo](https://github.com/every-app/open-seo) - OpenSEO is an SEO tool for the people. If tools like Semrush or Ahrefs are too expensive or bloated, OpenSEO is a pay-as-you-go alternative that you actually… `MIT` · JavaScript/TypeScript · ★29.7k · 2026-12
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、… `MIT` · Python · ★22.1k · 2026-12
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion) - The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTub… `Apache-2.0` · JavaScript/TypeScript · ★18.8k · 2026-12
-- [mautic/mautic](https://github.com/mautic/mautic) - Mautic: Open Source Marketing Automation Software. `Apache-2.0` · PHP · ★11.2k · 2026-12
 - [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) - A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and… `MIT` · Python · ★7.7k · 2026-10
 - [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - Debloat macOS: turn off Apple Intelligence, analytics, ads and pop-ups. A native app and CLI, and every change can be undone. `MIT` · Swift/iOS · ★6.5k · 2026-12
+- [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents. `MIT` · Python · ★4.4k · 2026-12
 
 ### CRM, support, prise de RDV
 

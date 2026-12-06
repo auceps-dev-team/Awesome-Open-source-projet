@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-05",
+  "genere_le": "2026-12-06",
   "projets": 4922,
   "par_source": {
     "opensourceprojects.dev": 2500,
@@ -79,12 +79,12 @@
     "Elixir": 11
   },
   "par_licence": {
-    "permissive": 3241,
-    "copyleft": 663,
-    "copyleft-reseau": 432,
+    "permissive": 3228,
+    "copyleft": 664,
+    "copyleft-reseau": 431,
     "aucune": 269,
-    "non-libre": 122,
-    "inconnue": 115,
+    "non-libre": 131,
+    "inconnue": 119,
     "copyleft-faible": 80
   },
   "verifies": 4922,

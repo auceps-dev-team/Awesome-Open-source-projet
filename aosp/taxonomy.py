@@ -83,6 +83,13 @@ def lexique():
     return json.loads((DATA / "besoins.json").read_text(encoding="utf-8")).get("lexique", {})
 
 
+@lru_cache(maxsize=1)
+def ambigus():
+    """Mots qui, seuls, ne désignent aucun besoin : « agents » (d'IA ou de terrain ?), « tickets » (de support ou
+    de caisse ?). Seules leurs formes précises, rangées dans les listes « fr », déclenchent un besoin."""
+    return json.loads((DATA / "besoins.json").read_text(encoding="utf-8")).get("ambigus", [])
+
+
 def tree_node(text, topics=()):
     """Domaine tiré de la prose ; les topics GitHub ne servent qu'à classer ce que la prose laisse en « Divers »."""
     for d, s, rx in TREE:

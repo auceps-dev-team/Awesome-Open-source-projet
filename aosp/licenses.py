@@ -8,7 +8,21 @@ Trois usages possibles d'un dépôt (vocabulaire du projet) :
 Ce module n'est pas un avis juridique : il trie et signale. Un humain vérifie la licence
 du commit exact avant tout fork commercial (voir CLAUDE.md, étape « preuve »).
 """
+import hashlib
 import re
+from pathlib import Path
+
+
+def _fingerprint(data):
+    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()[:12]
+
+
+# Empreinte de ce module, enregistrée avec chaque licence lue (aosp/enrich.py) : une fiche lue par une autre
+# version de la détection est relue. Mesuré le 2026-12-06 : 4 139 fiches lues avant l'arrivée des règles
+# « vente interdite » et Markdown n'avaient jamais été relues ; l'une d'elles restait « MIT » au catalogue
+# alors que son fichier annonçait une licence non libre. Toute modification de ce fichier déclenche donc
+# la relecture des fiches qui ont un fichier de licence (≈ 5 min avec 16 processus).
+DETECTOR = _fingerprint(Path(__file__).read_bytes())
 
 # (spdx, motif) — ordre important : les plus spécifiques d'abord.
 _RULES = [
@@ -61,7 +75,10 @@ NO_SALE = re.compile(
     r"|\bnot\s+(be\s+)?(permitted|allowed)\s+to\s+(sell|resell|monetiz|use[^.]{0,40}\bcommercial)"
     r"|\b(selling|resale|reselling|monetization|commercial (use|usage|purposes?|distribution))[^.]{0,60}\b(is|are)\s+(strictly\s+)?(prohibited|forbidden|not (permitted|allowed))"
     r"|\b(prohibited|forbidden)\s+to\s+(sell|resell|monetiz)"
-    r"|\bnon[- ]?commercial\s+(use|purposes?)\s+only\b|\b(for|under)\s+(private,\s+)?non[- ]?commercial\s+(use|purposes?)\b"
+    r"|\bnon[- ]?commercial\s+(use|purposes?)\s+only\b"
+    # « … used solely for non-commercial purposes are NOT required to be licensed under the GPL » : une dispense,
+    # pas une interdiction (exception de greffons d'une GPL-3, relevée le 2026-12-06)
+    r"|\b(for|under)\s+(private,\s+)?non[- ]?commercial\s+(use|purposes?)\b(?![^.]{0,30}\b(is|are)\s+not\s+required)"
     r"|\bnon[- ]?commercial\s+(source\s+)?licen[cs]e\b|\bpersonal\s+use\s+only\b",
     re.I)
 # Logiciel fermé présenté comme tel dès le titre du fichier (les 300 premiers caractères seulement : la GPL
@@ -85,6 +102,11 @@ def _normalize_id(s):
             "BSD-3-CLAUSE": "BSD-3-Clause"}.get(s, s)
 
 NO_SALE_ID = "LicenseRef-NoSale"  # licence maison avec interdiction de vente (voir NO_SALE)
+# Licence libre citée d'abord, licence non libre citée ensuite : avis de changement de licence (« les commits
+# jusqu'à X restent sous MIT, les suivants sont sous Sustainable Use License »), ou double licence. Mesuré le
+# 2026-12-06 : un tel fichier sortait « MIT », la première licence citée, alors que le code actuel n'est plus libre.
+# Le sens du changement ne se lit pas automatiquement : la classe reste « inconnue », à lire à la main.
+MIXED_ID = "LicenseRef-Mixed"
 
 PERMISSIVE = {"MIT", "MIT-0", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "BSD-3-Clause-Clear", "BSD-4-Clause", "ISC", "0BSD", "Unlicense",
               "CC0-1.0", "CC-BY", "Zlib", "BSL-1.0", "WTFPL", "PostgreSQL", "MS-PL", "UPL-1.0", "NCSA", "AFL-3.0", "ECL-2.0",
@@ -142,9 +164,14 @@ def detect_spdx(text):
     if classify(found) == "non-libre":
         return found
     if PROPRIETARY.search(_plain(head)[:300]):
-        return PROPRIETARY_ID
+        # « sous Apache 2.0 ou AGPL, et sous licence propriétaire pour les fonctions entreprise » : open core,
+        # pas un logiciel fermé (relevé le 2026-12-06) ; seul un fichier sans licence libre reconnue est fermé
+        return MIXED_ID if found else PROPRIETARY_ID
     if restricts_sale(head):
         return NO_SALE_ID  # GPL + « vous ne pouvez pas vendre » n'est plus une licence libre
+    # une interdiction explicite (ci-dessus) l'emporte : elle classe non libre ; ici, rien ne tranche
+    if found and any(classify(spdx) == "non-libre" and rx.search(head) for spdx, rx in _RULES):
+        return MIXED_ID
     return found or "NOASSERTION"
 
 
@@ -162,7 +189,7 @@ def classify(spdx):
         return "copyleft-reseau"
     if spdx in NOT_OPEN:
         return "non-libre"
-    return "inconnue"
+    return "inconnue"  # dont MIXED_ID : licence libre et licence non libre dans le même fichier
 
 
 # Adéquation 0..1 d'une classe de licence pour un usage donné.

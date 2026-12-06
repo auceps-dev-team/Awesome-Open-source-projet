@@ -224,7 +224,6 @@
 - [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) - A self-hosted data logger for your Tesla. `AGPL-3.0` · Elixir · ★9.4k · 2026-12
 - [solidtime-io/solidtime](https://github.com/solidtime-io/solidtime) - Modern open-source time-tracking app. `AGPL-3.0` · PHP/Laravel · ★9.2k · 2026-12
 - [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) - A Flutter+Rust project which provides charts to display Linux, Unix and Windows server status and tools to manage servers. `AGPL-3.0` · Dart/Flutter/Flutter · ★9.1k · 2026-12
-- [hotheadhacker/seedbox-lite](https://github.com/hotheadhacker/seedbox-lite) - A light-weight torrent media center at one place. `MIT` · JavaScript/TypeScript · ★4.5k · 2025-08
 - [Adembc/lazyssh](https://github.com/Adembc/lazyssh) - A terminal-based SSH manager inspired by lazydocker and k9s - Written in go. `Apache-2.0` · Go · ★4k · 2025-10
 - [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) - 🔥 The free & Open Source DocuSign alternative. `AGPL-3.0` · JavaScript/TypeScript · ★7.4k · 2026-12
 - [onloc-app/onloc](https://github.com/onloc-app/onloc) - Self-hosted device tracking service for de-Googled devices. Track and share device locations in real time with friends and family, and lock down lost devices… `MIT` · JavaScript/TypeScript · ★58 · 2026-07
@@ -263,6 +262,7 @@
 - [bit-team/backintime](https://github.com/bit-team/backintime) - A comfortable and well-configurable graphical Frontend for incremental backups, with a command-line version also available. Modified files are transferred, w… `sans licence` · Python · ★2.7k · 2026-11
 - [trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit) - The Social-Engineer Toolkit (SET) repository from TrustedSec - All new versions of SET will be deployed here. `sans licence` · Python · ★15.5k · 2026-06
 - [ConvoyPanel/panel](https://github.com/ConvoyPanel/panel) - A modern platform tailored for hosting providers and enthusiasts to effortlessly interact with their servers. Seamlessly wrapping around Proxmox, Convoy is e… `LicenseRef-Proprietary` · PHP/Laravel · ★531 · 2026-11
+- [hotheadhacker/seedbox-lite](https://github.com/hotheadhacker/seedbox-lite) - A light-weight torrent media center at one place. `LicenseRef-NoSale` · JavaScript/TypeScript · ★4.5k · 2025-08
 - [rzane/docker2exe](https://github.com/rzane/docker2exe) - Convert a Docker image to an executable. `sans licence` · Go · ★2.3k · 2025-05
 - [vijay2181/k8s-500-prod-issues](https://github.com/vijay2181/k8s-500-prod-issues) - Mastering Kubernetes Operations with 500 Curated Production Incidents. `sans licence` · Non précisé · ★738 · 2025-05
 - [fatedier/frp](https://github.com/fatedier/frp) - A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. `Apache-2.0` · Go · ★111k · 2026-12
@@ -415,7 +415,7 @@
 - [lone-cloud/gerbil](https://github.com/lone-cloud/gerbil) - A desktop app for running Large Language Models locally. `AGPL-3.0` · JavaScript/TypeScript · ★480 · 2026-12
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) - GitNexus: The Zero-Server Code Intelligence Engine. `PolyForm` · JavaScript/TypeScript · ★49.1k · 2026-12
 - [serverless/serverless](https://github.com/serverless/serverless) - ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other mana… `NOASSERTION` · JavaScript/TypeScript · ★46.9k · 2026-12
-- [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) - Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. `NOASSERTION` · Dart/Flutter/Flutter · ★34.8k · 2026-12
+- [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) - Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free. `LicenseRef-NoSale` · Dart/Flutter/Flutter · ★34.8k · 2026-12
 - [HichemTab-tech/pomposer](https://github.com/HichemTab-tech/pomposer) - A fast, caching-based alternative to Composer — with global storage and shared dependencies across PHP projects. `MIT` · PHP · ★28 · 2025-11
 - [rabbitmq/rabbitmq-server](https://github.com/rabbitmq/rabbitmq-server) - Open source RabbitMQ: core server and tier 1 (built-in) plugins. `NOASSERTION` · JavaScript/TypeScript · ★14k · 2026-12
 - [clashbk/clash](https://github.com/clashbk/clash) - Clash官网各版本Clash下载地址及备份下载地址. `sans licence` · Non précisé · ★12.4k · 2026-10
@@ -507,7 +507,6 @@
 - [sql-hkr/tiny8](https://github.com/sql-hkr/tiny8) - A tiny CPU simulator written in Python. `MIT` · Python · ★1.4k · 2026-10
 - [outray-platform/outray](https://github.com/outray-platform/outray) - Opensource ngrok alternative. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-11
 - [schemahero/schemahero](https://github.com/schemahero/schemahero) - A Kubernetes operator for declarative database schema management (gitops for database schemas). `Apache-2.0` · Go · ★1.3k · 2026-11
-- [microrealestate/microrealestate](https://github.com/microrealestate/microrealestate) - Self-hosted property management app for landlords to manage leases, rents and receipts. `MIT` · JavaScript/TypeScript · ★1.2k · 2026-12
 - [liweiyi88/onedump](https://github.com/liweiyi88/onedump) - Effortless database administration tool. `MIT` · Go · ★1k · 2026-10
 - [carverauto/serviceradar](https://github.com/carverauto/serviceradar) - Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics. `Apache-2.0` · Elixir · ★941 · 2026-12
 - [teorth/erdosproblems](https://github.com/teorth/erdosproblems) - A community database for the problems on the erdosproblems.com site. `Apache-2.0` · Python · ★897 · 2026-12
@@ -561,13 +560,14 @@
 - [sassanix/Warracker](https://github.com/sassanix/Warracker) - Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules! `AGPL-3.0` · Python · ★1.6k · 2026-12
 - [Hiro420/StellaSoraData](https://github.com/Hiro420/StellaSoraData) - Datamined data for the game Stella Sora, updates automatically. `GPL-3.0` · Non précisé · ★59 · 2026-12
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) - Development at the speed of light. `BUSL-1.1` · Rust · ★25.6k · 2026-12
-- [elastic/kibana](https://github.com/elastic/kibana) - Your window into all of your data. `SSPL-1.0` · JavaScript/TypeScript · ★21.4k · 2026-12
+- [elastic/kibana](https://github.com/elastic/kibana) - Your window into all of your data. `LicenseRef-Mixed` · JavaScript/TypeScript · ★21.4k · 2026-12
 - [hicccc77/WeFlow](https://github.com/hicccc77/WeFlow) - WeFlow - 一个本地的微信聊天记录导出和年度报告应用. `CC-BY-NC` · JavaScript/TypeScript · ★16.4k · 2026-12
 - [hydra-db/hydradb](https://github.com/hydra-db/hydradb) - HydraDB: a Rust graph database that keeps all its data in S3 and speaks the Neo4j protocol. `Elastic-2.0` · Rust · ★13.1k · 2026-12
 - [IAmTomShaw/f1-race-replay](https://github.com/IAmTomShaw/f1-race-replay) - An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️. `sans licence` · Python · ★7.1k · 2026-12
 - [biolab/orange3](https://github.com/biolab/orange3) - 🍊 :barchart: :bulb: Orange: Interactive data analysis. `NOASSERTION` · Python · ★5.8k · 2026-12
 - [camunda/camunda](https://github.com/camunda/camunda) - Camunda 8 delivers scalable, on-demand process automation as a service. Camunda 8 is combined with powerful execution engines for BPMN processes and DMN deci… `sans licence` · Java/Maven · ★4.4k · 2026-12
 - [duneanalytics/spellbook](https://github.com/duneanalytics/spellbook) - SQL views for Dune. `BUSL-1.1` · Python · ★1.5k · 2026-12
+- [microrealestate/microrealestate](https://github.com/microrealestate/microrealestate) - Self-hosted property management app for landlords to manage leases, rents and receipts. `LicenseRef-NoSale` · JavaScript/TypeScript · ★1.2k · 2026-12
 - [papermark/papermark](https://github.com/papermark/papermark) - Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains. `sans licence` · JavaScript/TypeScript · ★9.5k · 2026-08
 - [hipcityreg/situation-monitor](https://github.com/hipcityreg/situation-monitor) - Real-time dashboard for monitoring global news, markets, and geopolitical events. `sans licence` · JavaScript/TypeScript/SvelteKit · ★4.2k · 2026-01
 - [rejourneyco/rejourney](https://github.com/rejourneyco/rejourney) - Lightweight Product Analytics, Session Replay, Crash/ANR/Error reporting, and Reveune Leak Prediction for web and mobile apps! `SSPL-1.0` · JavaScript/TypeScript · ★283 · 2026-12

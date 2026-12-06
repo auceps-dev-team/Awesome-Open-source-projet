@@ -68,14 +68,12 @@
 - [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) - Offline build planner for Path of Exile. `MIT` · Lua · ★5.6k · 2026-12
 - [wkentaro/gdown](https://github.com/wkentaro/gdown) - Google Drive public file downloader when curl/wget fails. `MIT` · Python · ★5.5k · 2026-11
 - [ninxsoft/Mist](https://github.com/ninxsoft/Mist) - A Mac utility that automatically downloads macOS Firmwares / Installers. `MIT` · Swift/iOS · ★5.5k · 2026-10
-- [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) - The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. `MIT` · C/C++ · ★5.4k · 2026-12
 - [dorianborian/sesame-robot](https://github.com/dorianborian/sesame-robot) - Sesame is an accessible Open-Source robotics project based on the ESP32 microcontroller system, with an emphasis on expression and movement. `Apache-2.0` · C/C++ · ★5.2k · 2026-11
 - [mitchellh/vouch](https://github.com/mitchellh/vouch) - A community trust management system based on explicit vouches to participate. `MIT` · Non précisé · ★5.2k · 2026-10
 - [taigrr/spank](https://github.com/taigrr/spank) - Slap your MacBook, it yells back. Uses Apple Silicon accelerometer via IOKit HID. `MIT` · Go · ★5k · 2026-10
 - [jendrikseipp/vulture](https://github.com/jendrikseipp/vulture) - Find dead Python code. `MIT` · Python · ★5k · 2026-11
 - [jupyterlite/jupyterlite](https://github.com/jupyterlite/jupyterlite) - Wasm powered Jupyter running in the browser 💡. `BSD-3-Clause` · JavaScript/TypeScript · ★4.9k · 2026-12
 - [ferdium/ferdium-app](https://github.com/ferdium/ferdium-app) - All your services in one place, built by the community. `Apache-2.0` · JavaScript/TypeScript · ★4.8k · 2026-11
-- [ashemag/human-atlas](https://github.com/ashemag/human-atlas) - Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views. `MIT` · JavaScript/TypeScript · ★4.7k · 2026-09
 - [ResearAI/AutoFigure-Edit](https://github.com/ResearAI/AutoFigure-Edit) - AutoFigure-Edit turns paper method sections into editable SVG figures. `MIT` · Python · ★4.4k · 2026-11
 - [archtechx/tenancy](https://github.com/archtechx/tenancy) - Automatic multi-tenancy for Laravel. No code changes needed. `MIT` · PHP · ★4.4k · 2026-12
 - [tobi/disktree](https://github.com/tobi/disktree) - Disktree shows you exactly what's eating your disk, as a visual treemap. `MIT` · Rust · ★4.4k · 2026-11
@@ -156,6 +154,7 @@
 - [AhmadIbrahiim/Website-downloader](https://github.com/AhmadIbrahiim/Website-downloader) - Download the complete source code of any website (including all assets).  Javascripts, Stylesheets, Images  using Node.js. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-08
 - [KevinXu02/aha-3d](https://github.com/KevinXu02/aha-3d) - Aha-3d: aha-3d. `Apache-2.0` · Python · ★386 · 2026-10
 - [gorhill/uBlock](https://github.com/gorhill/uBlock) - UBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. `GPL-3.0` · JavaScript/TypeScript · ★70k · 2026-12
+- [ashemag/human-atlas](https://github.com/ashemag/human-atlas) - Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views. `MIT` · JavaScript/TypeScript · ★4.7k · 2026-09
 - [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) - HFlow: open-source data pipelines for robotics teams drowning in multimodal data. `Apache-2.0` · Python · ★314 · 2026-11
 - [joshpuckett/allo](https://github.com/joshpuckett/allo) - Allo is your friendly neighborhood typeface. It’s variable in weight and roundness, with proportions and curves designed to feel warm without being too cute… `OFL-1.1` · Python · ★1.9k · 2026-12
 - [gebdag/gta2-rtx-remix](https://github.com/gebdag/gta2-rtx-remix) - RTX Remix renderer for GTA2. `MIT` · C/C++ · ★238 · 2026-10
@@ -246,6 +245,7 @@
 - [withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy) - Os-taxonomy: os-taxonomy. `ODbL-1.0` · JavaScript/TypeScript · ★7.8k · 2026-11
 - [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10) - YOLOv10: Real-Time End-to-End Object Detection NeurIPS 2024. `AGPL-3.0` · Python · ★11.3k · 2025-03
 - [leokhoa/laragon](https://github.com/leokhoa/laragon) - Laragon is a portable, isolated, fast & powerful universal development environment for PHP, Node.js, Python. It is fast, lightweight, easy-to-use and easy-to… `sans licence` · PHP · ★5.5k · 2026-12
+- [ProjectPhysX/FluidX3D](https://github.com/ProjectPhysX/FluidX3D) - The fastest and most memory efficient lattice Boltzmann CFD software, running on all GPUs and CPUs via OpenCL. Free for non-commercial use. `LicenseRef-NoSale` · C/C++ · ★5.4k · 2026-12
 - [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) - Import a 3D Model and automatically assign and export animations with Mesh2Motion. This is kind of similar to a web application like Mixamo, but I would like… `sans licence` · JavaScript/TypeScript · ★3.9k · 2026-11
 - [pret/pokeemerald](https://github.com/pret/pokeemerald) - Decompilation of Pokémon Emerald. `sans licence` · C/C++ · ★3.7k · 2026-12
 - [gedoor/legado](https://github.com/gedoor/legado) - Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。. `sans licence` · Kotlin/Android · ★47.4k · 2026-05

@@ -16,7 +16,7 @@ import sys
 import tempfile
 import urllib.request
 
-from .licenses import detect_spdx
+from .licenses import DETECTOR, detect_spdx
 from .store import ENRICHMENT, PROJECTS, read_jsonl, utf8_stdio, write_jsonl
 
 LICENSE_FILE = re.compile(r"^(licen[cs]e|copying|unlicense)([.-][\w.-]+)?$", re.I)
@@ -48,6 +48,7 @@ def enrich_git(repo):
         files = [f for f in _git(["ls-tree", "--name-only", "HEAD"], d).stdout.splitlines() if f]
         out["files"] = files[:MAX_FILES]
         lic = sorted((f for f in files if LICENSE_FILE.match(f)), key=len)
+        out["license_detector"] = DETECTOR
         if lic:
             text = _git(["show", "HEAD:" + lic[0]], d, 60).stdout
             out["license_file"] = lic[0]
@@ -116,6 +117,13 @@ def _stale(entry, key, days):
     return (dt.datetime.now(dt.timezone.utc) - when).days >= days
 
 
+def needs_git(entry, days):
+    """À relire par git : lu il y a plus de `days` jours, ou licence lue par une autre version de la détection."""
+    if _stale(entry, "git_checked_at", days):
+        return True
+    return bool(entry.get("license_file")) and entry.get("license_detector") != DETECTOR
+
+
 def main(argv=None):
     import argparse
 
@@ -145,7 +153,7 @@ def main(argv=None):
             updates += enrich_github_batch(todo[i:i + 40], token)
             print(f"github {min(i + 40, len(todo))}/{len(todo)}")
     if a.git:
-        todo = [r for r in repos if a.repo or _stale(by.get(r.lower()), "git_checked_at", a.stale_days)][: a.limit]
+        todo = [r for r in repos if a.repo or needs_git(by.get(r.lower()), a.stale_days)][: a.limit]
         with cf.ThreadPoolExecutor(a.workers) as ex:
             for n, res in enumerate(ex.map(enrich_git, todo), 1):
                 updates.append(res)

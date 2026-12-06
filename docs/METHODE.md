@@ -22,7 +22,7 @@ topics GitHub par besoin ─────┘ API de recherche                    
 
 ## Classement d'une recherche
 
-1. **Compréhension** de la requête française : besoins reconnus (`data/besoins.json`, mots `fr`), termes directs traduits par le lexique, technologies citées (`Laravel`, `Flutter`…).
+1. **Compréhension** de la requête française : besoins reconnus (`data/besoins.json`, mots `fr`), termes directs traduits par le lexique, technologies citées (`Laravel`, `Flutter`…). Un mot ambigu laissé seul (`ambigus` : « agents », « tickets ») ne déclenche aucun besoin, pas même par les motifs anglais ; seules ses formes précises comptent (« agents IA », « tickets de caisse », « système de tickets »). Mesuré le 6 décembre 2026 : « agents collecteurs » déclenchait le besoin IA, et « tickets de caisse » le support client.
 2. **Candidats** : correspondances plein texte sur les termes directs, puis sur les termes d'expansion du besoin, plus tous les projets étiquetés avec le besoin.
 3. **Score** sur 100 :
 
@@ -41,13 +41,17 @@ topics GitHub par besoin ─────┘ API de recherche                    
 
 **Pertinence minimale quand une technologie est demandée** : le candidat doit couvrir un besoin métier de la requête, ou contenir ses mots (score direct relatif ≥ 0,5). Un besoin déclenché seulement par un nom de plateforme (« android » → mobile) ne compte pas comme besoin métier : sans cette règle, une recherche « budget android » remontait des jeux et des outils de test Android.
 
-**Exclusions par défaut** : dépôts disparus ou archivés ; en usage `noyau` et `pile`, licences non libres (Elastic, BUSL, SSPL, Sustainable Use, FSL, PolyForm, Commons Clause, CC BY-NC/ND, licences maison interdisant la vente ou propriétaires) et dépôts sans licence. `--tout` les réintègre.
+**Exclusions par défaut** : dépôts disparus ou archivés ; en usage `noyau` et `pile`, licences non libres (Elastic, BUSL, SSPL, Sustainable Use, FSL, PolyForm, Commons Clause, CC BY-NC/ND, licences maison interdisant la vente ou propriétaires) et dépôts sans licence. `--tout` les réintègre, avec une alerte qui dit pourquoi ils étaient écartés (« archivé », « indisponible », licence non libre).
 
 ## Licences
 
 Détection par le texte du fichier LICENSE : on retient la licence dont le titre (ou la notice « as published by the Free Software Foundation, version 3 ») apparaît **le plus tôt** (la GPL-3 cite l'AGPL plus bas, la GPL-2 cite la « Library GPL »). Identifiant SPDX en repli. L'API GitHub prime quand elle donne un identifiant précis ; les identifiants versionnés (`CC-BY-SA-4.0`, `GPL-3.0-or-later`) sont ramenés à leur famille. Les dossiers `ee/`, `enterprise/`, `commercial/` sont signalés (open core).
 
 Une licence libre augmentée d'une clause qui interdit la vente (« you may not sell », « non-commercial use only », « personal use only ») devient `LicenseRef-NoSale` ; un fichier qui se présente comme propriétaire ou comme contrat d'utilisateur final devient `LicenseRef-Proprietary`. Les deux sont classées non libres. Contrôle du 5 décembre 2026 : aucun des 33 textes de licence connus de GitHub ne déclenche ces règles ; sur les 130 fichiers LICENSE du catalogue alors non reconnus, 21 ont été reconnus non libres, tous vérifiés à la lecture. La mise en forme Markdown d'un fichier (titre souligné de `===`, `_Version 2.0_`) est retirée avant la recherche : sans cela, une Apache 2.0 ou une GPL-3 mises en Markdown sortaient non reconnues (3 dépôts du catalogue, dont ODK Collect ; aucun changement sur les 33 textes de GitHub).
+
+Un fichier qui cite une licence libre puis une licence non libre devient `LicenseRef-Mixed`, classé « inconnue » : licence à lire à la main, avec une alerte dédiée. C'est le cas d'un avis de changement de licence (« les commits jusqu'à X restent sous MIT, les suivants sont sous Sustainable Use License »), d'un open core (« Apache 2.0 ou AGPL, et une licence propriétaire pour les fonctions entreprise ») ou de données tierces non commerciales jointes à un code MIT. Le sens d'un changement ne se lit pas automatiquement. Une interdiction de vente explicite reste prioritaire et classe le fichier non libre. Une clause qui *dispense* les usages non commerciaux d'une obligation (« plugins used solely for non-commercial purposes are not required to be licensed under the GPL ») n'est pas une interdiction. Contrôle du 6 décembre 2026 : aucun changement sur les 45 textes de licence connus de GitHub ; sur les 624 fichiers LICENSE dont le catalogue lit le texte (l'API ne donnant pas d'identifiant précis), 5 deviennent `LicenseRef-Mixed` et 2 faux « vente interdite » redeviennent GPL-3.0, tous vérifiés à la lecture.
+
+Chaque licence lue garde l'empreinte de la détection qui l'a lue (`license_detector` dans `data/enrichment.jsonl`). `enrich --git` relit toute fiche lue par une autre version, sans attendre les 30 jours. Mesuré le 6 décembre 2026 : 4 139 fiches avaient été lues avant les règles du 5 décembre et jamais relues ; 17 des 624 licences lues par le texte différaient de ce que donne la détection actuelle. Neuf d'entre elles étaient affichées permissives alors que leur fichier interdit la vente, dont un logiciel de gestion locative passé à une licence non libre en février 2026. Ces 17 fiches ont été relues ; les autres le seront à la prochaine mise à jour.
 
 | Classe | Exemples | Noyau (fork commercial) |
 |---|---|---|

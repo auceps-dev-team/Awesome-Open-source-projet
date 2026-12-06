@@ -13,7 +13,7 @@ from contextlib import redirect_stderr
 from pathlib import Path
 from unittest import mock
 
-from aosp import build, evaluate, fetch, index, journal, licenses, readme, scrape, search, store, taxonomy
+from aosp import build, enrich, evaluate, fetch, index, journal, licenses, readme, scrape, search, store, taxonomy
 from aosp.dom import parse
 from aosp.sources import CURATED, adet, bgr, ghtopics, github_slug, osp, stars_to_int
 
@@ -254,6 +254,12 @@ class TestSearch(unittest.TestCase):
         self.assertEqual(search.warnings(p, "noyau", today=dt.date(2025, 2, 1)), [])
         alerts = search.warnings(p, "noyau", today=dt.date(2026, 12, 5))
         self.assertTrue(any("peu actif" in a for a in alerts))
+        # visible seulement avec --tout : l'alerte doit dire « archivé », pas seulement « peu actif »
+        archived = search.warnings(dict(p, archive=True), "noyau", today=dt.date(2026, 12, 5))
+        self.assertTrue(any(a.startswith("archivé") for a in archived), archived)
+        self.assertFalse(any("peu actif" in a for a in archived), archived)
+        gone = search.warnings(dict(p, disponible=False), "noyau", today=dt.date(2025, 2, 1))
+        self.assertTrue(any(a.startswith("indisponible") for a in gone), gone)
         with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as cm:
             search.main(["facturation", "--profil", "profil-inexistant-xyz"])
         self.assertEqual(cm.exception.code, 2)
@@ -619,6 +625,43 @@ class TestLicenceClauses(unittest.TestCase):
         self.assertEqual(licenses.detect_spdx("Foo Proprietary License\nCopyright 2025. All rights reserved."), licenses.PROPRIETARY_ID)
         self.assertEqual(licenses.detect_spdx("# Foo End User License Agreement\nEffective date"), licenses.PROPRIETARY_ID)
 
+    def test_licence_change_notice_is_not_the_first_licence(self):
+        # Mesuré le 2026-12-06 : un LICENSE.md qui annonce un changement de licence sortait « MIT », la première
+        # licence citée, alors que le code actuel n'est plus libre (l'API GitHub, elle, rendait NOASSERTION).
+        notice = ("<sub>« All commits up to and including commit 479d0ad, dated December 9, 2025, remain licensed under the "
+                  "MIT License.</br>\nAll commits beginning with commit a95d44d, dated February 11, 2026, are distributed "
+                  "under the Sustainable Use License (SUL). »</sub>\n\n<h3>V2 SUSTAINABLE USE LICENCE</h3>\n\n## 1. Definitions\n")
+        self.assertEqual(licenses.detect_spdx(notice), licenses.MIXED_ID)
+        self.assertEqual(licenses.classify(licenses.MIXED_ID), "inconnue")
+        self.assertEqual(licenses.fit("inconnue", "noyau"), 0.0)
+        alerts = search.warnings({"licence": licenses.MIXED_ID, "licence_classe": "inconnue"}, "noyau")
+        self.assertTrue(any("non libre" in a for a in alerts), alerts)
+        busl = "Business Source License 1.1\n\nChange Date: 2030-01-01\nChange License: Apache License, Version 2.0"
+        self.assertEqual(licenses.detect_spdx(busl), "BUSL-1.1", "licence non libre citée d'abord : elle reste")
+        dual = "MIT License\n\nPermission is hereby granted, free of charge ... Also available under the Apache License, Version 2.0"
+        self.assertEqual(licenses.detect_spdx(dual), "MIT", "deux licences libres : la première citée")
+        no_sale = notice + "\nYou may not sell the Software or use it for commercial purposes.\n"
+        self.assertEqual(licenses.detect_spdx(no_sale), licenses.NO_SALE_ID, "une interdiction explicite tranche : non libre")
+        open_core = ("Copyright (c) Foo Inc. Every file is variously licensed under the Apache License Version 2.0, or the "
+                     "AGPLv3 License, and a proprietary license for certain enterprise features.")
+        self.assertEqual(licenses.detect_spdx(open_core), licenses.MIXED_ID, "open core : pas un logiciel fermé")
+        plugins = ("GNU GENERAL PUBLIC LICENSE\nVersion 3, 29 June 2007\n...\nPlugin exception. Plugins that are developed, "
+                   "distributed, or used solely for non-commercial purposes are NOT required to be licensed under the GNU GPLv3.")
+        self.assertEqual(licenses.detect_spdx(plugins), "GPL-3.0", "une dispense n'est pas une interdiction de vendre")
+
+    def test_licences_read_by_another_detector_are_read_again(self):
+        # Mesuré le 2026-12-06 : des licences lues avant une nouvelle règle de détection n'étaient jamais relues
+        # (revérification tous les 30 jours seulement), et le catalogue gardait l'ancien verdict.
+        now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        fresh = {"repo": "a/b", "git_checked_at": now, "license_file": "LICENSE", "license_detector": licenses.DETECTOR}
+        self.assertFalse(enrich.needs_git(fresh, 30))
+        self.assertTrue(enrich.needs_git(dict(fresh, license_detector="0123456789ab"), 30))
+        self.assertTrue(enrich.needs_git({k: v for k, v in fresh.items() if k != "license_detector"}, 30))
+        self.assertFalse(enrich.needs_git(dict(fresh, license_file=None, license_detector=None), 30), "pas de licence à relire")
+        self.assertTrue(enrich.needs_git(None, 30))
+        self.assertTrue(enrich.needs_git(dict(fresh, git_checked_at="2026-01-01T00:00:00Z"), 30))
+        self.assertEqual(licenses._fingerprint(b"a\r\nb\r\n"), licenses._fingerprint(b"a\nb\n"), "CRLF de Windows ignoré")
+
     def test_standard_sentences_are_not_restrictions(self):
         """Tournures des licences standard voisines d'une interdiction (contrôle fait le 2026-12-05 sur les 33 textes
         de « gh api licenses » : aucun ne déclenche le détecteur ; ces phrases en sont les plus proches)."""
@@ -671,6 +714,54 @@ class TestHouseholdTaxonomy(unittest.TestCase):
         self.assertIn("boutique", taxonomy.needs_for("Headless shop for small brands", ["shopping-cart"]))
         self.assertIn("facturation", taxonomy.needs_for("Expense management and expense reports for teams"))
         self.assertEqual(taxonomy.tree_node("Online shopping cart for small shops")[1], "E-commerce & boutique")
+
+
+class TestAmbiguousWords(unittest.TestCase):
+    """« agents » et « tickets » seuls ne disent pas le besoin (relevé le 2026-12-06)."""
+
+    def needs(self, q):
+        return search.understand(q)["needs"]
+
+    def test_human_agents_are_not_ai(self):
+        for q in ("collecte des taxes par des agents collecteurs", "agents de terrain qui encaissent les paiements",
+                  "gestion des agents de sécurité et de leurs présences"):
+            self.assertNotIn("ia-agents", self.needs(q), q)
+        guards = self.needs("planning des agents de sécurité")
+        self.assertNotIn("securite", guards, "sécurité des personnes, pas informatique")
+        self.assertNotIn("ia-agents", guards)
+        self.assertIn("rh", self.needs("gestion des agents de sécurité et de leurs présences"))
+        for q in ("agents IA pour répondre aux clients", "framework for AI agents", "plateforme multi-agents",
+                  "assistant LLM local", "ia-agents"):
+            self.assertIn("ia-agents", self.needs(q), q)
+        self.assertIn("securite", self.needs("audit de sécurité et authentification"))
+
+    def test_ticket_senses(self):
+        caisse = self.needs("impression des tickets de caisse")
+        self.assertIn("caisse-stock", caisse)
+        self.assertNotIn("support-client", caisse)
+        self.assertNotIn("support-client", self.needs("tickets ou reçus remis par les collecteurs"))
+        self.assertIn("support-client", self.needs("système de tickets pour le service informatique"))
+        self.assertIn("evenements", self.needs("vente de billets pour un concert"))
+
+    def test_faults_and_complaints_are_support(self):
+        u = search.understand("suivi des pannes et réclamations des abonnés d'un fournisseur d'accès internet")
+        self.assertEqual(u["needs"], ["support-client"])
+        for t in ("subscribers", "isp", "complaints"):
+            self.assertIn(t, u["direct"])
+
+    def test_lexicon_expressions_trigger_their_need(self):
+        # Mesuré le 2026-12-06 : masquées par le lexique, « gestion de stock » ou « gestion de projet » employées
+        # seules ne déclenchaient aucun besoin. Une expression nouvelle doit en déclencher un, ou figurer ici.
+        sans_besoin = {"petit budget", "faible budget", "budget serre", "budget limite",  # contraintes, pas des besoins
+                       "agent de securite", "agents de securite", "fournisseur d'acces", "fournisseur d'acces internet"}
+        for k in taxonomy.lexique():
+            if " " in k and k not in sans_besoin:
+                self.assertTrue(search.understand(k)["needs"], k)
+
+    def test_ambiguous_words_never_trigger_alone(self):
+        for b in taxonomy.besoins():
+            for w in b["fr"]:
+                self.assertNotIn(w, taxonomy.ambigus(), f"« {w} » est ambigu : le placer dans une expression précise")
 
 
 class TestPlatformRelevance(unittest.TestCase):

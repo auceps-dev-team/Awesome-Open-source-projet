@@ -83,7 +83,6 @@
 - [HeliBorg/HeliBoard](https://github.com/HeliBorg/HeliBoard) - Privacy-conscious, fully offline open-source Android keyboard with customizable layouts, themes, multilingual typing, and dictionary support. `GPL-3.0` · Kotlin/Android/Gradle · ★6.8k · 2026-11
 - [ayn2op/discordo](https://github.com/ayn2op/discordo) - A lightweight, secure, and feature-rich Discord terminal (TUI) client. `GPL-3.0` · Go · ★5.9k · 2026-11
 - [ShipSecAI/studio](https://github.com/ShipSecAI/studio) - Workflow automation for Security Teams. `Apache-2.0` · JavaScript/TypeScript · ★379 · 2026-05
-- [TechUnRestricted/WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) - Open-source Windows USB installer creator for macOS, supporting UEFI and Legacy BIOS, Windows 11 requirement bypass, and EFI support for older Windows versions. `GPL-3.0` · C/C++ · ★5k · 2026-09
 - [CachyOS/linux-cachyos](https://github.com/CachyOS/linux-cachyos) - Enhanced Linux kernels for Arch-based systems with multiple CPU schedulers (BORE, EEVDF, BMQ), advanced compiler optimizations, and hardware-specific tuning. `GPL-3.0` · Shell · ★5k · 2026-12
 - [derv82/wifit3](https://github.com/derv82/wifit3) - Wifite got a full rewrite and it's actually cross-platform now. `GPL-2.0` · Python · ★3.9k · 2026-12
 - [wojciech-kulik/FlashSpace](https://github.com/wojciech-kulik/FlashSpace) - Blazingly-fast virtual workspace manager for macOS that replaces native Spaces. Assign apps to workspaces, switch instantly with hotkeys, across multiple dis… `GPL-3.0` · Swift/iOS · ★3.6k · 2026-10
@@ -102,6 +101,7 @@
 - [gpg/gnupg](https://github.com/gpg/gnupg) - GNU Privacy Guard is a complete and free implementation of the OpenPGP standard. It allows users to encrypt and sign files securely and is widely used in pri… `GPL-3.0` · C/C++ · ★1k · 2026-12
 - [cinnyapp/cinny](https://github.com/cinnyapp/cinny) - Modern, lightweight Matrix chat client focused on simplicity, elegance, and security. `AGPL-3.0` · JavaScript/TypeScript · ★4k · 2026-12
 - [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Next generation web scanner. `GPL-2.0` · Ruby · ★7.1k · 2026-04
+- [TechUnRestricted/WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) - Open-source Windows USB installer creator for macOS, supporting UEFI and Legacy BIOS, Windows 11 requirement bypass, and EFI support for older Windows versions. `GPL-3.0` · C/C++ · ★5k · 2026-09
 - [veops/oneterm](https://github.com/veops/oneterm) - Provide secure access and control over all infrastructure. `AGPL-3.0` · Go · ★2k · 2026-11
 - [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - Tirreno is your product's security layer. Event tracking, risk scoring and threat detection for your system. `AGPL-3.0` · PHP · ★1.6k · 2026-12
 - [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) - Discover in-depth details of any domain with just a few clicks. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★1.6k · 2026-11

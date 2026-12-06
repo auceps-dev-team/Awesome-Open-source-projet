@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre et le nom des projets ; un topic GitHub compte s'il commence par un motif, sauf s'il figure dans 'topics_exclus' (étiquettes trop générales, relevées le 2026-12-05 sur le catalogue enrichi). Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin. « topics_github » : topics GitHub choisis à la main pour la source github-topics (aosp/sources/ghtopics.py), en évitant les topics ambigus (« pos », « survey », « data-collection ») et ceux que dominent les bibliothèques pour développeurs quand le besoin est un logiciel fini (« form-builder » : 15 dépôts sur 20 au-dessus de 500 étoiles, relevé le 2026-12-05).",
+ "_lisez_moi": "Besoins métier. 'fr' = mots qu'un client ou un chef de projet emploie (servent à comprendre la requête) ; 'en' = motifs (regex) cherchés dans la description, le titre et le nom des projets ; un topic GitHub compte s'il commence par un motif, sauf s'il figure dans 'topics_exclus' (étiquettes trop générales, relevées le 2026-12-05 sur le catalogue enrichi). Un projet peut répondre à plusieurs besoins. Ajoutez un besoin ici, puis lancez `python -m aosp build`. 'lexique' traduit les mots français fréquents vers l'anglais des dépôts (termes directs, plus forts que l'expansion par besoin). 'termes' (facultatif) donne les mots d'expansion de la recherche quand les motifs 'en' sont trop précis pour en fournir de bons ; sans 'termes', les mots sont extraits des motifs. Un mot 'fr' ne déclenche qu'un seul besoin. « topics_github » : topics GitHub choisis à la main pour la source github-topics (aosp/sources/ghtopics.py), en évitant les topics ambigus (« pos », « survey », « data-collection ») et ceux que dominent les bibliothèques pour développeurs quand le besoin est un logiciel fini (« form-builder » : 15 dépôts sur 20 au-dessus de 500 étoiles, relevé le 2026-12-05). 'ambigus' : mots qui, seuls, ne désignent aucun besoin, pas même par les motifs anglais ; seules leurs formes précises comptent, placées dans 'fr' (« agents IA », « tickets de caisse », « système de tickets »). Mesuré le 2026-12-06 : « agents collecteurs » ou « agents de sécurité » déclenchaient le besoin IA, « tickets de caisse » le support client.",
  "besoins": [
   {
    "id": "facturation",
@@ -164,7 +164,11 @@
     "entrepôt",
     "pharmacie",
     "quincaillerie",
-    "superette"
+    "superette",
+    "ticket de caisse",
+    "tickets de caisse",
+    "gestion de stock",
+    "gestion des stocks"
    ],
    "en": [
     "\\bpos\\b",
@@ -197,7 +201,8 @@
     "commercial",
     "vente",
     "ventes",
-    "fidélité"
+    "fidélité",
+    "gestion commerciale"
    ],
    "en": [
     "\\bcrm\\b",
@@ -219,11 +224,30 @@
    "fr": [
     "support",
     "service client",
-    "ticket",
-    "tickets",
     "assistance",
     "chat",
-    "boîte de réception partagée"
+    "boîte de réception partagée",
+    "système de tickets",
+    "gestion des tickets",
+    "gestion de tickets",
+    "suivi des tickets",
+    "ticket de support",
+    "tickets de support",
+    "ticket d'incident",
+    "tickets d'incident",
+    "helpdesk",
+    "help desk",
+    "service desk",
+    "centre d'assistance",
+    "réclamation",
+    "réclamations",
+    "plainte",
+    "plaintes",
+    "panne",
+    "pannes",
+    "incident",
+    "incidents",
+    "réception partagée"
    ],
    "en": [
     "helpdesk",
@@ -294,7 +318,8 @@
     "messages",
     "bot",
     "chatbot",
-    "relance automatique"
+    "relance automatique",
+    "boîte de réception"
    ],
    "en": [
     "whatsapp",
@@ -436,7 +461,8 @@
     "podcast",
     "radio",
     "note vocale",
-    "langues locales"
+    "langues locales",
+    "notes vocales"
    ],
    "en": [
     "video",
@@ -509,7 +535,8 @@
     "écoles",
     "élève",
     "élèves",
-    "étudiant"
+    "étudiant",
+    "gestion scolaire"
    ],
    "en": [
     "school",
@@ -651,7 +678,8 @@
     "locataire",
     "propriétaire",
     "syndic",
-    "résidence meublée"
+    "résidence meublée",
+    "gestion locative"
    ],
    "en": [
     "real estate",
@@ -712,7 +740,8 @@
     "ong",
     "don",
     "dons",
-    "adhérent"
+    "adhérent",
+    "gestion des membres"
    ],
    "en": [
     "membership",
@@ -742,7 +771,8 @@
     "pointage",
     "congés",
     "recrutement",
-    "paie"
+    "paie",
+    "présences"
    ],
    "en": [
     "\\bhr\\b",
@@ -774,7 +804,8 @@
     "wiki",
     "base de connaissances",
     "documentation",
-    "équipe"
+    "équipe",
+    "gestion de projet"
    ],
    "en": [
     "project management",
@@ -795,13 +826,28 @@
    "fr": [
     "ia",
     "intelligence artificielle",
-    "agent",
-    "agents",
     "assistant",
     "llm",
     "chatbot",
     "rag",
-    "modèle local"
+    "modèle local",
+    "agent ia",
+    "agents ia",
+    "agent d'ia",
+    "agents d'ia",
+    "ai agent",
+    "ai agents",
+    "agent llm",
+    "agents llm",
+    "agent intelligent",
+    "agents intelligents",
+    "agent conversationnel",
+    "agents conversationnels",
+    "agent autonome",
+    "agents autonomes",
+    "agentique",
+    "multi-agent",
+    "multi-agents"
    ],
    "en": [
     "\\bagents?\\b",
@@ -1095,6 +1141,33 @@
   "acompte": "deposit",
   "salons": "salon",
   "coiffure": "hair salon",
-  "mobile money": "mobile money"
- }
+  "mobile money": "mobile money",
+  "presences": "attendance",
+  "agent ia": "ai agent",
+  "agents ia": "ai agents",
+  "agent de securite": "security guard",
+  "agents de securite": "security guards",
+  "gardiennage": "security guard services",
+  "collecteur": "collector",
+  "collecteurs": "collectors",
+  "ticket de caisse": "receipt pos",
+  "tickets de caisse": "receipts pos",
+  "abonne": "subscriber",
+  "abonnes": "subscribers",
+  "fournisseur d'acces": "isp internet provider",
+  "fournisseur d'acces internet": "isp internet service provider",
+  "fai": "isp",
+  "panne": "fault outage",
+  "pannes": "faults outages",
+  "reclamation": "complaint",
+  "reclamations": "complaints",
+  "plainte": "complaint",
+  "plaintes": "complaints"
+ },
+ "ambigus": [
+  "agent",
+  "agents",
+  "ticket",
+  "tickets"
+ ]
 }

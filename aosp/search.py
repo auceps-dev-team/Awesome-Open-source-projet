@@ -72,6 +72,7 @@ def understand(query, tech=None):
     for k in sorted(lex_multi, key=len, reverse=True):  # une expression du lexique masque ses mots pour les besoins
         if k not in dict(kws):
             rest_n = re.sub(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", " " + k.replace(" ", "_") + " ", rest_n)
+    masked = rest_n  # requête où les expressions du lexique sont figées (« agents_de_securite »)
     found, triggers = [], {}
     for k, bid in kws:
         rx = r"(?<![a-z0-9_])" + re.escape(k) + r"(?![a-z0-9_])"
@@ -80,6 +81,14 @@ def understand(query, tech=None):
             found.append((m.start(), bid))
             triggers.setdefault(bid, set()).add(k)
             rest_n = re.sub(rx, " ", rest_n)
+    # Un mot ambigu resté seul ne déclenche rien, pas même par les motifs anglais des besoins : mesuré le
+    # 2026-12-06, « agents collecteurs » déclenchait le besoin IA par « \bagents?\b ». Ses formes précises
+    # (« agents IA », « tickets de caisse ») ont été consommées juste au-dessus. Il reste un terme direct.
+    for w in taxonomy.ambigus():
+        rest_n = re.sub(r"(?<![a-z0-9_])" + re.escape(norm(w)) + r"(?![a-z0-9_])", " ", rest_n)
+    # Une expression du lexique masquée plus haut (« agents_de_securite ») ne doit pas non plus déclencher un
+    # besoin par un motif anglais sans borne de mot : « secur » y trouvait la cybersécurité (mesuré le 2026-12-06).
+    rest_n = re.sub(r"\S*_\S*", " ", rest_n)
     first_pos = {}
     for pos, bid in found:
         first_pos[bid] = min(pos, first_pos.get(bid, pos))
@@ -87,7 +96,8 @@ def understand(query, tech=None):
     ordered = found + [b["id"] for b in taxonomy.besoins() if b["id"] not in found]
     by_id = {b["id"]: b for b in taxonomy.besoins()}
     for b in (by_id[i] for i in ordered):
-        if (b["id"] in found or re.search(r"(?<![a-z0-9-])" + re.escape(b["id"]) + r"(?![a-z0-9-])", q)
+        # l'identifiant tapé tel quel (« securite »), mais pas à l'intérieur d'une expression du lexique
+        if (b["id"] in found or re.search(r"(?<![a-z0-9_-])" + re.escape(b["id"]) + r"(?![a-z0-9_-])", masked)
                 or b["_rx"].search(rest_n)):  # requête en anglais
             needs.append(b["id"])
             expanded += b.get("termes") or [t for pat in b["en"] for t in _plain_terms(pat)]
@@ -198,10 +208,18 @@ def warnings(p, usage, today=None):
         w.append("AGPL/OSL : publier le code modifié aux utilisateurs du SaaS")
     if p["licence_classe"] in ("non-libre", "aucune"):
         w.append("pas de produit commercial : lecture seule")
-    if p["licence_classe"] == "inconnue":
+    if p.get("licence") == licenses.MIXED_ID:
+        w.append("licence libre et licence non libre dans le même fichier (changement de licence ?) : lire celle du commit visé")
+    elif p["licence_classe"] == "inconnue":
         w.append("licence à lire à la main")
-    if p.get("dernier_commit") and activity(p, today) <= 0.5:
+    # Archivé ou introuvable : caché par défaut, visible avec --tout. L'alerte doit dire pourquoi ; mesuré le
+    # 2026-12-06, un dépôt archivé ne portait que « peu actif », puisque activity() le met à zéro.
+    if p.get("archive"):
+        w.append(f"archivé : plus maintenu (dernier commit {p.get('dernier_commit') or 'inconnu'})")
+    elif p.get("dernier_commit") and activity(p, today) <= 0.5:
         w.append(f"peu actif (dernier commit {p['dernier_commit']})")
+    if p.get("disponible") is False:
+        w.append("indisponible : dépôt introuvable ou inaccessible")
     if p.get("hebergement") == "lourd":
         w.append("ressources serveur importantes (GPU/cluster)")
     return w

@@ -181,5 +181,5 @@ Le dépôt Awesome-Open-source-projet est **public**. N'y recopie jamais le proj
 - Score sur 100 : pertinence 45 %, licence 15 %, activité 15 %, popularité 10 %, pile technique 10 %, présence dans au moins deux sélections (sites, liste awesome) 5 %.
 - L'activité du score vient de la date du dernier push, commits de robots compris : un dépôt que seuls Renovate ou Dependabot font bouger y paraît actif. Seule la commande 5 de la phase 4 dit si des humains font vivre le projet.
 - `★?` : étoiles inconnues (dépôt pas encore enrichi par l'API GitHub).
-- Alertes `!` : open core, AGPL/OSL en SaaS, licence non reconnue, projet peu actif, hébergement lourd. Elles doivent figurer dans la recommandation.
+- Alertes `!` : open core, AGPL/OSL en SaaS, licence non reconnue, licence libre et non libre dans le même fichier (changement de licence probable), projet peu actif, archivé ou indisponible (visibles avec `--tout`), hébergement lourd. Elles doivent figurer dans la recommandation.
 - La classe de licence est un tri automatique, pas un avis juridique.
