@@ -312,7 +312,8 @@ def brief(res, profile=None):
              f"techno : {', '.join(u['techs']) or 'libre'} · {res['candidats']} candidats examinés.", "",
              "## 1. Que ferait un expert ?", "",
              "Il ne part pas de zéro : il prend le dépôt le plus proche du besoin, vérifie que la licence permet l'usage visé, "
-             "lit son modèle de données et son déploiement, puis décide en moins d'une journée. Candidats :", "",
+             "lit son modèle de données et son déploiement, puis décide en moins d'une journée. Le score ordonne, il ne prouve pas "
+             "la pertinence : classer chaque candidat (répond, voisin, hors sujet) en lisant son dépôt. Candidats :", "",
              "| # | Dépôt | Score | Licence | Techno | Étoiles | Dernier commit | Alertes |", "|---|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rs[:5], 1):
         p = r["projet"]
@@ -330,12 +331,12 @@ def brief(res, profile=None):
               f"- Relancer avec d'autres mots : {', '.join(u['terms'][:10]) or '—'} ; et avec `--usage reference` pour voir les sources d'inspiration sous licence fermée.",
               "- Ouvrir les forks actifs et les issues récentes des 3 candidats (signal de maintenance réel).",
               "- Prototype de 2 heures sur le n°1 : installer, créer une donnée, mesurer la RAM consommée.",
-              "- Chercher hors de ce catalogue (topics GitHub du n°1) si aucun score ne dépasse 70.", "",
+              "- Chercher aussi hors de ce catalogue (recherche GitHub par topics et par description, modules des grands écosystèmes) : il ne contient pas tout.", "",
               "## 4. Quelle preuve ni l'outil ni vous ne pouvez fournir aujourd'hui ?", "",
               "Que ce choix fera gagner du temps et sera vendu. Seuls l'usage et le client le prouveront. Enregistrez la décision maintenant "
               "et fermez-la à la livraison :", "",
               "```bash", f'python -m aosp journal add --projet "<nom du produit>" --requete "{res["requete"]}" '
-              f'--choisi {top[0]["projet"]["repo"] if top else "<owner/repo>"} --usage {res["usage"]} --raison "<pourquoi>"',
+              f'--choisi <owner/repo retenu après vérification> --usage {res["usage"]} --raison "<pourquoi>"',
               'python -m aosp journal close <id> --issue adopte --jours-mvp <N> --note "<ce qui a vraiment servi>"', "```"]
     return "\n".join(lines) + "\n"
 

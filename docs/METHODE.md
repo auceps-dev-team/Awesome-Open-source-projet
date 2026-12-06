@@ -37,6 +37,8 @@ topics GitHub par besoin ─────┘ API de recherche                    
 
 **Multiplicateurs** appliqués au score total : × 0,8 quand une technologie est demandée (dans la requête, comme « android », ou par `--tech`) et que le dépôt ne l'utilise pas ; × 0,85 en usage `noyau` pour une licence restée « inconnue ».
 
+**Le score ordonne, il ne prouve pas la pertinence.** La part « termes directs » est relative au meilleur candidat de la liste, et 55 % du score ne dépend pas de la requête : quand le catalogue n'a rien sur un sujet, le moins mauvais candidat peut dépasser 80/100 (mesuré le 5 décembre 2026 : un CRM à 84,5 pour une demande que rien dans le catalogue ne couvre). Les besoins attachés aux projets viennent aussi de mots-clés (un outil de build nommé « farm » est étiqueté agriculture). Le tri entre vrais et faux candidats revient donc à la lecture des dépôts : c'est la phase 3 du skill `find-reference`.
+
 **Pertinence minimale quand une technologie est demandée** : le candidat doit couvrir un besoin métier de la requête, ou contenir ses mots (score direct relatif ≥ 0,5). Un besoin déclenché seulement par un nom de plateforme (« android » → mobile) ne compte pas comme besoin métier : sans cette règle, une recherche « budget android » remontait des jeux et des outils de test Android.
 
 **Exclusions par défaut** : dépôts disparus ou archivés ; en usage `noyau` et `pile`, licences non libres (Elastic, BUSL, SSPL, Sustainable Use, FSL, PolyForm, Commons Clause, CC BY-NC/ND, licences maison interdisant la vente ou propriétaires) et dépôts sans licence. `--tout` les réintègre.

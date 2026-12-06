@@ -5,4 +5,4 @@ argument-hint: <besoin en français> [--tech X] [--usage noyau|pile|reference]
 
 Utilise le skill `find-reference` pour ce besoin : $ARGUMENTS
 
-Commence par les 4 questions de direction, lance `python -m aosp brief` puis une variante avec `find`, vérifie la licence des 3 premiers candidats sur leur dépôt, recommande-en un avec ses risques, et propose la commande `journal add` à exécuter une fois mon choix validé.
+Suis ses phases dans l'ordre : qualifie le besoin et pose-moi les questions décisives, cherche dans le catalogue et hors de lui, écarte les faux positifs, vérifie les candidats sur leur dépôt (licence et son historique, modèle de données, activité), puis recommande un départ ou dis qu'il n'y a rien de solide, avec le périmètre cherché. Propose la commande `journal add` une fois mon choix validé.

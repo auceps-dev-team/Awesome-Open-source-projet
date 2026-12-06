@@ -17,16 +17,17 @@ Puis applique ces réponses dans le travail. Avant de déclarer la tâche termin
 
 Quand l'utilisateur demande un nouveau produit, module ou fonctionnalité d'ampleur :
 
-1. Lance le skill `find-reference` (ou la commande `/reference <besoin>`). À défaut :
+1. Lance le skill `find-reference` (ou la commande `/reference <besoin>`). Il commence par **qualifier le besoin** : lectures possibles de la demande, questions décisives à l'utilisateur, questions métier cachées (droit, paiement, données). À défaut du skill :
    ```bash
    python -m aosp brief "<besoin en français>" --profil auceps          # fiche de départ en 4 questions
    python -m aosp find "<besoin>" --usage noyau|pile|reference --json   # résultats bruts
    ```
-2. Présente les 3 meilleurs candidats avec licence, activité, pile technique et alertes, et recommande-en un. Dis pourquoi les autres sont écartés.
-3. **Vérifie la licence du commit exact** avant tout fork commercial (fichier LICENSE du commit, dossiers `ee/` ou `enterprise/`, clauses d'attribution). La classe de licence du catalogue est un tri automatique, pas un avis juridique.
-4. Consigne la décision : `python -m aosp journal add --projet ... --requete ... --choisi owner/repo --usage ... --raison ...`. À la livraison ou à l'abandon : `python -m aosp journal close <id> --issue adopte|abandonne|remplace --jours-mvp N --note ...`. Le journal est privé (`~/.aosp/references.jsonl` ou `AOSP_JOURNAL`), hors de ce dépôt.
-5. Si aucun candidat ne dépasse 70/100, dis-le, propose une recherche hors catalogue (topics GitHub du meilleur candidat) et seulement ensuite un départ de zéro justifié.
-6. **Ce dépôt est public.** N'y recopie jamais le projet de l'utilisateur (nom, client, description, requête exacte, mention d'un « vrai projet ») : ni fichier, ni message de commit, ni issue. Une amélioration du catalogue tirée d'un projet réel se décrit comme un besoin générique.
+2. Cherche **aussi hors du catalogue** (recherche GitHub par topics et par description, modules des grands écosystèmes) : le catalogue ne contient pas tout.
+3. **Le score ordonne, il ne prouve pas.** Un dépôt hors sujet peut dépasser 80/100 quand le catalogue n'a rien sur le sujet. Classe chaque candidat (répond, voisin, hors sujet) en lisant sa description, son README et son modèle de données.
+4. Présente les 3 meilleurs candidats qui répondent, avec licence, activité, pile technique et alertes, et recommande-en un. Dis pourquoi les autres sont écartés. Si aucun ne répond, dis-le, avec le périmètre cherché, avant d'envisager un départ de zéro.
+5. **Vérifie la licence du commit exact** avant tout fork commercial : fichier LICENSE du commit et son historique (une licence peut avoir changé), dossiers `ee/` ou `enterprise/`, marque déposée, clauses d'attribution. La classe de licence du catalogue est un tri automatique, pas un avis juridique.
+6. Consigne la décision : `python -m aosp journal add --projet ... --requete ... --choisi owner/repo --usage ... --raison ...`. À la livraison ou à l'abandon : `python -m aosp journal close <id> --issue adopte|abandonne|remplace --jours-mvp N --note ...`. Le journal est privé (`~/.aosp/references.jsonl` ou `AOSP_JOURNAL`), hors de ce dépôt.
+7. **Ce dépôt est public.** N'y recopie jamais le projet de l'utilisateur (nom, client, description, requête exacte, mention d'un « vrai projet ») : ni fichier, ni message de commit, ni issue. Une amélioration du catalogue tirée d'un projet réel se décrit comme un besoin générique.
 
 Usages : `noyau` = forker et vendre (licences non libres et dépôts sans licence exclus) ; `pile` = dépendance ; `reference` = s'inspirer sans copier de code.
 
