@@ -22,7 +22,7 @@ Les commandes `gh` des phases 2 et 4 se lancent dans bash (Git Bash sous Windows
 
 ## Phase 1 : qualifier le besoin, avant toute recherche
 
-1. **Remplis la fiche de besoin.** Marque chaque ligne *dit* (par l'utilisateur), *déduit* (ton hypothèse, écrite) ou *inconnu*.
+1. **Remplis les 7 lignes de la fiche de besoin, toutes.** Marque chaque ligne *dit* (par l'utilisateur), *déduit* (ton hypothèse, écrite) ou *inconnu*. Une ligne sans information porte « inconnu » ; elle ne disparaît pas, car une ligne absente est une question qu'on a oublié de se poser.
 
    | Ligne | Question |
    |---|---|
@@ -94,7 +94,7 @@ Le catalogue vient de sélections éditoriales et de topics GitHub à 500 étoil
 
 ## Phase 4 : vérifier sur le dépôt lui-même
 
-Pour les 3 meilleurs candidats qui **répondent**, ou les voisins s'il n'y en a pas. Le catalogue peut avoir 30 jours de retard : le dépôt fait foi. Commandes testées le 5 décembre 2026 :
+Pour les 3 meilleurs candidats qui **répondent**, ou les voisins s'il n'y en a pas. Le catalogue peut avoir 30 jours de retard : le dépôt fait foi. Commandes testées le 5 décembre 2026 ; les commandes 3, 5 et 7 ont été revues le 6 décembre 2026 sur une dizaine de dépôts réels :
 
 ```bash
 R=owner/repo
@@ -103,24 +103,29 @@ gh api repos/$R --jq '{etoiles: .stargazers_count, archive: .archived, push: .pu
 # 2. Historique de la licence : la licence qui compte est celle du commit que l'on forke
 P=$(gh api repos/$R/license --jq .path)
 gh api "repos/$R/commits?path=$P&per_page=10" --jq '.[] | "\(.sha[:10]) \(.commit.committer.date[:10]) \(.commit.message | split("\n")[0])"'
-# 3. Fichiers qui limitent l'usage : open core, marque, accord de contribution, notices
-gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '"tronqué: \(.truncated)", [.tree[].path | select(test("(^|/)(ee|enterprise|commercial)/|TRADEMARK|(^|/)CLA|NOTICE";"i"))]'
+# 3. Fichiers qui limitent l'usage : open core, marque, notices, accord de contribution (CLA.md, .clabot, cla.yml, CONTRIBUTOR_LICENSE_AGREEMENT)
+gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '"tronqué: \(.truncated)", [.tree[].path | select(test("(^|/)(ee|enterprise|commercial)/|trademark|(^|/)notice|third[_-]?party[_-]?notices?|(^|/)[.]?cla(bot)?([/._-]|$)|contributor[_-]?license[_-]?agreement";"i"))]'
 # 4. Modèle de données : les objets métier y sont-ils ? Lire ensuite 2 ou 3 de ces fichiers.
 gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '[.tree[].path | select(test("(^|/)(migrations?|models?|entities|schemas?)/[^/]+$|schema[.](prisma|sql|rb|graphql)$|[.]sql$";"i"))] | .[:40]'
-# 5. Qui fait vivre le projet : auteurs des 100 derniers commits de l'année, issues et PR fermées en 6 mois, versions
-gh api "repos/$R/commits?since=<AAAA-MM-JJ il y a un an>T00:00:00Z&per_page=100" --jq '[.[] | (.author.login // .commit.author.name)] | group_by(.) | map("\(.[0]):\(length)") | join(" ")'
+# 5. Qui fait vivre le projet : auteurs des 100 derniers commits de l'année (robots et agents IA regroupés), issues et PR fermées en 6 mois, versions
+gh api "repos/$R/commits?since=<AAAA-MM-JJ il y a un an>T00:00:00Z&per_page=100" --jq '[.[] | (.author.login // .commit.author.name) | if (endswith("[bot]") or test("^(renovate|dependabot|github-actions|greenkeeper|snyk|allcontributors|semantic-release|pre-commit-ci|weblate|crowdin|transifex)|[-_]bot$";"i")) then "ROBOTS" elif test("^(copilot|claude)$";"i") then "AGENTS-IA" else . end] | group_by(.) | map("\(.[0]):\(length)") | sort_by(-(split(":")[-1]|tonumber)) | join(" ")'
 gh api -X GET search/issues -f q="repo:$R is:closed closed:>=<AAAA-MM-JJ il y a 6 mois>" --jq .total_count
 gh api "repos/$R/releases?per_page=3" --jq '.[] | "\(.tag_name) \(.published_at[:10])"'
 # 6. Tests, intégration continue, déploiement
 gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '[.tree[].path] | "tests: \([.[] | select(test("(^|/)(tests?|spec|__tests__)/";"i"))] | length) · workflows: \([.[] | select(startswith(".github/workflows/"))] | length) · docker: \([.[] | select(test("(^|/)(Dockerfile|docker-compose[^/]*[.]ya?ml|compose[.]ya?ml)$";"i"))] | join(","))"'
+# 7. Âge du code actuel : une réécriture complète remet le compteur à zéro. M = le fichier de dépendances (composer.json, package.json, pyproject.toml, go.mod…)
+M=composer.json
+gh api "repos/$R/commits?path=$M&per_page=100" --jq '.[] | (.commit.message | split("\n")[0]) as $t | select($t | test("rewrite|r[ée][ée]cri|from scratch|overhaul";"i")) | "\(.sha[:10]) \(.commit.committer.date[:10]) \($t)"'
 ```
 
-Dans les motifs, écris `[.]` et non `\.` : certains interpréteurs mangent la barre oblique inverse. Si l'arbre est `tronqué: true` (très gros dépôt), ou sans `gh` : `git clone --filter=blob:none --no-checkout <url> <dossier>`, puis dans ce dossier `git log --format='%h %ad %s' --date=short -- 'LICENSE*' 'COPYING*'`, `git ls-tree -r --name-only HEAD | grep -iE '<motif>'` et `git shortlog -sn --since='12 months ago' HEAD`.
+Dans les motifs, écris `[.]` et non `\.` : certains interpréteurs mangent la barre oblique inverse. Si l'arbre est `tronqué: true` (très gros dépôt), ou sans `gh` : `git clone --filter=blob:none --no-checkout <url> <dossier>`, puis dans ce dossier `git log --format='%h %ad %s' --date=short -- 'LICENSE*' 'COPYING*'`, `git ls-tree -r --name-only HEAD | grep -iE '<motif>'` (même motif qu'en 3), `git shortlog -sn --since='12 months ago' HEAD` (écarte les robots à la lecture) et `git log --format='%h %ad %s' --date=short -- composer.json | grep -iE 'rewrite|r[ée][ée]cri|from scratch|overhaul'`.
 
 Ce que les réponses veulent dire :
 - **Licence changée** : le code ajouté après le passage à une licence plus stricte ne se reprend pas sous l'ancienne. Note le dernier commit sous l'ancienne licence ; un usage en code fermé d'une version ancienne se fait relire par un juriste.
 - **TRADEMARK** : renommage obligatoire. **CLA** : l'éditeur peut relicencier.
-- **Un seul auteur** pour l'essentiel des commits : le fork sera à maintenir soi-même.
+- **Un seul auteur** pour l'essentiel des commits : le fork sera à maintenir soi-même. Un même auteur peut apparaître sous deux noms quand ses commits ne sont pas rattachés à son compte : additionne-les.
+- **ROBOTS** (Renovate, Dependabot, comptes `[bot]`, traductions automatiques) : leurs commits rafraîchissent la date du dernier push sans que personne ne maintienne le projet. Un dépôt dont l'activité de l'année n'est que ROBOTS est dormant. Un compte de service sans suffixe (`<projet>ci`) est un robot lui aussi : lis la liste. **AGENTS-IA** : commits signés Copilot ou Claude, lancés par un humain du projet ; ne les compte pas comme un auteur de plus.
+- **Réécriture complète récente** (commande 7, ou un commit de réécriture dans l'historique de la licence) : les versions, les étoiles et l'ancienneté d'avant ne disent rien du code actuel. Compte son âge depuis la réécriture.
 - **Modèle de données sans les objets métier** : c'est un voisin, pas un candidat qui répond.
 - **Aucun test** : prévoir du temps pour sécuriser avant de modifier.
 - Si deux candidats restent proches : prototype de 2 heures sur chacun (installer, créer un objet métier, mesurer la mémoire consommée).
@@ -131,15 +136,24 @@ Marque chaque fait : *mesuré le <date>* (commande lancée) ou *lu* (avec le lie
 
 Trois issues, toutes acceptables :
 - **forker** un candidat qui répond ;
-- **base éprouvée + module** : partir d'une base générique solide et écrire le module métier, en lisant les petits projets spécialisés comme modèles ;
+- **base + module** : partir d'une base générique et écrire le module métier, en lisant les petits projets spécialisés comme modèles ;
 - **rien de solide** : le dire franchement, puis proposer un départ sur la pile maîtrisée avec les dépôts à lire comme références.
 
+**« Éprouvé » se mesure.** Un candidat à forker ou une base n'est dit « éprouvé » ou « solide » que s'il tient les 4 critères, tous mesurés en phase 4 :
+1. des tests ou une intégration continue (commande 6) ;
+2. au moins 2 auteurs humains actifs sur 12 mois, robots et agents IA écartés (commande 5) ;
+3. un code actuel d'au moins un an, sans réécriture complète depuis (commandes 2 et 7) ;
+4. des utilisateurs visibles : issues ou PR fermées dans les 6 derniers mois (commande 5).
+
+S'il en manque un, écris « à consolider » et non « solide », dès la première phrase de la recommandation, avec le critère manquant et ce qu'il coûtera (écrire les tests avant toute modification, maintenir le fork seul, attendre que le code se stabilise…). Le résumé ne doit jamais contredire la liste des risques.
+
 La recommandation contient :
-1. le choix et sa raison, en une phrase ;
-2. chaque candidat examiné, avec son verdict (répond, voisin, hors sujet) et pourquoi il est écarté ;
-3. les risques : licence et son historique, auteur unique, activité, hébergement, alertes `!` de l'outil ;
-4. le périmètre de recherche, ce qui a été cherché et ce qui ne l'a pas été. N'écris jamais « rien de mieux n'existe » : écris « rien de mieux dans ce que j'ai cherché : … » ;
-5. les hypothèses retenues faute de réponse, et les questions encore ouvertes (métier, juridiques).
+1. le choix et sa raison, en une phrase, avec « éprouvé » ou « à consolider » selon les 4 critères ;
+2. la fiche de besoin, ses 7 lignes, chacune marquée dit, déduit ou inconnu ;
+3. chaque candidat examiné, avec son verdict (répond, voisin, hors sujet) et pourquoi il est écarté ;
+4. les risques : licence et son historique, auteur unique, activité réelle (robots écartés), âge du code, hébergement, alertes `!` de l'outil ;
+5. le périmètre de recherche, ce qui a été cherché et ce qui ne l'a pas été. N'écris jamais « rien de mieux n'existe » : écris « rien de mieux dans ce que j'ai cherché : … » ;
+6. les hypothèses retenues faute de réponse, et les questions encore ouvertes (métier, juridiques).
 
 Attends la validation de l'utilisateur avant la phase 6.
 
@@ -158,6 +172,7 @@ Le dépôt Awesome-Open-source-projet est **public**. N'y recopie jamais le proj
 ## Repères sur l'outil
 
 - Score sur 100 : pertinence 45 %, licence 15 %, activité 15 %, popularité 10 %, pile technique 10 %, présence dans au moins deux sélections (sites, liste awesome) 5 %.
+- L'activité du score vient de la date du dernier push, commits de robots compris : un dépôt que seuls Renovate ou Dependabot font bouger y paraît actif. Seule la commande 5 de la phase 4 dit si des humains font vivre le projet.
 - `★?` : étoiles inconnues (dépôt pas encore enrichi par l'API GitHub).
 - Alertes `!` : open core, AGPL/OSL en SaaS, licence non reconnue, projet peu actif, hébergement lourd. Elles doivent figurer dans la recommandation.
 - La classe de licence est un tri automatique, pas un avis juridique.
