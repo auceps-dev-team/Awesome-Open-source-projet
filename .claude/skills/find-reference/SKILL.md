@@ -41,10 +41,10 @@ Les commandes `gh` des phases 2 et 4 se lancent dans bash (Git Bash sous Windows
 
    Trois lectures, trois familles de logiciels sans rapport entre elles.
 
-3. **Pose les questions décisives, et seulement elles.** Une question est décisive si sa réponse change la liste des candidats ou la licence acceptable.
-   - Au plus 4 questions, fermées, avec des options, posées en une fois (outil de question s'il existe). Pour chacune, dis l'hypothèse que tu retiendras sans réponse.
+3. **Pose les questions décisives, et seulement elles.** Une question est décisive si sa réponse change la liste des candidats, la licence acceptable ou la forme du produit. Avant de l'écrire, réponds-y toi-même avec chaque option : si toutes mènent au même départ, elle n'est pas décisive. Elle devient une hypothèse écrite ou une ligne du devis.
+   - **Combien** : au plus 2 pour une demande claire (problème, utilisateurs et solution décrits), au plus 4 pour une demande vague. Fermées, avec des options, posées en une fois (outil de question s'il existe). Pour chacune, dis l'hypothèse que tu retiendras sans réponse.
    - Ne redemande jamais ce que l'utilisateur a déjà dit.
-   - Une demande claire garde ses **questions métier cachées** : qui a le droit légal de faire l'acte, quelles règles encadrent la vente, le paiement ou les données personnelles. Pose-les sans bloquer la recherche : elles changent souvent la forme du produit plus que le choix du dépôt.
+   - Une demande claire garde ses **questions métier cachées** : qui a le droit légal de faire l'acte, quelles règles encadrent la vente, le paiement ou les données personnelles. Garde les 3 plus lourdes de conséquences (droit d'exercer, argent de tiers, données sensibles) et pose-les sans bloquer la recherche : elles changent souvent la forme du produit plus que le choix du dépôt. Les autres tiennent en une ligne « à vérifier plus tard ».
 
 4. **Sans réponse**, ou si l'utilisateur veut avancer : écris tes hypothèses et cherche chaque lecture plausible séparément (3 au plus). Présente ensuite les résultats lecture par lecture.
 
@@ -94,7 +94,7 @@ Le catalogue vient de sélections éditoriales et de topics GitHub à 500 étoil
 
 ## Phase 4 : vérifier sur le dépôt lui-même
 
-Pour les 3 meilleurs candidats qui **répondent**, ou les voisins s'il n'y en a pas. Le catalogue peut avoir 30 jours de retard : le dépôt fait foi. Commandes testées le 5 décembre 2026 ; les commandes 3, 5 et 7 ont été revues le 6 décembre 2026 sur une dizaine de dépôts réels :
+Pour les 3 meilleurs candidats qui **répondent**, ou les voisins s'il n'y en a pas. Le catalogue peut avoir 30 jours de retard : le dépôt fait foi. Commandes testées le 5 décembre 2026 ; les commandes 3, 5, 7 et 8 ont été revues le 6 décembre 2026 sur une quinzaine de dépôts réels :
 
 ```bash
 R=owner/repo
@@ -104,11 +104,11 @@ gh api repos/$R --jq '{etoiles: .stargazers_count, archive: .archived, push: .pu
 P=$(gh api repos/$R/license --jq .path)
 gh api "repos/$R/commits?path=$P&per_page=10" --jq '.[] | "\(.sha[:10]) \(.commit.committer.date[:10]) \(.commit.message | split("\n")[0])"'
 # 3. Fichiers qui limitent l'usage : open core, marque, notices, accord de contribution (CLA.md, .clabot, cla.yml, CONTRIBUTOR_LICENSE_AGREEMENT)
-gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '"tronqué: \(.truncated)", [.tree[].path | select(test("(^|/)(ee|enterprise|commercial)/|trademark|(^|/)notice|third[_-]?party[_-]?notices?|(^|/)[.]?cla(bot)?([/._-]|$)|contributor[_-]?license[_-]?agreement";"i"))]'
+gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '"tronqué: \(.truncated)", [.tree[] | select(.type == "blob") | .path | select(test("(^|/)(ee|enterprise|commercial)/|trademark|(^|/)notices?([.]txt)?$|third[_-]?party[_-]?notices?|(^|/)[.]?cla(bot)?([/._-]|$)|contributor[_-]?license[_-]?agreement";"i"))]'
 # 4. Modèle de données : les objets métier y sont-ils ? Lire ensuite 2 ou 3 de ces fichiers.
 gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '[.tree[].path | select(test("(^|/)(migrations?|models?|entities|schemas?)/[^/]+$|schema[.](prisma|sql|rb|graphql)$|[.]sql$";"i"))] | .[:40]'
-# 5. Qui fait vivre le projet : auteurs des 100 derniers commits de l'année (robots et agents IA regroupés), issues et PR fermées en 6 mois, versions
-gh api "repos/$R/commits?since=<AAAA-MM-JJ il y a un an>T00:00:00Z&per_page=100" --jq '[.[] | (.author.login // .commit.author.name) | if (endswith("[bot]") or test("^(renovate|dependabot|github-actions|greenkeeper|snyk|allcontributors|semantic-release|pre-commit-ci|weblate|crowdin|transifex)|[-_]bot$";"i")) then "ROBOTS" elif test("^(copilot|claude)$";"i") then "AGENTS-IA" else . end] | group_by(.) | map("\(.[0]):\(length)") | sort_by(-(split(":")[-1]|tonumber)) | join(" ")'
+# 5. Qui fait vivre le projet : auteurs des 100 derniers commits de l'année (robots et agents IA regroupés, « ? » devant un compte qui porte le nom de l'organisation), issues et PR fermées en 6 mois, versions
+O=${R%%/*} gh api "repos/$R/commits?since=<AAAA-MM-JJ il y a un an>T00:00:00Z&per_page=100" --jq '(env.O | ascii_downcase) as $o | [.[] | (.author.login // .commit.author.name) | if (endswith("[bot]") or test("^(renovate|dependabot|github-actions|greenkeeper|snyk|allcontributors|semantic-release|pre-commit-ci|weblate|crowdin|transifex)|[-_]bot$";"i")) then "ROBOTS" elif test("^(copilot|claude)$";"i") then "AGENTS-IA" elif ((ascii_downcase | contains($o)) and ascii_downcase != $o) then "?" + . else . end] | group_by(.) | map("\(.[0]):\(length)") | sort_by(-(split(":")[-1]|tonumber)) | join(" ")'
 gh api -X GET search/issues -f q="repo:$R is:closed closed:>=<AAAA-MM-JJ il y a 6 mois>" --jq .total_count
 gh api "repos/$R/releases?per_page=3" --jq '.[] | "\(.tag_name) \(.published_at[:10])"'
 # 6. Tests, intégration continue, déploiement
@@ -116,16 +116,21 @@ gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '[.tree[].path] | "tests: \([.
 # 7. Âge du code actuel : une réécriture complète remet le compteur à zéro. M = le fichier de dépendances (composer.json, package.json, pyproject.toml, go.mod…)
 M=composer.json
 gh api "repos/$R/commits?path=$M&per_page=100" --jq '.[] | (.commit.message | split("\n")[0]) as $t | select($t | test("rewrite|r[ée][ée]cri|from scratch|overhaul";"i")) | "\(.sha[:10]) \(.commit.committer.date[:10]) \($t)"'
+# 8. La fonction dont dépend le besoin (F = son fichier principal, K = un mot-clé de son nom) : premier commit, auteurs (ceux d'au moins 10 % des commits), tests qui la nomment
+F=<chemin du fichier principal de la fonction>; K=<mot-clé>
+gh api --paginate "repos/$R/commits?path=$F&per_page=100" --jq '.[] | "\(.commit.committer.date[:10]) \(.author.login // (.commit.author.name | gsub(" "; "_")))"' | sort | awk 'NR==1{d=$1} {n++; if (!a[$2]++) m++} END{printf "premier commit %s, %d commits, %d auteurs, dont :", d, n, m; for (k in a) if (a[k]*10 >= n) printf " %s:%d", k, a[k]; print ""}'
+K=$K gh api "repos/$R/git/trees/HEAD?recursive=1" --jq '[.tree[] | select(.type == "blob") | .path | select(test("(^|/)(tests?|spec|e2e|__tests__)/";"i") and test(env.K;"i"))] | "tests qui la nomment : \(length) \(.[:3])"'
 ```
 
-Dans les motifs, écris `[.]` et non `\.` : certains interpréteurs mangent la barre oblique inverse. Si l'arbre est `tronqué: true` (très gros dépôt), ou sans `gh` : `git clone --filter=blob:none --no-checkout <url> <dossier>`, puis dans ce dossier `git log --format='%h %ad %s' --date=short -- 'LICENSE*' 'COPYING*'`, `git ls-tree -r --name-only HEAD | grep -iE '<motif>'` (même motif qu'en 3), `git shortlog -sn --since='12 months ago' HEAD` (écarte les robots à la lecture) et `git log --format='%h %ad %s' --date=short -- composer.json | grep -iE 'rewrite|r[ée][ée]cri|from scratch|overhaul'`.
+Dans les motifs, écris `[.]` et non `\.` : certains interpréteurs mangent la barre oblique inverse. Si l'arbre est `tronqué: true` (très gros dépôt), ou sans `gh` : `git clone --filter=blob:none --no-checkout <url> <dossier>`, puis dans ce dossier `git log --format='%h %ad %s' --date=short -- 'LICENSE*' 'COPYING*'`, `git ls-tree -r --name-only HEAD | grep -iE '<motif>'` (même motif qu'en 3), `git shortlog -sn --since='12 months ago' HEAD` (écarte à la lecture les robots et les comptes qui portent le nom du projet), `git log --format='%ad %an' --date=short -- <fichier de la fonction> | sort | head -1` (âge de la fonction) et `git log --format='%h %ad %s' --date=short -- composer.json | grep -iE 'rewrite|r[ée][ée]cri|from scratch|overhaul'`.
 
 Ce que les réponses veulent dire :
 - **Licence changée** : le code ajouté après le passage à une licence plus stricte ne se reprend pas sous l'ancienne. Note le dernier commit sous l'ancienne licence ; un usage en code fermé d'une version ancienne se fait relire par un juriste.
 - **TRADEMARK** : renommage obligatoire. **CLA** : l'éditeur peut relicencier.
 - **Un seul auteur** pour l'essentiel des commits : le fork sera à maintenir soi-même. Un même auteur peut apparaître sous deux noms quand ses commits ne sont pas rattachés à son compte : additionne-les.
-- **ROBOTS** (Renovate, Dependabot, comptes `[bot]`, traductions automatiques) : leurs commits rafraîchissent la date du dernier push sans que personne ne maintienne le projet. Un dépôt dont l'activité de l'année n'est que ROBOTS est dormant. Un compte de service sans suffixe (`<projet>ci`) est un robot lui aussi : lis la liste. **AGENTS-IA** : commits signés Copilot ou Claude, lancés par un humain du projet ; ne les compte pas comme un auteur de plus.
+- **ROBOTS** (Renovate, Dependabot, comptes `[bot]`, traductions automatiques) : leurs commits rafraîchissent la date du dernier push sans que personne ne maintienne le projet. Un dépôt dont l'activité de l'année n'est que ROBOTS est dormant. Un identifiant précédé de `?` contient le nom de l'organisation : compte de service probable (intégration continue, traductions, annonces). Vérifie-le avec `gh api users/<identifiant> --jq '{cree: .created_at, bio}'` avant de le compter comme un auteur. **AGENTS-IA** : commits signés Copilot ou Claude, lancés par un humain du projet ; ne les compte pas comme un auteur de plus.
 - **Réécriture complète récente** (commande 7, ou un commit de réécriture dans l'historique de la licence) : les versions, les étoiles et l'ancienneté d'avant ne disent rien du code actuel. Compte son âge depuis la réécriture.
+- **Fonction récente dans un projet ancien** (commande 8) : un projet mûr peut porter une fonction de quelques semaines, écrite par une seule personne et sans test. C'est elle que le client utilisera. Un déplacement de fichier remet la date à zéro : si le premier commit parle de « move », « git mv » ou « rename », cherche l'ancien chemin avant de conclure que la fonction est jeune.
 - **Modèle de données sans les objets métier** : c'est un voisin, pas un candidat qui répond.
 - **Aucun test** : prévoir du temps pour sécuriser avant de modifier.
 - Si deux candidats restent proches : prototype de 2 heures sur chacun (installer, créer un objet métier, mesurer la mémoire consommée).
@@ -141,14 +146,16 @@ Trois issues, toutes acceptables :
 
 **« Éprouvé » se mesure.** Un candidat à forker ou une base n'est dit « éprouvé » ou « solide » que s'il tient les 4 critères, tous mesurés en phase 4 :
 1. des tests ou une intégration continue (commande 6) ;
-2. au moins 2 auteurs humains actifs sur 12 mois, robots et agents IA écartés (commande 5) ;
+2. au moins 2 auteurs humains actifs sur 12 mois, robots, agents IA et comptes de service écartés (commande 5) ;
 3. un code actuel d'au moins un an, sans réécriture complète depuis (commandes 2 et 7) ;
 4. des utilisateurs visibles : issues ou PR fermées dans les 6 derniers mois (commande 5).
+
+Les critères 1 et 3 valent aussi pour **la fonction dont dépend le besoin** (commande 8). Si elle a moins d'un an, ou aucun test qui la nomme, écris « projet éprouvé, fonction à consolider ».
 
 S'il en manque un, écris « à consolider » et non « solide », dès la première phrase de la recommandation, avec le critère manquant et ce qu'il coûtera (écrire les tests avant toute modification, maintenir le fork seul, attendre que le code se stabilise…). Le résumé ne doit jamais contredire la liste des risques.
 
 La recommandation contient :
-1. le choix et sa raison, en une phrase, avec « éprouvé » ou « à consolider » selon les 4 critères ;
+1. le choix et sa raison, en une phrase, avec « éprouvé » ou « à consolider » selon les 4 critères, pour le projet et pour la fonction utilisée ;
 2. la fiche de besoin, ses 7 lignes, chacune marquée dit, déduit ou inconnu ;
 3. chaque candidat examiné, avec son verdict (répond, voisin, hors sujet) et pourquoi il est écarté ;
 4. les risques : licence et son historique, auteur unique, activité réelle (robots écartés), âge du code, hébergement, alertes `!` de l'outil ;
