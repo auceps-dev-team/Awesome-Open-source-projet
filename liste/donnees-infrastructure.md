@@ -1,6 +1,6 @@
 # Données & infrastructure
 
-[← Retour au README](../README.md) · 590 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 595 projets, triés par qualité (licence, activité, popularité).
 
 ## Auto-hébergement, DevOps, réseau
 
@@ -52,6 +52,7 @@
 - [jetify-com/devbox](https://github.com/jetify-com/devbox) - Instant, easy, and predictable development environments. `Apache-2.0` · Go · ★12.5k · 2026-12
 - [crossplane/crossplane](https://github.com/crossplane/crossplane) - Crossplane is a framework for building cloud native control planes without needing to write code. It has a highly extensible backend that enables you to buil… `Apache-2.0` · Go · ★12.3k · 2026-12
 - [kubescape/kubescape](https://github.com/kubescape/kubescape) - Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and mi… `Apache-2.0` · Go · ★12k · 2026-12
+- [unopim/unopim](https://github.com/unopim/unopim) - Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel, manage, enrich, and scale product data and dig… `MIT` · PHP/Laravel · ★11.2k · 2026-12
 - [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) - Modern Docker Management, Designed for Everyone. `BSD-3-Clause` · Go · ★10.8k · 2026-12
 - [kedacore/keda](https://github.com/kedacore/keda) - Kubernetes-based Event Driven Autoscaling. `Apache-2.0` · Go · ★10.8k · 2026-12
 - [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) - Pocket ID is an easy-to-use OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. `BSD-2-Clause` · Go · ★10.6k · 2026-12
@@ -170,6 +171,7 @@
 - [safing/portmaster](https://github.com/safing/portmaster) - Free and open-source application firewall for Windows and Linux that monitors all network activity, blocks trackers and malware, and gives full per-app control. `GPL-3.0` · Go · ★14.2k · 2026-11
 - [mailcow/mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) - Mailcow: dockerized. `GPL-3.0` · PHP · ★13.9k · 2026-12
 - [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box/mihomo as client in shell. `GPL-3.0` · Shell · ★13.7k · 2026-12
+- [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) - A free, secure and open source app for Android to manage your 2-step verification tokens. `GPL-3.0` · Java/Gradle · ★13.7k · 2026-11
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - Open-source remote desktop software with self-hosting support, end-to-end control, and cross-platform remote access. `AGPL-3.0` · Rust · ★133.3k · 2026-12
 - [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server… `GPL-3.0` · C#/.NET · ★12.2k · 2026-12
 - [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) - CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices toget… `GPL-3.0` · C/C++ · ★11.8k · 2026-12
@@ -313,6 +315,7 @@
 - [celzero/rethink-app](https://github.com/celzero/rethink-app) - DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android. `Apache-2.0` · Kotlin/Android/Gradle · ★6k · 2026-12
 - [GeyserMC/Geyser](https://github.com/GeyserMC/Geyser) - A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition. `MIT` · Java/Gradle · ★6k · 2026-12
 - [omkarcloud/botasaurus](https://github.com/omkarcloud/botasaurus) - The All in One Framework to Build Undefeatable Scrapers. `MIT` · JavaScript/TypeScript · ★5.9k · 2026-11
+- [awslabs/mountpoint-s3](https://github.com/awslabs/mountpoint-s3) - A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system. `Apache-2.0` · Rust · ★5.8k · 2026-12
 - [python-websockets/websockets](https://github.com/python-websockets/websockets) - Library for building WebSocket servers and clients in Python. `BSD-3-Clause` · Python · ★5.7k · 2026-11
 - [3proxy/3proxy](https://github.com/3proxy/3proxy) - 3proxy - tiny free proxy server. `BSD-3-Clause` · C/C++ · ★5.6k · 2026-12
 - [cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) - An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack. `MIT` · JavaScript/TypeScript · ★5.5k · 2026-10
@@ -342,7 +345,6 @@
 - [0x727/FingerprintHub](https://github.com/0x727/FingerprintHub) - 侦查守卫(ObserverWard)的指纹库. `MIT` · Rust · ★1.5k · 2026-12
 - [DnsChanger/dnsChanger-desktop](https://github.com/DnsChanger/dnsChanger-desktop) - DNS Changer for Windows, Linux, Mac operating systems. `MIT` · JavaScript/TypeScript · ★1.4k · 2026-11
 - [Decodo/Decodo](https://github.com/Decodo/Decodo) - HTTP(S)/SOCKS5 rotating residential proxies - code examples & general information. `MIT` · Java · ★1.3k · 2026-11
-- [ShadowArcanist/netviz](https://github.com/ShadowArcanist/netviz) - A browser-based app for designing network architectures visually. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-09
 - [auchenberg/volkswagen](https://github.com/auchenberg/volkswagen) - :seenoevil: Volkswagen detects when your tests are being run in a CI server, and makes them pass. `MIT` · JavaScript/TypeScript · ★15.5k · 2026-02
 - [pingooio/pingoo](https://github.com/pingooio/pingoo) - The fast and secure Load Balancer / API Gateway / Reverse Proxy with built-in service discovery, GeoIP, WAF, bot protection and much more - https://pingoo.io. `MIT` · Rust · ★1k · 2026-10
 - [UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN) - A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection. `MIT` · Dart/Flutter/Flutter · ★973 · 2026-12
@@ -350,6 +352,7 @@
 - [apache/logging-log4net](https://github.com/apache/logging-log4net) - Apache Log4net is a versatile, feature-rich, efficient logging API and backend for .NET. `Apache-2.0` · C#/.NET/Maven · ★937 · 2026-12
 - [microsoft/wslg](https://github.com/microsoft/wslg) - Enabling the Windows Subsystem for Linux to include support for Wayland and X server related scenarios. `MIT` · C/C++ · ★12k · 2026-07
 - [ZeroTworu/anet](https://github.com/ZeroTworu/anet) - Simple Rust VPN Client / Server. `MIT` · Rust · ★742 · 2026-11
+- [clockworklabs/BitCraftPublic](https://github.com/clockworklabs/BitCraftPublic) - The open source server code for the BitCraft MMORPG. `Apache-2.0` · C#/.NET · ★651 · 2026-12
 - [kido-sh/kido](https://github.com/kido-sh/kido) - Kido runs macOS command-line tools in small Darwin VMs on Apple Silicon Macs and ARM64 Linux hosts. `Apache-2.0` · Rust · ★533 · 2026-12
 - [AlexSergey/fresher](https://github.com/AlexSergey/fresher) - Free, open-source macOS disk cleaner made for developers' Macs. Explains every gigabyte in plain English with a danger level, never sends your data anywhere,… `Apache-2.0` · Rust · ★510 · 2026-12
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. `GPL-3.0` · JavaScript/TypeScript · ★162.5k · 2026-12
@@ -370,6 +373,7 @@
 - [getlantern/lantern](https://github.com/getlantern/lantern) - Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux. `GPL-3.0` · Dart/Flutter/Flutter · ★17k · 2026-12
 - [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) - Cryptomator encrypts files locally before they are uploaded to cloud services. It allows users to keep control of their data while using existing cloud stora… `GPL-3.0` · Java/Maven · ★16.6k · 2026-12
 - [KaringX/karing](https://github.com/KaringX/karing) - Simple & Powerful proxy utility, Support routing rules for clash/sing-box. `GPL-3.0` · Dart/Flutter/Flutter · ★16.5k · 2026-12
+- [ShadowArcanist/netviz](https://github.com/ShadowArcanist/netviz) - A browser-based app for designing network architectures visually. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-09
 - [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) - 这是一款提高ChatGPT的数据安全能力和效率的插件。并且免费共享大量创新功能，如：自动刷新、保持活跃、数据安全、取消审计、克隆对话、言无不尽、净化页面、展示大屏、拦截跟踪、日新月异、明察秋毫等。让我们的AI体验无比安全、顺畅、丝滑、高效、简洁。. `GPL-2.0` · JavaScript/TypeScript · ★14.9k · 2026-11
 - [BishopFox/sliver](https://github.com/BishopFox/sliver) - Sliver is an open-source, cross-platform adversary emulation and red team framework designed for organizations of all sizes to perform authorized security te… `GPL-3.0` · Go · ★12.5k · 2026-12
 - [utkarshdalal/GameNative](https://github.com/utkarshdalal/GameNative) - Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android. `GPL-3.0` · Kotlin/Android/Gradle · ★12.2k · 2026-12
@@ -594,6 +598,7 @@
 - [AsamK/signal-cli](https://github.com/AsamK/signal-cli) - Signal-cli provides an unofficial commandline, JSON-RPC and dbus interface for the Signal messenger. `GPL-3.0` · Java/Gradle · ★5.1k · 2026-11
 - [tuna-f1sh/cyme](https://github.com/tuna-f1sh/cyme) - List system USB buses and devices. A modern cross-platform lsusb that attempts to maintain compatibility with, but also add new features. `GPL-3.0` · Rust · ★1.2k · 2026-12
 - [YuanDevTeam/OneXray](https://github.com/YuanDevTeam/OneXray) - Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the A… `GPL-3.0` · Dart/Flutter/Flutter · ★895 · 2026-12
+- [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) - Velociraptor is a tool for collecting host based state information using The Velociraptor Query Language (VQL) queries. `AGPL-3.0` · Go · ★4.6k · 2026-12
 - [Kong/insomnia-mockbin](https://github.com/Kong/insomnia-mockbin) - Insomnia Mockbin is the underlying backend for the API mocks capability of Insomnia. It is built and used by Kong, the author of the open-source Kong Gateway. `NOASSERTION` · JavaScript/TypeScript · ★2.1k · 2026-11
 - [Rishabh-creator601/Books](https://github.com/Rishabh-creator601/Books) - Books / PDFS / EPUBS for different fields of programming  . READ GROW AND ENJOY 😊😊😊😊. `sans licence` · Python · ★1.3k · 2026-11
 - [joe-desimone/mongobleed](https://github.com/joe-desimone/mongobleed) - A technical utility for MongoDB research and security testing. `sans licence` · JavaScript/TypeScript · ★946 · 2025-12

@@ -1,6 +1,6 @@
 # Relation client & ventes
 
-[← Retour au README](../README.md) · 317 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 318 projets, triés par qualité (licence, activité, popularité).
 
 ## Messagerie (WhatsApp, SMS, e-mail)
 
@@ -216,6 +216,7 @@
 - [gcui-art/markdown-to-image](https://github.com/gcui-art/markdown-to-image) - This React component is used to render Markdown into a beautiful poster image, with support for copying as an image. Md to Poster/Image/Quote/Card/Instagram/… `Apache-2.0` · JavaScript/TypeScript · ★2k · 2025-03
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - Best way to save what you love. `AGPL-3.0` · JavaScript/TypeScript · ★47.8k · 2026-04
 - [biolend83/tubehaus](https://github.com/biolend83/tubehaus) - A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account,… `AGPL-3.0` · JavaScript/TypeScript · ★2.7k · 2026-12
+- [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) - SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys. `AGPL-3.0` · JavaScript/TypeScript · ★534 · 2026-12
 - [dubinc/dub.link](https://github.com/dubinc/dub.link) - Open-source link attribution platform for short links, conversion tracking, and affiliate programs. `sans licence` · JavaScript/TypeScript · ★25.3k · 2026-12
 - [naxiaoduo/1000UserGuide](https://github.com/naxiaoduo/1000UserGuide) - 1000UserGuide：对独立开发者和创业者来说，找到前1000个早期用户太关键了。这里精心整理了300多个国内外渠道，适合独立开发者和创业者推广产品的渠道。. `sans licence` · JavaScript/TypeScript · ★4.2k · 2026-11
 - [limbopro/Profiles4limbo](https://github.com/limbopro/Profiles4limbo) - 毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。. `sans licence` · JavaScript/TypeScript · ★3.6k · 2026-10

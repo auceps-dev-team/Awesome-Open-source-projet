@@ -1,6 +1,6 @@
 # Contenu & médias
 
-[← Retour au README](../README.md) · 616 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 623 projets, triés par qualité (licence, activité, popularité).
 
 ## Vidéo, audio, image
 
@@ -142,7 +142,7 @@
 - [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn) - Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup. `MIT` · JavaScript/TypeScript · ★3.3k · 2026-12
 - [apache/pdfbox](https://github.com/apache/pdfbox) - Mirror of Apache PDFBox. `Apache-2.0` · Java/Maven · ★3.1k · 2026-12
 - [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents, PDF Q&A with citations, Vault, writing. `MIT` · JavaScript/TypeScript · ★3.1k · 2026-12
-- [shaongitbd/doory](https://github.com/shaongitbd/doory) - Open source canva alternative. `BSD-2-Clause` · JavaScript/TypeScript · ★3.1k · 2026-11
+- [shaongitbd/doory](https://github.com/shaongitbd/doory) - Open-source, self-hostable Canva alternative that runs in the browser, with templates, animation, real-time co-editing, and exports to PNG, PDF, SVG, MP4, an… `BSD-2-Clause` · JavaScript/TypeScript · ★3.1k · 2026-11
 - [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) - Lightweight Image Video Action Generation Inference Framework. `Apache-2.0` · Python · ★3.1k · 2026-12
 - [qxresearch/qxresearch-event-1](https://github.com/qxresearch/qxresearch-event-1) - Python hands on tutorial with 50+ Python Application (10 lines of code) By @xiaowuc2. `MIT` · Python · ★3k · 2026-11
 - [academa-labs/manimgx](https://github.com/academa-labs/manimgx) - The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core. `MIT` · Python · ★3k · 2026-11
@@ -188,6 +188,7 @@
 - [timoncool/videosos](https://github.com/timoncool/videosos) - AI video production in the browser — text-to-video, image-to-video, lip sync, 100+ models. Google Veo 3.1, FLUX, Gemini, Imagen 4. Free, open-source, private. `MIT` · JavaScript/TypeScript · ★1.4k · 2026-12
 - [tiangolo/nginx-rtmp-docker](https://github.com/tiangolo/nginx-rtmp-docker) - Docker image with Nginx using the nginx-rtmp-module module for live multimedia (video) streaming. `MIT` · Shell · ★1.4k · 2026-10
 - [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) - Scarlet is an AI video editor for macOS and Windows. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-12
+- [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) - An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and… `MIT` · JavaScript/TypeScript · ★1.2k · 2026-12
 - [tharunbirla/LibreCuts](https://github.com/tharunbirla/LibreCuts) - LibreCuts is a free, open-source video editor for Android that prioritizes simplicity and efficiency. `MIT` · Kotlin/Android/Gradle · ★1.2k · 2026-12
 - [OpenBMB/MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) - Fast, accurate OCR with correctness assessment. `Apache-2.0` · JavaScript/TypeScript · ★1.2k · 2026-11
 - [asdfghj1237890/WebVideo2NAS](https://github.com/asdfghj1237890/WebVideo2NAS) - Self-hosted Chrome → NAS pipeline: capture HLS / DASH / MP4 streams from any site and download to your NAS. Single multi-arch Docker image (FastAPI + worker… `MIT` · Python · ★1.2k · 2026-12
@@ -203,6 +204,7 @@
 - [ozemin/lazycut](https://github.com/ozemin/lazycut) - A simple terminal UI for video trimming. `MIT` · Go · ★888 · 2026-12
 - [majorminorlabs/hermes-voice](https://github.com/majorminorlabs/hermes-voice) - Talk to a Hermes Agent profile through Home Assistant Assist. `MIT` · Python · ★857 · 2026-11
 - [ersinkoc/AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) - AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge. `MIT` · JavaScript/TypeScript · ★843 · 2026-11
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly. `Apache-2.0` · Rust · ★841 · 2026-12
 - [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style. `MIT` · Python · ★778 · 2026-11
 - [averygan/reclip](https://github.com/averygan/reclip) - Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI. `MIT` · JavaScript/TypeScript · ★11.3k · 2026-07
 - [TensaikunYT/Videohub](https://github.com/TensaikunYT/Videohub) - A local studio for videos that your coding agent writes as code: plan, preview, notes and renders in one window. `MIT` · JavaScript/TypeScript · ★766 · 2026-11
@@ -226,6 +228,7 @@
 - [MrTangLuyao/sniplite](https://github.com/MrTangLuyao/sniplite) - A tiny, fast screenshot and pin tool written in assembly and C, with OCR and long screenshots. `MIT` · Non précisé · ★558 · 2026-12
 - [apekshik/anyscene](https://github.com/apekshik/anyscene) - Give it reference images of a place (or a one-paragraph brief) and it builds a dressed, lit Blender scene: a real room with every prop as its own model, prac… `MIT` · Python · ★530 · 2026-11
 - [VoxDance-Lab/VoxMel](https://github.com/VoxDance-Lab/VoxMel) - VoxMel is a tokenizer-free continuous autoregressive text-to-speech (TTS) framework that directly models mel-spectrograms through a fixed, exactly invertible… `Apache-2.0` · Python · ★514 · 2026-11
+- [inclusionAI/CodeWorldModel](https://github.com/inclusionAI/CodeWorldModel) - Code World Model 2.0 keeps the world state in an upstream engine and hands rendering to a video model. `Apache-2.0` · Python · ★508 · 2026-12
 - [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) - An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI. `Apache-2.0` · Python · ★6.9k · 2026-05
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. `GPL-3.0` · Python · ★150k · 2026-12
 - [mohit67890/imajev](https://github.com/mohit67890/imajev) - Open Jev-style typed-decision model that also takes images: photo + app state + typed questions in, calibrated probabilities out, locally. `Apache-2.0` · Python · ★439 · 2026-10
@@ -319,6 +322,7 @@
 - [OmniNull/OmniWM](https://github.com/OmniNull/OmniWM) - Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP. `GPL-2.0` · Swift/iOS · ★3.8k · 2026-12
 - [jurplel/qView](https://github.com/jurplel/qView) - Practical and minimal image viewer. `GPL-3.0` · C/C++ · ★3.8k · 2026-11
 - [IgnisDa/ryot](https://github.com/IgnisDa/ryot) - Roll your own tracker! `GPL-3.0` · JavaScript/TypeScript · ★3.7k · 2026-12
+- [PaulWoitaschek/Voice](https://github.com/PaulWoitaschek/Voice) - A clean user focused audiobook player for Android. `GPL-3.0` · Kotlin/Android/Gradle · ★3.4k · 2026-12
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The truly free, open-source, local-first, cross-platform CapCut replacement. Scriptable through a JSON-RPC API & MCP. `AGPL-3.0` · Rust · ★24.7k · 2026-12
 - [ravachol/kew](https://github.com/ravachol/kew) - Music for the Shell. kew is a fast, immersive music player that allows you to listen to music privately. `GPL-2.0` · C/C++ · ★3.2k · 2026-11
 - [codedogQBY/ReadAny](https://github.com/codedogQBY/ReadAny) - Local-first AI e-book reader with RAG chat, semantic search, highlights, TTS, and WebDAV sync across desktop and mobile. `GPL-3.0` · JavaScript/TypeScript · ★3k · 2026-12
@@ -422,6 +426,7 @@
 - [tphakala/birdnet-go](https://github.com/tphakala/birdnet-go) - Self-hosted, 24/7, local AI inference. BirdNET-Go ingests soundcard input or network audio streams, runs multi-model classification, and presents detections… `CC-BY-NC` · Go · ★2.5k · 2026-12
 - [isair/jarvis](https://github.com/isair/jarvis) - A private, local-first AI assistant with voice and text chat. Talk naturally, as if Jarvis were a third person in the room. `LicenseRef-NoSale` · Python · ★2.5k · 2026-11
 - [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) - Open a video. Subtitles follow. Windows player with live dual-language subtitles. `sans licence` · C#/.NET · ★1.7k · 2026-11
+- [tarpetos/mimvox](https://github.com/tarpetos/mimvox) - Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. `PolyForm` · Rust · ★1.3k · 2026-12
 - [Pika-Labs/Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex) - Pika H3 Flex: video and audio generation inference. `NOASSERTION` · Python · ★1.2k · 2026-11
 - [wassgha/rescript](https://github.com/wassgha/rescript) - Open-source, transcript-based video and audio editor that runs fully offline — delete words in the transcript to cut the matching clip, with no uploads or se… `PolyForm` · JavaScript/TypeScript/Next.js · ★1.1k · 2026-11
 - [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) - 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. `NOASSERTION` · C/C++ · ★16.6k · 2026-04
@@ -582,6 +587,7 @@
 - [OpenMOSS/MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) - An open-source model family for long-form speech, dialogue synthesis, voice design, sound effects, and real-time streaming TTS. `Apache-2.0` · Python · ★4.4k · 2026-11
 - [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) - Vgpu is a TypeScript library for WebGPU: typed shader imports, a tiny gpu-first API, and the same code running in the browser, headless Node, and your test s… `MIT` · JavaScript/TypeScript · ★2.8k · 2026-12
 - [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) - An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe… `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
+- [kristoff-it/zine](https://github.com/kristoff-it/zine) - Fast, Scalable, Flexible Static Site Generator (SSG). `MIT` · Zig · ★1.7k · 2026-10
 - [PicoTrex/Awesome-Nano-Banana-images](https://github.com/PicoTrex/Awesome-Nano-Banana-images) - A curated collection of fun and creative examples generated with Nano Banana & Nano Banana Pro🍌, Gemini-2.5-flash-image based model. We also release Nano-con… `Apache-2.0` · Non précisé · ★24.2k · 2026-09
 - [go2ismail/Asp.Net-Core-Inventory-Order-Management-System](https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System) - Now upgraded to .NET 10, this project is a super-fast, completely headless API powered by Clean Architecture, CQRS, and MediatR. It includes an ASP.NET Core… `CC-BY` · C#/.NET · ★1.3k · 2026-11
 - [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) - Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. `Apache-2.0` · Non précisé · ★1.2k · 2026-12
@@ -612,6 +618,7 @@
 - [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - Beautiful Open-Source Form Builder. `AGPL-3.0` · PHP · ★4k · 2026-12
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. `MIT` · Non précisé · ★263.7k · 2024-11
 - [apitable/apitable](https://github.com/apitable/apitable) - 🚀🎉📚 APITable, an API-oriented low-code platform for building collaborative apps and better than all other Airtable open-source alternatives. `AGPL-3.0` · JavaScript/TypeScript · ★15.7k · 2026-09
+- [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - Drop-in WordPress Rust replacement. `AGPL-3.0` · Rust · ★816 · 2026-12
 - [Budibase/budibase](https://github.com/Budibase/budibase) - AI agents, automations and apps that run your operations. Model agnostic. `BUSL-1.1` · JavaScript/TypeScript · ★28.5k · 2026-12
 - [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare) - ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources. `sans licence` · Non précisé · ★15.7k · 2026-11
 - [browserless/browserless](https://github.com/browserless/browserless) - Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses. `NOASSERTION` · JavaScript/TypeScript · ★14k · 2026-12

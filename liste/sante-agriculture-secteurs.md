@@ -1,6 +1,6 @@
 # Santé, agriculture & secteurs
 
-[← Retour au README](../README.md) · 104 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 107 projets, triés par qualité (licence, activité, popularité).
 
 ## Santé, agriculture, géo, énergie
 
@@ -10,6 +10,7 @@
 - [visgl/deck.gl](https://github.com/visgl/deck.gl) - WebGL2 powered visualization framework. `MIT` · JavaScript/TypeScript · ★14.9k · 2026-12
 - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - OOMWOO is an open-source home robot vacuum you can build yourself, built using Raspberry Pi, 3D-printing, Home Assistant, Arduino and ROS2. It uses an afford… `Apache-2.0` · Python · ★13.3k · 2026-12
 - [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Real-time OSINT intelligence platform for monitoring flights, maritime activity, CCTV networks, earthquakes, conflicts, weather, cyber threats, and global news. `MIT` · JavaScript/TypeScript/Next.js · ★12.1k · 2026-12
+- [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up w… `MIT` · JavaScript/TypeScript · ★11.7k · 2026-12
 - [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) - Open-source cron job and background task monitoring service, written in Python & Django. `BSD-3-Clause` · Python/Django · ★10.6k · 2026-12
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples.… `MIT` · Python · ★9.1k · 2026-12
@@ -28,6 +29,7 @@
 - [cartesiancs/map3d](https://github.com/cartesiancs/map3d) - 🗺️ Generate City 3D map with R3F. Include building and road information. `MIT` · JavaScript/TypeScript · ★2.7k · 2026-11
 - [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) - Self-hosted family planner with tasks, calendar, budget, meals, shopping, health and more in one app on your own server, with no tracking and optional databa… `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) - A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines. `MIT` · Python · ★1.7k · 2026-12
+- [Google-Health/medgemma](https://github.com/Google-Health/medgemma) - MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension. `Apache-2.0` · Python · ★1.7k · 2026-12
 - [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather) - A feature-rich weather app with good visualizations and more than 50 sources. `LGPL-3.0` · Kotlin/Android/Gradle · ★12.2k · 2026-12
 - [mongodb/kingfisher](https://github.com/mongodb/kingfisher) - Detect secrets. Validate them live. Map blast radius. Revoke fast. Run the CLI or embed in Rust, Python, or Node.js. `Apache-2.0` · Rust · ★1.3k · 2026-11
 - [developmentseed/titiler](https://github.com/developmentseed/titiler) - Build your own Raster dynamic map tile services. `MIT` · Python · ★1.2k · 2026-12
@@ -71,6 +73,7 @@
 - [OpenStrap/edge](https://github.com/OpenStrap/edge) - App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Exercise, Sleep, Recovery, Stra… `AGPL-3.0` · Dart/Flutter/Flutter · ★1k · 2026-12
 - [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) - Scalable, distributed multi-model database built in Rust that unifies document, graph, relational, time-series, and geospatial data with a built-in API and p… `BUSL-1.1` · Rust · ★33.4k · 2026-12
 - [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL. `sans licence` · Rust · ★7.1k · 2026-11
+- [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) - SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. `LicenseRef-NoSale` · JavaScript/TypeScript · ★7k · 2026-12
 - [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) - This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 year… `CC-BY-NC` · Shell · ★31k · 2026-06
 - [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) - Open source technology for agriculture, farming, and gardening. `NOASSERTION` · Non précisé · ★1.9k · 2026-11
 - [Ozark-Connect/NetworkOptimizer](https://github.com/Ozark-Connect/NetworkOptimizer) - Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel opti… `BUSL-1.1` · C#/.NET · ★1.4k · 2026-12

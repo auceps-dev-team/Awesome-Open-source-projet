@@ -63,6 +63,7 @@
 - [infosave2007/aivpn](https://github.com/infosave2007/aivpn) - AIVPN combines UDP tunnel encryption with traffic masking. Masks define the outer protocol, packet sizes and send intervals. `MIT` · Rust · ★931 · 2026-12
 - [ossf/malicious-packages](https://github.com/ossf/malicious-packages) - A repository of reports of malicious packages identified in Open Source package repositories, consumable via the Open Source Vulnerability (OSV) format. `Apache-2.0` · Go · ★652 · 2026-12
 - [rizinorg/rizin](https://github.com/rizinorg/rizin) - Rizin is a reverse engineering framework, born as a fork of the radare2, with a focus on usability, features and cleanliness. `LGPL-3.0` · C/C++ · ★4.3k · 2026-12
+- [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) - Securely connect multiple Muses to Windows, Linux & macOS devices via Tailnet-only Serve or encrypted HTTPS tunnels, per-Muse folder-tree tokens, Windows wri… `MIT` · Rust · ★547 · 2026-12
 - [microsoft/zerotrustassessment](https://github.com/microsoft/zerotrustassessment) - The Zero Trust Assessment is a PowerShell module for administrators who want to review their Microsoft 365 tenant and Azure security configuration. `MIT` · JavaScript/TypeScript · ★527 · 2026-12
 - [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。. `MIT` · JavaScript/TypeScript · ★5.2k · 2026-06
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation. `GPL-3.0` · Shell · ★48k · 2026-12
@@ -116,6 +117,5 @@
 - [crazy-max/WindowsSpyBlocker](https://github.com/crazy-max/WindowsSpyBlocker) - WindowsSpyBlocker blocks Microsoft telemetry using firewall rules, hosts files, and registry tweaks for users who want deeper control. `MIT` · Go · ★5.2k · 2026-11
 - [ostafen/digler](https://github.com/ostafen/digler) - Digler is a tool for forensic disk analysis and file recovery. It's designed to help you unearth lost or deleted data from various disk images and raw devices. `MIT` · Go · ★1.5k · 2026-12
 - [peltho/tufw](https://github.com/peltho/tufw) - Terminal UI for ufw. `MIT` · Go · ★883 · 2026-11
-- [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor) - Digging Deeper.... `AGPL-3.0` · Go · ★4.6k · 2026-12
 - [mentebinaria/dz6](https://github.com/mentebinaria/dz6) - Fast Vim-inspired hex editor for the terminal. `GPL-3.0` · Rust · ★222 · 2026-11
 - [mxrch/GHunt](https://github.com/mxrch/GHunt) - 🕵️‍♂️ Offensive Google framework. `AGPL-3.0` · Python · ★20k · 2026-04

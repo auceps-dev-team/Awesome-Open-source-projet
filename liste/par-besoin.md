@@ -84,11 +84,12 @@
 
 ## Caisse, stock, inventaire
 
-`caisse-stock` · 38 projets · mots-clés : caisse, point de vente, stock, inventaire, magasin, entrepôt, pharmacie, quincaillerie
+`caisse-stock` · 39 projets · mots-clés : caisse, point de vente, stock, inventaire, magasin, entrepôt, pharmacie, quincaillerie
 
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to… `MIT` · Python · ★41k · 2026-11
 - [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) - Free and Open Source ERP software. `MIT` · PHP/Laravel · ★12.3k · 2026-12
 - [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3. `Apache-2.0` · Rust · ★9.5k · 2026-12
+- [inventree/InvenTree](https://github.com/inventree/InvenTree) - InvenTree is an open-source Inventory Management System which provides powerful low-level stock control and part tracking. `MIT` · Python · ★8.1k · 2026-12
 - [opensourcepos/opensourcepos](https://github.com/opensourcepos/opensourcepos) - Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a B… `MIT` · PHP · ★4.5k · 2026-12
 - [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) - This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start thi… `Apache-2.0` · Python/Django · ★4.5k · 2026-10
 - [allegro/ralph](https://github.com/allegro/ralph) - Ralph is the CMDB / Asset Management system for data center and back office hardware. `Apache-2.0` · Python · ★2.5k · 2026-12
@@ -100,7 +101,6 @@
 - [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP). `GPL-3.0` · Python · ★41.9k · 2026-12
 - [openboxes/openboxes](https://github.com/openboxes/openboxes) - OpenBoxes is a warehouse management system designed to manage inventory and track stock movements for healthcare facilities. `EPL-1.0` · JavaScript/TypeScript/Gradle · ★939 · 2026-12
 - [peter-kish/gloot](https://github.com/peter-kish/gloot) - A universal inventory system for the Godot game engine. `MIT` · Non précisé · ★998 · 2026-07
-- [expressobits/inventory-system](https://github.com/expressobits/inventory-system) - Modular inventory system for godot 4 with nodes, compatible with multiplayer, separate logic from the UI, Using items as separate resources. `MIT` · C/C++ · ★745 · 2026-02
 
 ## CRM, prospects, relances
 
@@ -164,7 +164,7 @@
 
 ## WhatsApp, SMS, e-mail, notifications
 
-`messagerie` · 262 projets · mots-clés : whatsapp, sms, e-mail, email, courriel, newsletter, notification, notifications
+`messagerie` · 263 projets · mots-clés : whatsapp, sms, e-mail, email, courriel, newsletter, notification, notifications
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw) - Open-source personal AI assistant that runs locally across messaging platforms, voice interfaces, live canvas workspaces, and self-hosted automation tools. `MIT` · JavaScript/TypeScript · ★395.7k · 2026-12
 - [stablyai/orca](https://github.com/stablyai/orca) - The AI Orchestrator for 100x builders. Run Codex, ClaudeCode, OpenCode or Pi side-by-side, each in its own worktree, tracked in one place. `MIT` · JavaScript/TypeScript · ★156.7k · 2026-12
@@ -184,7 +184,7 @@
 
 ## Marketing, SEO, réseaux sociaux
 
-`marketing` · 147 projets · mots-clés : marketing, seo, référencement, réseaux sociaux, publicité, campagne, influence, affiliation
+`marketing` · 149 projets · mots-clés : marketing, seo, référencement, réseaux sociaux, publicité, campagne, influence, affiliation
 
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks. `MIT` · Python · ★121.1k · 2026-12
@@ -204,7 +204,7 @@
 
 ## Sites web, CMS, no-code
 
-`site-cms` · 191 projets · mots-clés : site, site web, site vitrine, cms, blog, page, landing, no-code
+`site-cms` · 193 projets · mots-clés : site, site web, site vitrine, cms, blog, page, landing, no-code
 
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure. `MIT` · Python · ★122.8k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
@@ -244,7 +244,7 @@
 
 ## Vidéo, audio, image, voix
 
-`medias` · 574 projets · mots-clés : vidéo, audio, image, photo, voix, transcription, sous-titres, podcast
+`medias` · 583 projets · mots-clés : vidéo, audio, image, photo, voix, transcription, sous-titres, podcast
 
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does no… `Apache-2.0` · C/C++/Gradle · ★156.6k · 2026-12
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
@@ -264,7 +264,7 @@
 
 ## Documents, PDF, OCR, signature
 
-`documents` · 293 projets · mots-clés : document, documents, pdf, ocr, scan, numérisation, archives, signature
+`documents` · 297 projets · mots-clés : document, documents, pdf, ocr, scan, numérisation, archives, signature
 
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process! `MIT` · Python · ★153.8k · 2026-12
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown. `MIT` · Python · ★199.9k · 2026-12
@@ -284,7 +284,7 @@
 
 ## École, scolarité, e-learning
 
-`education` · 118 projets · mots-clés : bulletin, bulletins, collège, cours, enseignant, enseignement, examen, formation
+`education` · 119 projets · mots-clés : bulletin, bulletins, collège, cours, enseignant, enseignement, examen, formation
 
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills. `CC-BY-4.0` · JavaScript/TypeScript/Astro · ★129.7k · 2026-11
 - [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) - :books: Freely available programming books. `CC-BY-4.0` · Python · ★403.2k · 2026-12
@@ -304,7 +304,7 @@
 
 ## Santé, clinique, pharmacie
 
-`sante` · 41 projets · mots-clés : santé, clinique, hôpital, patient, patients, médecin, pharmacie, dossier médical
+`sante` · 43 projets · mots-clés : santé, clinique, hôpital, patient, patients, médecin, pharmacie, dossier médical
 
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plu… `MIT` · Python · ★59.6k · 2026-11
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to… `MIT` · Python · ★41k · 2026-11
@@ -344,7 +344,7 @@
 
 ## Cartes, GPS, logistique, flotte
 
-`geo-logistique` · 74 projets · mots-clés : carte, cartographie, gps, géolocalisation, livraison, logistique, flotte, transport
+`geo-logistique` · 75 projets · mots-clés : carte, cartographie, gps, géolocalisation, livraison, logistique, flotte, transport
 
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26)  Open Computer History  Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agen… `MIT` · Rust · ★22.7k · 2026-12
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - ECCV 2026 Best Paper Award Candidate LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction. `Apache-2.0` · Python · ★19.5k · 2026-12
@@ -355,12 +355,12 @@
 - [visgl/deck.gl](https://github.com/visgl/deck.gl) - WebGL2 powered visualization framework. `MIT` · JavaScript/TypeScript · ★14.9k · 2026-12
 - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - OOMWOO is an open-source home robot vacuum you can build yourself, built using Raspberry Pi, 3D-printing, Home Assistant, Arduino and ROS2. It uses an afford… `Apache-2.0` · Python · ★13.3k · 2026-12
 - [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Real-time OSINT intelligence platform for monitoring flights, maritime activity, CCTV networks, earthquakes, conflicts, weather, cyber threats, and global news. `MIT` · JavaScript/TypeScript/Next.js · ★12.1k · 2026-12
+- [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up w… `MIT` · JavaScript/TypeScript · ★11.7k · 2026-12
 - [pinchtab/pinchtab](https://github.com/pinchtab/pinchtab) - High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard. `MIT` · Go · ★10.6k · 2026-11
 - [databendlabs/databend](https://github.com/databendlabs/databend) - Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3. `Apache-2.0` · Rust · ★9.5k · 2026-12
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples.… `MIT` · Python · ★9.1k · 2026-12
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) - Scrape data  from Google Maps. Extracts data such as the name, address, phone number, website URL, rating,  reviews number, latitude and longitude, reviews,e… `MIT` · Go · ★8.6k · 2026-12
-- [traccar/traccar](https://github.com/traccar/traccar) - Open source GPS tracking platform - self-hosted or managed, 200+ device protocols. `Apache-2.0` · Java/Gradle · ★8.3k · 2026-12
 
 ## Immobilier, gestion locative
 
@@ -444,7 +444,7 @@
 
 ## Projets, tâches, notes, wiki
 
-`gestion-projet` · 162 projets · mots-clés : projet, tâche, tâches, kanban, prise de notes, bloc-notes, wiki, base de connaissances
+`gestion-projet` · 163 projets · mots-clés : projet, tâche, tâches, kanban, prise de notes, bloc-notes, wiki, base de connaissances
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Open source virtual whiteboard for creating hand-drawn style diagrams and wireframes, collaborative, end-to-end encrypted, and works in the browser. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
@@ -464,7 +464,7 @@
 
 ## IA, agents, assistants, LLM
 
-`ia-agents` · 1898 projets · mots-clés : ia, intelligence artificielle, assistant, llm, chatbot, rag, modèle local, agent ia
+`ia-agents` · 1923 projets · mots-clés : ia, intelligence artificielle, assistant, llm, chatbot, rag, modèle local, agent ia
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Agent Skills: Addy Osmani packaged a senior engineer's workflow so your AI coding agent stops winging it. `MIT` · JavaScript/TypeScript · ★122.7k · 2026-12
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - ECC: the agent performance optimization system that blew up overnight. `MIT` · JavaScript/TypeScript · ★316.7k · 2026-12
@@ -484,7 +484,7 @@
 
 ## Données, tableaux de bord, BI
 
-`donnees` · 399 projets · mots-clés : données, tableau de bord, dashboard, statistiques, rapport, rapports, bi, base de données
+`donnees` · 402 projets · mots-clés : données, tableau de bord, dashboard, statistiques, rapport, rapports, bi, base de données
 
 - [d3/d3](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML. :barchart::chartwithupwardstrend::tada:. `ISC` · Shell · ★114.1k · 2026-11
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gem… `Apache-2.0` · Python · ★157.2k · 2026-12
@@ -504,7 +504,7 @@
 
 ## Auto-hébergement, DevOps, sauvegarde
 
-`auto-hebergement` · 889 projets · mots-clés : serveur, hébergement, auto-hébergé, déploiement, sauvegarde, monitoring, vps, docker
+`auto-hebergement` · 895 projets · mots-clés : serveur, hébergement, auto-hébergé, déploiement, sauvegarde, monitoring, vps, docker
 
 - [f/prompts.chat](https://github.com/f/prompts.chat) - F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete… `MIT` · JavaScript/TypeScript/Next.js · ★179.3k · 2026-12
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Kubernetes, also known as K8s, is an open source system for managing containerized applications across multiple hosts. It provides basic mechanisms for the d… `Apache-2.0` · Go · ★128.9k · 2026-12
@@ -524,7 +524,7 @@
 
 ## Sécurité, authentification, vie privée
 
-`securite` · 591 projets · mots-clés : sécurité, authentification, connexion, mot de passe, 2fa, vie privée, chiffrement, audit
+`securite` · 596 projets · mots-clés : sécurité, authentification, connexion, mot de passe, 2fa, vie privée, chiffrement, audit
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Open source virtual whiteboard for creating hand-drawn style diagrams and wireframes, collaborative, end-to-end encrypted, and works in the browser. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
 - [f/prompts.chat](https://github.com/f/prompts.chat) - F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete… `MIT` · JavaScript/TypeScript/Next.js · ★179.3k · 2026-12
@@ -544,7 +544,7 @@
 
 ## Mobile, PWA, hors-ligne, faible bande passante
 
-`mobile-hors-ligne` · 682 projets · mots-clés : mobile, application mobile, android, hors ligne, hors-ligne, pwa, faible connexion, petit téléphone
+`mobile-hors-ligne` · 690 projets · mots-clés : mobile, application mobile, android, hors ligne, hors-ligne, pwa, faible connexion, petit téléphone
 
 - [angular/angular](https://github.com/angular/angular) - Deliver web apps with confidence 🚀. `MIT` · JavaScript/TypeScript · ★101.7k · 2026-12
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does no… `Apache-2.0` · C/C++/Gradle · ★156.6k · 2026-12

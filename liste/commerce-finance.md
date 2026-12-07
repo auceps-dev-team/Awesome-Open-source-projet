@@ -1,6 +1,6 @@
 # Commerce & finance
 
-[← Retour au README](../README.md) · 185 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 186 projets, triés par qualité (licence, activité, popularité).
 
 ## Facturation, comptabilité, ERP
 
@@ -185,6 +185,7 @@
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
 - [antiwork/gumroad](https://github.com/antiwork/gumroad) - See what sticks. `MIT` · Ruby/Rails · ★10.3k · 2026-12
+- [inventree/InvenTree](https://github.com/inventree/InvenTree) - InvenTree is an open-source Inventory Management System which provides powerful low-level stock control and part tracking. `MIT` · Python · ★8.1k · 2026-12
 - [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) - This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start thi… `Apache-2.0` · Python/Django · ★4.5k · 2026-10
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw. `MIT` · Python · ★3.8k · 2026-12
 - [lunarphp/lunar](https://github.com/lunarphp/lunar) - An open-source package that brings the power of modern headless e-commerce functionality to Laravel. `MIT` · PHP · ★3.8k · 2026-12
@@ -198,6 +199,6 @@
 - [smartstore/Smartstore](https://github.com/smartstore/Smartstore) - A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10. `AGPL-3.0` · C#/.NET · ★1.7k · 2026-12
 - [givanz/Vvveb](https://github.com/givanz/Vvveb) - Powerful and easy to use cms to build websites, blogs or ecommerce stores. `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-10
 - [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) - Open-source online marketplace connecting farmers and food hubs directly with individuals and local businesses, offering an alternative to concentrated agri-… `AGPL-3.0` · Ruby/Rails · ★1.3k · 2026-12
-- [fajarghifar/inventory-management-system](https://github.com/fajarghifar/inventory-management-system) - ✍Building an Inventory Management System with Laravel 10. `sans licence` · PHP/Laravel · ★526 · 2026-09
 - [chatgptuk/ldc-shop](https://github.com/chatgptuk/ldc-shop) - Linux DO Credit Virtual Goods Shop. `sans licence` · JavaScript/TypeScript/Next.js · ★499 · 2026-10
 - [skr-shop/manuals](https://github.com/skr-shop/manuals) - Do design No code 💻📱🛒📚. `sans licence` · JavaScript/TypeScript · ★2.5k · 2025-12
+- [fajarghifar/inventory-management-system](https://github.com/fajarghifar/inventory-management-system) - ✍Building an Inventory Management System with Laravel 10. `sans licence` · PHP/Laravel · ★526 · 2026-09

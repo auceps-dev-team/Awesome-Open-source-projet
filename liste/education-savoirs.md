@@ -1,6 +1,6 @@
 # Éducation & savoirs
 
-[← Retour au README](../README.md) · 326 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 328 projets, triés par qualité (licence, activité, popularité).
 
 ## Ressources, guides, listes
 
@@ -56,6 +56,7 @@
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. `MIT` · Non précisé · ★37.8k · 2026-11
 - [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) - Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API. `Apache-2.0` · JavaScript/TypeScript · ★29.1k · 2026-12
 - [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) - Collection of over 140,000 software packages installable with the Nix package manager, and the implementation behind NixOS, the purely-functional Linux distr… `MIT` · Non précisé · ★27.1k · 2026-12
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases. `MIT` · Shell · ★27k · 2026-11
 - [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) - Harness engineering beginner tutorial, from 0 to 1. `MIT` · JavaScript/TypeScript · ★26.9k · 2026-11
 - [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) - A collaborative list of awesome Swift libraries and resources. Feel free to contribute! `CC0-1.0` · Ruby · ★26.4k · 2026-11
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表. `CC0-1.0` · JavaScript/TypeScript · ★26.2k · 2026-12
@@ -136,6 +137,7 @@
 - [samapriya/awesome-gee-community-datasets](https://github.com/samapriya/awesome-gee-community-datasets) - Community Datasets added by users and made available for use at large. `CC-BY-4.0` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [opnsense/plugins](https://github.com/opnsense/plugins) - The plugins collection offers users and developers a way to quickly build additions for OPNsense that can be optionally installed. `BSD-2-Clause` · PHP · ★1.2k · 2026-12
 - [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) - GPT-Image-2 API and Prompts. `CC0-1.0` · Python · ★17.4k · 2026-07
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) - Formal Papers is an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib, a shared library of reu… `Apache-2.0` · Non précisé · ★1.2k · 2026-12
 - [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) - A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, Open… `Apache-2.0` · Python · ★1.1k · 2026-12
 - [xiaoiver/infinite-canvas-tutorial](https://github.com/xiaoiver/infinite-canvas-tutorial) - A tutorial on infinite canvas. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-12
 - [Ibexoft/awesome-startup-tools-list](https://github.com/Ibexoft/awesome-startup-tools-list) - List of all tools startups should use. `CC-BY-4.0` · Non précisé · ★1.1k · 2026-12
@@ -328,8 +330,8 @@
 - [Kaelio/ktx](https://github.com/Kaelio/ktx) - Ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and… `Apache-2.0` · JavaScript/TypeScript · ★1.7k · 2026-12
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) - Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common a… `MIT` · Non précisé · ★19.5k · 2026-07
 - [adithya-s-k/AI-Engineering.academy](https://github.com/adithya-s-k/AI-Engineering.academy) - Mastering Applied AI, One Concept at a Time. `MIT` · Python · ★2.4k · 2026-02
-- [imthenachoman/How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) - An evolving how-to guide for securing a Linux server. `CC-BY-SA-4.0` · Non précisé · ★32.1k · 2026-09
 - [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) - 🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative  🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代. `GPL-3.0` · JavaScript/TypeScript · ★10.6k · 2026-12
+- [imthenachoman/How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) - An evolving how-to guide for securing a Linux server. `CC-BY-SA-4.0` · Non précisé · ★32.1k · 2026-09
 - [openai/Video-Pre-Training](https://github.com/openai/Video-Pre-Training) - Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos. `MIT` · Python · ★1.8k · 2025-09
 - [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) - The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 10… `sans licence` · Python · ★80.2k · 2026-09
 - [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) - An open textbook series on how machine learning systems are built and why they are built that way, with companion tools for building, measuring, and teaching… `CC-BY-NC` · Python · ★30.4k · 2026-12

@@ -1,6 +1,6 @@
 # Productivité & collaboration
 
-[← Retour au README](../README.md) · 235 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 240 projets, triés par qualité (licence, activité, popularité).
 
 ## Notes, docs, gestion de projet
 
@@ -78,11 +78,12 @@
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) - Writing and document design; an open-source, clean-room reimplementation of Microsoft Word, rebuilt in pure Rust. `Apache-2.0` · Rust · ★19k · 2026-12
 - [pyscript/pyscript](https://github.com/pyscript/pyscript) - An open source platform for Python in the browser. https://pyscript.net Docs: https://docs.pyscript.net/ Try it: https://pyscript.com/ Community: https://dis… `Apache-2.0` · Python · ★18.7k · 2026-11
 - [Automattic/harper](https://github.com/Automattic/harper) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered. `Apache-2.0` · Rust · ★18.2k · 2026-12
-- [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - :mag: Quick file search & app launcher for Windows with community-made plugins. `MIT` · C#/.NET · ★16.2k · 2026-12
+- [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher) - Quick file search & app launcher for Windows with community-made plugins. `MIT` · C#/.NET · ★16.2k · 2026-12
 - [consolelabs/hidden](https://github.com/consolelabs/hidden) - Hidden Bar lets you hide menu bar items to give your Mac a cleaner look. `MIT` · Swift/iOS · ★15.7k · 2026-12
 - [LawnchairLauncher/lawnchair](https://github.com/LawnchairLauncher/lawnchair) - No clever tagline needed. `Apache-2.0` · Java/Gradle · ★14.1k · 2026-12
 - [Alexays/Waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway and wlroots-based compositors. `MIT` · C/C++ · ★12.2k · 2026-12
 - [gristlabs/grist-core](https://github.com/gristlabs/grist-core) - Open-source modern relational spreadsheet combining the flexibility of a spreadsheet with the robustness of a database, self-hostable via Docker. `Apache-2.0` · JavaScript/TypeScript · ★12.2k · 2026-12
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Open-source app that turns an old Android phone into a desk panel and touch control deck for your computer, with no cloud or account and no telemetry of its own. `MIT` · JavaScript/TypeScript · ★12.1k · 2026-12
 - [Cysharp/UniTask](https://github.com/Cysharp/UniTask) - Provides an efficient allocation free async/await integration for Unity. `MIT` · C#/.NET · ★11.3k · 2026-10
 - [google/skia](https://github.com/google/skia) - Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.  See documentation for contribution instructions. `BSD-3-Clause` · C/C++ · ★11.1k · 2026-12
 - [miniflux/v2](https://github.com/miniflux/v2) - Minimalist and opinionated feed reader. `Apache-2.0` · Go · ★10k · 2026-12
@@ -109,6 +110,7 @@
 - [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder al… `MIT` · Rust · ★3.6k · 2026-12
 - [Genivia/ugrep](https://github.com/Genivia/ugrep) - 🔍 ugrep 7.8 file pattern searcher -- a user-friendly, faster, more capable grep replacement. Includes a TUI, Google-like Boolean search with AND/OR/NOT, fuzz… `BSD-3-Clause` · C/C++ · ★3.3k · 2026-11
 - [Anze/KeyCluCask](https://github.com/Anze/KeyCluCask) - A simple and handy overview of application shortcuts. `BSD-3-Clause-Clear` · Swift/iOS · ★2.7k · 2026-09
+- [apache/hamilton](https://github.com/apache/hamilton) - Apache Hamilton helps data scientists and engineers define testable, modular, self-documenting dataflows, that encode lineage/tracing and metadata. Runs and… `Apache-2.0` · Python · ★2.7k · 2026-12
 - [didriksg/Crisp](https://github.com/didriksg/Crisp) - Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC brightness and volume, Extra Brightness… `MIT` · Swift/iOS · ★2.6k · 2026-12
 - [fayazara/Screendrop](https://github.com/fayazara/Screendrop) - A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free. `CC0-1.0` · Swift/iOS · ★2.6k · 2026-12
 - [zenangst/KeyboardCowboy](https://github.com/zenangst/KeyboardCowboy) - Privacy-respecting macOS productivity app for automating workflows, launching apps, and controlling your Mac entirely through keyboard shortcuts and contextu… `MIT` · Swift/iOS · ★2.3k · 2026-12
@@ -127,7 +129,9 @@
 - [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) - 307 procedural graphics studies for GLSL ES 3.00 and WebGL2. The project’s GLSL source, documentation, and rendered previews are available under the MIT Lice… `MIT` · Non précisé · ★1.2k · 2026-11
 - [floccusaddon/floccus](https://github.com/floccusaddon/floccus) - :cloud: Sync your bookmarks privately across browsers and devices. `MPL-2.0` · JavaScript/TypeScript · ★8.8k · 2026-12
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns. `MIT` · C/C++ · ★1.1k · 2026-12
+- [kamillobinski/thock](https://github.com/kamillobinski/thock) - A native macOS utility that adds sound effects to your keyboard. `MIT` · Swift/iOS · ★1.1k · 2026-11
 - [krezio/roomy](https://github.com/krezio/roomy) - Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click. `MIT` · C#/.NET · ★1.1k · 2026-12
+- [judofyr/spice](https://github.com/judofyr/spice) - Fine-grained parallelism with sub-nanosecond overhead in Zig. `0BSD` · Zig · ★982 · 2026-11
 - [crafter-station/Muelle](https://github.com/crafter-station/Muelle) - Lightweight macOS-style dock and optional menu bar for Windows 10 and 11, with glass visuals, magnification, Genie minimize effect, and no telemetry. `MIT` · Rust · ★941 · 2026-12
 - [keeweb/keeweb](https://github.com/keeweb/keeweb) - KeeWeb is a free and open-source password manager compatible with KeePass databases. It supports offline usage, local file storage, and optional cloud synchr… `MIT` · JavaScript/TypeScript · ★13.1k · 2026-05
 - [nilbuild/tinyhand](https://github.com/nilbuild/tinyhand) - A tiny hand on a stick that points at things on your Mac screen. `MIT` · Swift/iOS · ★861 · 2026-11
@@ -203,6 +207,7 @@
 - [WINBIGFOX/TimeScribe](https://github.com/WINBIGFOX/TimeScribe) - Modern & private time tracking for macOS & Windows. No cloud, no registration, no paywall. Just download and track your work hours 100% offline. `GPL-3.0` · PHP/Laravel · ★947 · 2026-11
 - [passbolt/passbolt_api](https://github.com/passbolt/passbolt_api) - Passbolt is an open-source password manager designed primarily for teams and organizations. It supports end-to-end encryption using OpenPGP and can be self-h… `AGPL-3.0` · PHP · ★6.3k · 2026-12
 - [protonpass/android-pass](https://github.com/protonpass/android-pass) - Proton Pass is an end-to-end encrypted password manager. `GPL-3.0` · Kotlin/Android/Gradle · ★830 · 2026-11
+- [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000) - Lightweight, native all-in-one desktop productivity suite for Windows. `GPL-3.0` · C/C++ · ★823 · 2026-12
 - [Hmily-LCG/FlowMouse](https://github.com/Hmily-LCG/FlowMouse) - An open-source mouse gesture extension designed for ultimate smoothness. Swipe your fingertips, enter the Flow. `GPL-3.0` · JavaScript/TypeScript · ★753 · 2026-11
 - [bramble-sh/bramble](https://github.com/bramble-sh/bramble) - Local-first password manager with direct device-to-device sync. `GPL-3.0` · JavaScript/TypeScript · ★721 · 2026-12
 - [nisrulz/app-privacy-policy-generator](https://github.com/nisrulz/app-privacy-policy-generator) - Generate a customized Privacy Policy and Terms of Use document for your mobile apps. `AGPL-3.0` · JavaScript/TypeScript · ★5k · 2026-11

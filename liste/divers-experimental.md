@@ -1,6 +1,6 @@
 # Divers & expérimental
 
-[← Retour au README](../README.md) · 264 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 269 projets, triés par qualité (licence, activité, popularité).
 
 ## Divers
 
@@ -23,7 +23,6 @@
 - [uutils/coreutils](https://github.com/uutils/coreutils) - Cross-platform Rust rewrite of the GNU coreutils. `MIT` · Rust · ★24.5k · 2026-12
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) - 📦🚀 Fully automated version management and package publishing. `MIT` · JavaScript/TypeScript · ★24.2k · 2026-12
 - [magic-wormhole/magic-wormhole](https://github.com/magic-wormhole/magic-wormhole) - Get things from one computer to another, safely. `MIT` · Python · ★23.1k · 2026-11
-- [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) - Remove large amounts of unwanted applications quickly. `Apache-2.0` · C#/.NET · ★23k · 2026-09
 - [newsnext/newsnow](https://github.com/newsnext/newsnow) - Elegant reading of real-time and hottest news. `MIT` · JavaScript/TypeScript · ★22.7k · 2026-11
 - [lima-vm/lima](https://github.com/lima-vm/lima) - Linux virtual machines, with a focus on running containers. `Apache-2.0` · Go · ★22.6k · 2026-12
 - [doitsujin/dxvk](https://github.com/doitsujin/dxvk) - A Vulkan-based translation layer for Direct3D 8/9/10/11 which allows running 3D applications on Linux using Wine. `Zlib` · C/C++ · ★18.7k · 2026-12
@@ -87,6 +86,7 @@
 - [d2lang/d2](https://github.com/d2lang/d2) - Modern open-source diagram scripting language that converts text into professional architecture, workflow, and infrastructure diagrams. `MPL-2.0` · Go · ★26k · 2026-12
 - [SpacehuhnTech/WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) - Wireless keystroke injection attack platform. `MIT` · C/C++ · ★3.4k · 2026-11
 - [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) - Kronos: A Foundation Model for the Language of Financial Markets. `MIT` · Python · ★48.5k · 2026-04
+- [selvoxel/corestrap](https://github.com/selvoxel/corestrap) - Corestrap (formerly known as Bloxstrap) is a third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improveme… `MIT` · C#/.NET · ★3.3k · 2026-12
 - [microsoft/mxc](https://github.com/microsoft/mxc) - Policy-driven, layered isolation and containment. `MIT` · Rust · ★3.2k · 2026-12
 - [dashdogy/MFG-Unlocker](https://github.com/dashdogy/MFG-Unlocker) - DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs. `MIT` · C/C++ · ★3.2k · 2026-12
 - [catppuccin/tmux](https://github.com/catppuccin/tmux) - 💽 Soothing pastel theme for Tmux. `MIT` · Shell · ★3.2k · 2026-10
@@ -116,6 +116,7 @@
 - [streetsidesoftware/cspell](https://github.com/streetsidesoftware/cspell) - A Spell Checker for Code! `MIT` · JavaScript/TypeScript · ★1.7k · 2026-12
 - [winstonjs/winston](https://github.com/winstonjs/winston) - A logger for just about everything. `MIT` · JavaScript/TypeScript · ★24.5k · 2026-07
 - [ChromeDevTools/devtools-protocol](https://github.com/ChromeDevTools/devtools-protocol) - Chrome DevTools Protocol. `BSD-3-Clause` · JavaScript/TypeScript · ★1.6k · 2026-12
+- [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) - Remove large amounts of unwanted applications quickly. `Apache-2.0` · C#/.NET · ★23k · 2026-09
 - [siliconjungle/shapeshift-labs-ink-studio](https://github.com/siliconjungle/shapeshift-labs-ink-studio) - Sculpting, animation and simulation toolkit for pixel-art Gaussian splats. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-11
 - [tarwin/tinyjsapp](https://github.com/tarwin/tinyjsapp) - Tiny desktop apps for macOS, Windows and Linux: a txiki.js backend + a native webview window. `MIT` · C/C++ · ★1.5k · 2026-12
 - [catppuccin/discord](https://github.com/catppuccin/discord) - 🎮 Soothing pastel theme for Discord. `MIT` · JavaScript/TypeScript · ★1.5k · 2026-12
@@ -124,6 +125,7 @@
 - [executablebooks/markdown-it-py](https://github.com/executablebooks/markdown-it-py) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed. Now in Python! `MIT` · Python · ★1.4k · 2026-11
 - [LegacyUpdate/LegacyUpdate](https://github.com/LegacyUpdate/LegacyUpdate) - Get back online, activate, and install updates on your legacy Windows PC. `Apache-2.0` · C/C++ · ★1.4k · 2026-10
 - [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) - A  shared budget web application. `BSD-2-Clause` · Python · ★1.4k · 2026-12
+- [onekb/OpenUU](https://github.com/onekb/OpenUU) - Free, open-source remote desktop that can put a single app from another computer on your screen as a real window. `MIT` · Swift/iOS · ★1.3k · 2026-12
 - [setube/stackprism](https://github.com/setube/stackprism) - StackPrism is a browser extension for detecting website technology stacks. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-11
 - [cabaletta/baritone](https://github.com/cabaletta/baritone) - A Minecraft pathfinder bot. `LGPL-3.0` · Java/Gradle · ★9.4k · 2026-12
 - [lxc/incus-os](https://github.com/lxc/incus-os) - Immutable Linux OS to run Incus. `Apache-2.0` · Go · ★1.2k · 2026-12
@@ -145,6 +147,7 @@
 - [google-deepmind/torax](https://github.com/google-deepmind/torax) - TORAX: Tokamak transport simulation in JAX. `Apache-2.0` · Python · ★761 · 2026-12
 - [Stephan-S/FS25_AutoDrive](https://github.com/Stephan-S/FS25_AutoDrive) - FS25 version of the AutoDrive mod. `MIT` · Lua · ★693 · 2026-11
 - [KolbyML/Manatan](https://github.com/KolbyML/Manatan) - Seamless immersion language learning for anime, manga, novels on all platforms. `MIT` · Rust · ★639 · 2026-12
+- [ggml-org/Llama-Windows](https://github.com/ggml-org/Llama-Windows) - Llama is a Windows 11 tray app for running llama.cpp models locally. It's a WinUI 3 port of Llama for Mac. `MIT` · C#/.NET · ★613 · 2026-12
 - [WollyMonjac/Tiny-2.1](https://github.com/WollyMonjac/Tiny-2.1) - Language model for DOS that fits on a floppy disk. `MIT` · Python · ★603 · 2026-11
 - [gookit/event](https://github.com/gookit/event) - 📢 Lightweight event manager and dispatcher implements by Go. Go实现的轻量级的事件管理、调度程序库, 支持设置监听器的优先级, 支持使用通配符来进行一组事件的监听. `MIT` · Go · ★582 · 2026-12
 - [umarz317/WatchPointer](https://github.com/umarz317/WatchPointer) - Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag. `MIT` · Swift/iOS · ★581 · 2026-11
@@ -208,6 +211,7 @@
 - [LemmyNet/lemmy](https://github.com/LemmyNet/lemmy) - Lemmy is a decentralized alternative to Reddit, allowing communities to federate without centralized moderation or data harvesting. `AGPL-3.0` · Rust · ★14.7k · 2026-12
 - [abusoww/tuxmate](https://github.com/abusoww/tuxmate) - THE MISSING BULK APP INSTALLER FOR LINUX. `GPL-3.0` · JavaScript/TypeScript/Next.js · ★1.9k · 2026-12
 - [hedge-dev/XenonRecomp](https://github.com/hedge-dev/XenonRecomp) - XenonRecomp is a tool that converts Xbox 360 executables into C++ code, which can then be recompiled for any platform. `MIT` · C/C++ · ★6.8k · 2025-08
+- [saragordic/window-sweaters](https://github.com/saragordic/window-sweaters) - A macOS menu-bar app that dresses your windows in knitted borders. `GPL-3.0` · C/C++ · ★1.6k · 2026-11
 - [wayvr-org/wayvr](https://github.com/wayvr-org/wayvr) - Your way to enjoy VR on Linux, incl. Frame. Run apps inside VR & access your Wayland/X11 screens from Monado/WiVRn/SteamVR. `GPL-3.0` · Rust · ★1.5k · 2026-12
 - [Sethispr/image-compressor](https://github.com/Sethispr/image-compressor) - Fast, private, batch image compressor website (WebAssembly). `MIT` · JavaScript/TypeScript · ★102 · 2026-08
 - [patchzyy/Wiicompiled](https://github.com/patchzyy/Wiicompiled) - A native PC port of Mario Kart Wii, made with static recompilation. `GPL-3.0` · C#/.NET · ★1.5k · 2026-12
@@ -268,3 +272,4 @@
 - [yihui/litedown](https://github.com/yihui/litedown) - A lightweight version of R Markdown (without using Pandoc or knitr). `NOASSERTION` · C/C++ · ★281 · 2026-12
 - [popo4512/SiteMirror-Lite](https://github.com/popo4512/SiteMirror-Lite) - A lightweight tool to mirror and archive websites locally. `sans licence` · JavaScript/TypeScript · ★272 · 2025-12
 - [weijunext/indie-hacker-tools](https://github.com/weijunext/indie-hacker-tools) - 收录独立开发者出海技术栈和工具. `sans licence` · Non précisé · ★8k · 2025-07
+- [rlabbe/Kalman-and-Bayesian-Filters-in-Python](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python) - Introductory text for Kalman and Bayesian filters. All code is written in Python, and the book itself is written using Jupyter Notebook so that you can run a… `CC-BY-NC` · Python · ★19.5k · 2024-08
