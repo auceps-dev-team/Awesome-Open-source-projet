@@ -1,6 +1,6 @@
 # Commerce & finance
 
-[← Retour au README](../README.md) · 186 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 191 projets, triés par qualité (licence, activité, popularité).
 
 ## Facturation, comptabilité, ERP
 
@@ -81,6 +81,7 @@
 - [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) - Free and open-source webshop solution for hostings. `MIT` · PHP/Laravel · ★2.9k · 2026-12
 - [DigitalShieldOfficial/USDT-Payment-Gateway](https://github.com/DigitalShieldOfficial/USDT-Payment-Gateway) - A lightweight USDT/USDC payment gateway with multi-chain support, integration guides, SDK documentation, and merchant demos.轻量级 USDT/USDC 支付网关，提供多链支持、接入指南、SD… `MIT` · Python · ★2.6k · 2026-11
 - [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing. `Apache-2.0` · Go · ★2.5k · 2026-12
+- [cake-tech/cake_wallet](https://github.com/cake-tech/cake_wallet) - Cake Wallet is an open-source, non-custodial, and private multi-currency crypto wallet for Android, iOS, macOS, and Linux. `MIT` · Dart/Flutter · ★2.1k · 2026-12
 - [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) - Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data qualit… `Apache-2.0` · Rust · ★1.6k · 2026-12
 - [juspay/hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) - One library  Many payment processors  Scale to multiple processors with few lines of code. `Apache-2.0` · Rust · ★1.4k · 2026-12
 - [kdeldycke/awesome-billing](https://github.com/kdeldycke/awesome-billing) - 💰 Billing & Payments knowledge for cloud platforms. `CC0-1.0` · Python · ★1.4k · 2026-12
@@ -88,20 +89,22 @@
 - [shetabit/payment](https://github.com/shetabit/payment) - Simple laravel payment package , supports multiple drivers. `MIT` · PHP · ★961 · 2026-09
 - [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) - 个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay. `CC-BY` · Non précisé · ★830 · 2026-12
 - [RushB-fr/freekiosk](https://github.com/RushB-fr/freekiosk) - FreeKiosk - Open-Source Android Kiosk Mode & Tablet Lockdown App for Digital Signage, Dashboards, POS & Single-Purpose Devices. Free Alternative to Fully Kio… `MIT` · JavaScript/TypeScript · ★786 · 2026-12
-- [billabear/billabear](https://github.com/billabear/billabear) - Subscription Management and Billing System. `Apache-2.0` · PHP · ★761 · 2026-09
+- [silverstripe/silverstripe-framework](https://github.com/silverstripe/silverstripe-framework) - Silverstripe Framework, the MVC framework that powers Silverstripe CMS. `BSD-3-Clause` · PHP · ★728 · 2026-12
 - [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) - Complete Ethereum library and wallet implementation in JavaScript. `MIT` · JavaScript/TypeScript · ★8.7k · 2026-06
 - [coinbase/x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP. `Apache-2.0` · JavaScript/TypeScript · ★188 · 2026-12
+- [billabear/billabear](https://github.com/billabear/billabear) - Subscription Management and Billing System. `Apache-2.0` · PHP · ★761 · 2026-09
 - [ali-zahedi/az-iranian-bank-gateways](https://github.com/ali-zahedi/az-iranian-bank-gateways) - درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با استفاده از پایتون. `MIT` · Python · ★620 · 2026-02
 - [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) - Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support. `GPL-3.0` · PHP/Laravel · ★1.3k · 2026-12
 - [lakasir/lakasir](https://github.com/lakasir/lakasir) - POS open-source, simple things only need simple solutions. `GPL-3.0` · PHP/Laravel · ★926 · 2026-12
-- [vsys-host/shkeeper.io](https://github.com/vsys-host/shkeeper.io) - SHKeeper is a self-hosted and open-source cryptocurrency gateway payment processor. It's integrate with popular CMS, any e-commerce, your own code or product. `GPL-3.0` · Python/Django · ★658 · 2026-09
 - [itflow-org/itflow](https://github.com/itflow-org/itflow) - All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location… `AGPL-3.0` · PHP · ★1.1k · 2026-12
+- [vsys-host/shkeeper.io](https://github.com/vsys-host/shkeeper.io) - SHKeeper is a self-hosted and open-source cryptocurrency gateway payment processor. It's integrate with popular CMS, any e-commerce, your own code or product. `GPL-3.0` · Python/Django · ★658 · 2026-09
 - [saleor/storefront](https://github.com/saleor/storefront) - Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS. `FSL-1.1` · JavaScript/TypeScript/Next.js · ★1.7k · 2026-12
 - [tngoman/Store-POS](https://github.com/tngoman/Store-POS) - Modern Electron Point of Sale — React till, Express + SQLite API, LAN multi-terminal, catalog/photos, and Windows installer. `sans licence` · JavaScript/TypeScript · ★1.1k · 2026-10
 - [TareqMonwer/Django-School-Management](https://github.com/TareqMonwer/Django-School-Management) - Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admissions, and track results effortlessly,… `sans licence` · Python/Django · ★598 · 2026-11
 - [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) - Rust full node implementation of the Fuel v2 protocol. `Apache-2.0` · Rust · ★56.7k · 2026-12
 - [ai/nanoid](https://github.com/ai/nanoid) - A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript. `MIT` · JavaScript/TypeScript · ★27.1k · 2026-11
 - [foundry-rs/foundry](https://github.com/foundry-rs/foundry) - Blazing fast, portable and modular toolkit for Ethereum application development, written in Rust. `Apache-2.0` · Rust · ★10.8k · 2026-12
+- [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) - A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more. `MIT` · JavaScript/TypeScript · ★5.5k · 2026-12
 - [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) - Lightweight Java and Android library for integration with Ethereum clients. `Apache-2.0` · Java/Gradle · ★5.4k · 2026-12
 - [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) - Nimbus: an Ethereum Execution Client for Resource-Restricted Devices. `Apache-2.0` · Swift/iOS · ★637 · 2026-12
 - [erigontech/erigon](https://github.com/erigontech/erigon) - Ethereum implementation on the efficiency frontier. `LGPL-3.0` · Go · ★3.6k · 2026-12
@@ -123,10 +126,11 @@
 - [QuantConnect/Lean](https://github.com/QuantConnect/Lean) - LEAN is an event-driven, professional-caliber algorithmic trading platform built with a passion for elegant engineering and deep quant concept modeling. Out-… `Apache-2.0` · C#/.NET · ★22.9k · 2026-12
 - [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Build, test, and deploy ML-driven trading strategies, from data sourcing to live execution. `MIT` · Python · ★22.2k · 2026-12
 - [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) - Hummingbot is an open-source framework that helps you design and deploy automated trading strategies, or bots, that can run on many centralized or decentrali… `Apache-2.0` · Python · ★21.5k · 2026-12
+- [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) - Performant financial charts built with HTML5 canvas. `Apache-2.0` · JavaScript/TypeScript · ★18.3k · 2026-12
 - [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) - Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. `MIT` · Python · ★9.8k · 2026-12
+- [monid-ai/monid](https://github.com/monid-ai/monid) - OpenRouter, but for agent tools. One base URL, one key, and an agent can reach 2,000+ tools across 72+ providers: web search and scraping, people and company… `MIT` · JavaScript/TypeScript/Deno · ★6.8k · 2026-12
 - [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) - NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset, multi-venue trading systems. `LGPL-3.0` · Rust · ★32.1k · 2026-12
 - [ErTasselli/OpenTerminal](https://github.com/ErTasselli/OpenTerminal) - A Terminal-style trading dashboard built entirely on free public market data. No API keys, no subscriptions. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-10
-- [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) - News Aggregation · AI Ratings · Trading Signals · Real-time Updates. `MIT` · Python · ★2.4k · 2026-09
 - [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) - 📊 Send TradingView alerts to Telegram, Discord, Slack, Twitter and Email. `MIT` · Python · ★1.9k · 2026-12
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) - The Official Python SDK for Alpaca API. `Apache-2.0` · Python · ★1.6k · 2026-12
 - [B-M-Capital-Research/honeclaw](https://github.com/B-M-Capital-Research/honeclaw) - HoneClaw (Hone-Financial) is dedicated to being a professional investment assistant that truly understands you. `MIT` · Rust · ★749 · 2026-11
@@ -134,6 +138,7 @@
 - [jackson-cmd/risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) - AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2… `MIT` · Python · ★528 · 2026-12
 - [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) - An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. `Apache-2.0` · Python · ★7.4k · 2026-02
 - [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) - Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity. `MIT` · Python · ★6.2k · 2026-07
+- [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) - News Aggregation · AI Ratings · Trading Signals · Real-time Updates. `MIT` · Python · ★2.4k · 2026-09
 - [hopit-ai/india-trade-cli](https://github.com/hopit-ai/india-trade-cli) - Vibe Trading , agentic AI trading platform for Indian markets. 7 LLM analyst agents analyze stocks in parallel, debate bull vs bear, and deliver trade plans.… `MIT` · Python · ★138 · 2026-09
 - [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) - Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC. `sans licence` · Python · ★48.6k · 2026-12
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance). `sans licence` · Python · ★31.1k · 2026-12
@@ -200,5 +205,5 @@
 - [givanz/Vvveb](https://github.com/givanz/Vvveb) - Powerful and easy to use cms to build websites, blogs or ecommerce stores. `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-10
 - [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) - Open-source online marketplace connecting farmers and food hubs directly with individuals and local businesses, offering an alternative to concentrated agri-… `AGPL-3.0` · Ruby/Rails · ★1.3k · 2026-12
 - [chatgptuk/ldc-shop](https://github.com/chatgptuk/ldc-shop) - Linux DO Credit Virtual Goods Shop. `sans licence` · JavaScript/TypeScript/Next.js · ★499 · 2026-10
-- [skr-shop/manuals](https://github.com/skr-shop/manuals) - Do design No code 💻📱🛒📚. `sans licence` · JavaScript/TypeScript · ★2.5k · 2025-12
 - [fajarghifar/inventory-management-system](https://github.com/fajarghifar/inventory-management-system) - ✍Building an Inventory Management System with Laravel 10. `sans licence` · PHP/Laravel · ★526 · 2026-09
+- [skr-shop/manuals](https://github.com/skr-shop/manuals) - Do design No code 💻📱🛒📚. `sans licence` · JavaScript/TypeScript · ★2.5k · 2025-12

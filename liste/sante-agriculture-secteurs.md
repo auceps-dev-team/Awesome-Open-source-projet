@@ -1,6 +1,6 @@
 # Santé, agriculture & secteurs
 
-[← Retour au README](../README.md) · 107 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 110 projets, triés par qualité (licence, activité, popularité).
 
 ## Santé, agriculture, géo, énergie
 
@@ -18,6 +18,7 @@
 - [traccar/traccar](https://github.com/traccar/traccar) - Open source GPS tracking platform - self-hosted or managed, 200+ device protocols. `Apache-2.0` · Java/Gradle · ★8.3k · 2026-12
 - [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - Claude or Codex reads your codebase and draws an interactive map of it. Every part, file and web request gets a plain-English name, and every connection betw… `MIT` · JavaScript/TypeScript · ★7.6k · 2026-11
 - [Azgaar/Fantasy-Map-Generator](https://github.com/Azgaar/Fantasy-Map-Generator) - Web application generating interactive and highly customizable maps. `MIT` · JavaScript/TypeScript · ★6.3k · 2026-12
+- [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) - Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Py… `Apache-2.0` · Python · ★6.2k · 2026-12
 - [Pouzor/homelable](https://github.com/Pouzor/homelable) - Self-hosted homelab visualization, documentation, network scanning, and live monitoring — map, document, and watch your whole homelab without an external wik… `MIT` · JavaScript/TypeScript · ★5.7k · 2026-12
 - [farm-fe/farm](https://github.com/farm-fe/farm) - Extremely fast Vite-compatible web build tool written in Rust. `MIT` · Rust · ★5.6k · 2026-12
 - [Live-Charts/LiveCharts2](https://github.com/Live-Charts/LiveCharts2) - Beautiful, interactive charts, maps, and gauges. One API for every .NET UI framework. `MIT` · C#/.NET · ★5.5k · 2026-12
@@ -62,19 +63,21 @@
 - [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) - Parse Apple Health & Whoop exports into a local SQLite database. Zero dependencies. Zero network requests. MIT licensed. `MIT` · Python · ★95 · 2026-03
 - [farmOS/farmOS](https://github.com/farmOS/farmOS) - FarmOS: A web-based farm record keeping application. `GPL-2.0` · PHP · ★1.4k · 2026-12
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise) - Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP. `AGPL-3.0` · Python · ★8.5k · 2026-12
+- [HeyOkay/HaloBattery](https://github.com/HeyOkay/HaloBattery) - Battery levels for wireless devices in the Windows tray. C#/.NET NativeAOT with on-demand WinUI Settings. `GPL-3.0` · C#/.NET · ★1k · 2026-12
 - [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) - Open-Meteo is an open-source weather API that offers free access for non-commercial use. No API key is required, so you can start using it immediately. `AGPL-3.0` · Swift/iOS · ★6.8k · 2026-12
 - [dezoomify/dezoomify](https://github.com/dezoomify/dezoomify) - Dezoomify is a web application to download zoomable images from museum websites, image galleries, and map viewers. Many different zoomable image technologies… `GPL-3.0` · Rust · ★864 · 2026-12
 - [earthians/marley](https://github.com/earthians/marley) - Open Source, Enterprise and Modern Health Information System. `GPL-3.0` · Python · ★565 · 2026-12
 - [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) - Wanderer is a self-hosted trail database. Save your adventures! `AGPL-3.0` · Go · ★4.1k · 2026-12
-- [lifedever/health-tick-release](https://github.com/lifedever/health-tick-release) - HealthTick - macOS Menu Bar Sedentary Reminder Tool. `GPL-3.0` · Swift/iOS · ★469 · 2026-09
 - [openremote/core](https://github.com/openremote/core) - 100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps. `AGPL-3.0` · Java/Gradle · ★2.2k · 2026-12
 - [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) - Fast-paced open-source top-down tactical shooter featuring moddable gameplay, dedicated servers, map editor, and competitive multiplayer. `AGPL-3.0` · C/C++ · ★1.7k · 2026-11
 - [CNCKitchen/ScanRuler](https://github.com/CNCKitchen/ScanRuler) - Check a 3D scan against what it should have been, entirely in your browser: fit spheres, cylinders and planes to the scan and measure between them, paint its… `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [OpenStrap/edge](https://github.com/OpenStrap/edge) - App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Exercise, Sleep, Recovery, Stra… `AGPL-3.0` · Dart/Flutter/Flutter · ★1k · 2026-12
+- [lifedever/health-tick-release](https://github.com/lifedever/health-tick-release) - HealthTick - macOS Menu Bar Sedentary Reminder Tool. `GPL-3.0` · Swift/iOS · ★469 · 2026-09
 - [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) - Scalable, distributed multi-model database built in Rust that unifies document, graph, relational, time-series, and geospatial data with a built-in API and p… `BUSL-1.1` · Rust · ★33.4k · 2026-12
 - [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL. `sans licence` · Rust · ★7.1k · 2026-11
-- [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) - SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together. `LicenseRef-NoSale` · JavaScript/TypeScript · ★7k · 2026-12
+- [CodeWithCJ/SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) - SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health, together. `LicenseRef-NoSale` · JavaScript/TypeScript · ★7k · 2026-12
 - [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) - This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 year… `CC-BY-NC` · Shell · ★31k · 2026-06
+- [growingdatafoundation/awesome-agriculture](https://github.com/growingdatafoundation/awesome-agriculture) - Open source technology for agriculture, farming, and gardening. `NOASSERTION` · JavaScript/TypeScript · ★1.9k · 2026-12
 - [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) - Open source technology for agriculture, farming, and gardening. `NOASSERTION` · Non précisé · ★1.9k · 2026-11
 - [Ozark-Connect/NetworkOptimizer](https://github.com/Ozark-Connect/NetworkOptimizer) - Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel opti… `BUSL-1.1` · C#/.NET · ★1.4k · 2026-12
 - [ClemensElflein/OpenMower](https://github.com/ClemensElflein/OpenMower) - Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots! `CC-BY-NC` · Shell · ★6.8k · 2026-09

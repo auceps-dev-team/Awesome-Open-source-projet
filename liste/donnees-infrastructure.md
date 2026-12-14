@@ -1,6 +1,6 @@
 # Données & infrastructure
 
-[← Retour au README](../README.md) · 595 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 609 projets, triés par qualité (licence, activité, popularité).
 
 ## Auto-hébergement, DevOps, réseau
 
@@ -45,6 +45,7 @@
 - [kopia/kopia](https://github.com/kopia/kopia) - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication.… `Apache-2.0` · Go · ★15k · 2026-12
 - [basecamp/kamal](https://github.com/basecamp/kamal) - Deploy web apps anywhere. `MIT` · Ruby · ★14.8k · 2026-12
 - [xpipe-io/xpipe](https://github.com/xpipe-io/xpipe) - Access your entire server infrastructure from your local desktop. `Apache-2.0` · Java/Gradle · ★14.7k · 2026-12
+- [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) - Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup. `Apache-2.0` · Shell · ★14.6k · 2026-12
 - [ClementTsang/bottom](https://github.com/ClementTsang/bottom) - Yet another cross-platform graphical process/system monitor. `MIT` · Rust · ★14.5k · 2026-12
 - [borgbackup/borg](https://github.com/borgbackup/borg) - Deduplicating archiver with compression and authenticated encryption. `BSD-2-Clause` · Python · ★14k · 2026-12
 - [wallabag/wallabag](https://github.com/wallabag/wallabag) - Self-hostable read-it-later web app for saving articles and web pages to read distraction-free, with content extraction that strips pop-ups and clutter. `MIT` · PHP · ★13.1k · 2026-12
@@ -58,7 +59,6 @@
 - [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) - Pocket ID is an easy-to-use OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. `BSD-2-Clause` · Go · ★10.6k · 2026-12
 - [tilt-dev/tilt](https://github.com/tilt-dev/tilt) - Define your dev environment as code. For microservice apps on Kubernetes. `Apache-2.0` · Go · ★10.2k · 2026-12
 - [Abdenasser/neohtop](https://github.com/Abdenasser/neohtop) - 💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte). `MIT` · JavaScript/TypeScript/SvelteKit · ★9.6k · 2026-10
-- [pterodactyl/panel](https://github.com/pterodactyl/panel) - Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game ser… `MIT` · PHP/Laravel · ★9.6k · 2026-11
 - [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser) - FileBrowser Quantum: The best free self-hosted web-based file manager. `Apache-2.0` · Go · ★9.5k · 2026-12
 - [cloudflare/vinext](https://github.com/cloudflare/vinext) - Cloudflare's vinext reimplements the Next.js API surface on Vite, deploy anywhere. `MIT` · JavaScript/TypeScript · ★9.5k · 2026-12
 - [podman-container-tools/buildah](https://github.com/podman-container-tools/buildah) - A tool that facilitates building OCI images. `Apache-2.0` · Go · ★9.2k · 2026-12
@@ -84,6 +84,7 @@
 - [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) - ⛅️ Home to Wrangler, the CLI for Cloudflare Workers®. `Apache-2.0` · JavaScript/TypeScript · ★4.8k · 2026-12
 - [projectcontour/contour](https://github.com/projectcontour/contour) - Contour is a Kubernetes ingress controller using Envoy proxy. `Apache-2.0` · JavaScript/TypeScript · ★4k · 2026-12
 - [composerize/composerize](https://github.com/composerize/composerize) - 🏃→🎼  docker run asdlksjfksdf  docker-composerize up. `MIT` · JavaScript/TypeScript · ★3.8k · 2026-10
+- [grafana/alloy](https://github.com/grafana/alloy) - OpenTelemetry Collector distribution with programmable pipelines. `Apache-2.0` · Go · ★3.8k · 2026-12
 - [kejilion/sh](https://github.com/kejilion/sh) - KEJILION.SH 一款全功能的Linux管理脚本！An all-in-one Linux management script! `Apache-2.0` · Shell · ★3.6k · 2026-11
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) - Lastbook is a community built and maintained offline survival library for Mac, Windows and Linux. `MIT` · Python · ★3.2k · 2026-12
 - [zachlatta/freeflow](https://github.com/zachlatta/freeflow) - Free & fast alternative to Wispr Flow. `MIT` · Swift/iOS · ★3.2k · 2026-12
@@ -139,6 +140,7 @@
 - [yetone/alma-relay](https://github.com/yetone/alma-relay) - Self-host the relay for Alma Remote Access, control your desktop Alma from your phone, anywhere. Docker or Cloudflare Workers. `MIT` · JavaScript/TypeScript · ★617 · 2026-11
 - [kellerlabs/homeracker](https://github.com/kellerlabs/homeracker) - A fully modular 3D-printable rack-building system. `MIT` · Python · ★570 · 2026-12
 - [Nuzair46/Monarch](https://github.com/Nuzair46/Monarch) - Detach, restore, and switch monitor layouts without touching cables. `MIT` · Rust · ★542 · 2026-12
+- [davidondrej/superbot](https://github.com/davidondrej/superbot) - Open-source, self-hosted Grok Bot alternative. `MIT` · Rust · ★524 · 2026-11
 - [eh8/chenglab](https://github.com/eh8/chenglab) - NixOS setup for my homelab and personal computers. `MIT` · Swift/iOS · ★476 · 2026-11
 - [ByteDance-Seed/Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3) - Depth Anything 3. `Apache-2.0` · Python · ★6.8k · 2026-07
 - [netdata/netdata](https://github.com/netdata/netdata) - Netdata is an open-source, real-time infrastructure monitoring platform. Monitor, detect, and act across your entire infrastructure. `GPL-3.0` · Go · ★81.8k · 2026-12
@@ -173,6 +175,7 @@
 - [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) - Run sing-box/mihomo as client in shell. `GPL-3.0` · Shell · ★13.7k · 2026-12
 - [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) - A free, secure and open source app for Android to manage your 2-step verification tokens. `GPL-3.0` · Java/Gradle · ★13.7k · 2026-11
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - Open-source remote desktop software with self-hosting support, end-to-end control, and cross-platform remote access. `AGPL-3.0` · Rust · ★133.3k · 2026-12
+- [moghtech/komodo](https://github.com/moghtech/komodo) - 🦎 a tool to build and deploy software on many servers 🦎. `GPL-3.0` · Rust · ★13.2k · 2026-12
 - [Kareadita/Kavita](https://github.com/Kareadita/Kavita) - Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server… `GPL-3.0` · C#/.NET · ★12.2k · 2026-12
 - [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) - CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices toget… `GPL-3.0` · C/C++ · ★11.8k · 2026-12
 - [screego/server](https://github.com/screego/server) - Self-hosted, low-latency screen sharing for developers, built on WebRTC with an integrated TURN server. `GPL-3.0` · Go · ★10.8k · 2026-10
@@ -181,6 +184,7 @@
 - [huami1314/GestaltX](https://github.com/huami1314/GestaltX) - An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. `GPL-3.0` · Swift/iOS · ★9.3k · 2026-12
 - [JavatoDev-com/internet-banking-concept-microservices](https://github.com/JavatoDev-com/internet-banking-concept-microservices) - Internet Banking Concept Microservices. `MIT` · Java · ★590 · 2026-07
 - [ntop/ntopng](https://github.com/ntop/ntopng) - Web-based Traffic and Cybersecurity Network Traffic Monitoring. `GPL-3.0` · Lua · ★8.4k · 2026-12
+- [garethgeorge/backrest](https://github.com/garethgeorge/backrest) - Backrest is a web UI and orchestrator for restic backup. `GPL-3.0` · Go · ★8.1k · 2026-12
 - [Prowlarr/Prowlarr](https://github.com/Prowlarr/Prowlarr) - Prowlarr is an indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps, supporting management of both… `GPL-3.0` · C#/.NET · ★7.7k · 2026-12
 - [XayahSuSuSu/Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) - DataBackup for Android 7.0+. `GPL-3.0` · Kotlin/Android · ★7.7k · 2026-12
 - [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) - The sleekest looking WEBUI for qBittorrent made with Vuejs! `GPL-3.0` · JavaScript/TypeScript · ★7.1k · 2026-12
@@ -195,6 +199,7 @@
 - [nextcloud/desktop](https://github.com/nextcloud/desktop) - The Nextcloud Desktop Client is an app to synchronize files from Nextcloud Server with your computer available for Windows, macOS and Linux. `GPL-2.0` · C/C++ · ★4k · 2026-12
 - [ExTV/Podroid](https://github.com/ExTV/Podroid) - A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps. `GPL-2.0` · Kotlin/Android/Gradle · ★4k · 2026-12
 - [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web. `AGPL-3.0` · JavaScript/TypeScript · ★29.1k · 2026-12
+- [ophub/fnnas](https://github.com/ophub/fnnas) - Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3… `GPL-2.0` · Shell · ★3.5k · 2026-12
 - [Jamonygr/azure-landing-zone-lab](https://github.com/Jamonygr/azure-landing-zone-lab) - Learn Azure infrastructure with this hands-on Terraform lab. Deploys a complete enterprise environment with hub-spoke networking, firewall, VPN, identity ser… `MIT` · Non précisé · ★228 · 2026-08
 - [shrimqy/Sefirah](https://github.com/shrimqy/Sefirah) - Phone Link / KDE Connect alternative. `GPL-3.0` · C#/.NET · ★3.1k · 2026-11
 - [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty. `GPL-3.0` · Kotlin/Android · ★3.1k · 2026-12
@@ -232,6 +237,7 @@
 - [scanopy/scanopy](https://github.com/scanopy/scanopy) - Network diagrams that update themselves. `AGPL-3.0` · Rust · ★6k · 2026-12
 - [deuxfleurs-org/garage](https://github.com/deuxfleurs-org/garage) - (Mirror) S3-compatible object store for small self-hosted geo-distributed deployments. Main repo: https://git.deuxfleurs.fr/Deuxfleurs/garage. `AGPL-3.0` · Rust · ★5k · 2026-11
 - [getfider/fider](https://github.com/getfider/fider) - Open platform to collect and prioritize feedback. `AGPL-3.0` · Go · ★4.7k · 2026-12
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale. `AGPL-3.0` · C/C++ · ★4.6k · 2026-12
 - [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) - An open-source VPN client for bypassing censorship, with self-deployed Cloudflare Workers, WARP, MASQUE, Psiphon, Tor, DNS mode and Chain proxies. `GPL-3.0` · Dart/Flutter/Flutter · ★546 · 2026-12
 - [HasangerGames/suroi](https://github.com/HasangerGames/suroi) - Open-source 2D battle royale game inspired by surviv.io featuring multiplayer gameplay, browser-based action, and self-hostable server infrastructure. `GPL-3.0` · JavaScript/TypeScript · ★521 · 2026-12
 - [PatchMon/PatchMon](https://github.com/PatchMon/PatchMon) - Linux Patch Management & Automation Platform. `AGPL-3.0` · Go · ★3.8k · 2026-11
@@ -258,12 +264,12 @@
 - [Finsys/dockhand](https://github.com/Finsys/dockhand) - Modern, privacy-focused Docker management UI with real-time container monitoring, visual Compose stack orchestration, and multi-host support. `BUSL-1.1` · JavaScript/TypeScript/SvelteKit · ★7.3k · 2026-11
 - [cloud-hypervisor/cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) - Cloud Hypervisor is an open source Virtual Machine Monitor (VMM) that runs on top of the KVM hypervisor and the Microsoft Hypervisor (MSHV). `sans licence` · Rust · ★6.6k · 2026-12
 - [pablogila/WakeMyPotato](https://github.com/pablogila/WakeMyPotato) - Restart a Linux server made of a potato laptop after power outages. `AGPL-3.0` · Shell · ★148 · 2026-07
-- [mlabouardy/komiser](https://github.com/mlabouardy/komiser) - Open-source cloud-environment inspector. Supporting AWS, GCP, Azure, and more! Your cloud resources will have nowhere to hide! `Elastic-2.0` · Go · ★4.2k · 2026-09
 - [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) - A Simplified, Focused and Open NAS OS. `sans licence` · Shell · ★3.2k · 2026-12
 - [phpipam/phpipam](https://github.com/phpipam/phpipam) - PhpIPAM is an open-source web IP address management application. `sans licence` · PHP · ★2.8k · 2026-12
 - [bit-team/backintime](https://github.com/bit-team/backintime) - A comfortable and well-configurable graphical Frontend for incremental backups, with a command-line version also available. Modified files are transferred, w… `sans licence` · Python · ★2.7k · 2026-11
 - [trustedsec/social-engineer-toolkit](https://github.com/trustedsec/social-engineer-toolkit) - The Social-Engineer Toolkit (SET) repository from TrustedSec - All new versions of SET will be deployed here. `sans licence` · Python · ★15.5k · 2026-06
 - [ConvoyPanel/panel](https://github.com/ConvoyPanel/panel) - A modern platform tailored for hosting providers and enthusiasts to effortlessly interact with their servers. Seamlessly wrapping around Proxmox, Convoy is e… `LicenseRef-Proprietary` · PHP/Laravel · ★531 · 2026-11
+- [mlabouardy/komiser](https://github.com/mlabouardy/komiser) - Open-source cloud-environment inspector. Supporting AWS, GCP, Azure, and more! Your cloud resources will have nowhere to hide! `Elastic-2.0` · Go · ★4.2k · 2026-09
 - [hotheadhacker/seedbox-lite](https://github.com/hotheadhacker/seedbox-lite) - A light-weight torrent media center at one place. `LicenseRef-NoSale` · JavaScript/TypeScript · ★4.5k · 2025-08
 - [rzane/docker2exe](https://github.com/rzane/docker2exe) - Convert a Docker image to an executable. `sans licence` · Go · ★2.3k · 2025-05
 - [vijay2181/k8s-500-prod-issues](https://github.com/vijay2181/k8s-500-prod-issues) - Mastering Kubernetes Operations with 500 Curated Production Incidents. `sans licence` · Non précisé · ★738 · 2025-05
@@ -332,7 +338,6 @@
 - [thinkst/opencanary](https://github.com/thinkst/opencanary) - Multi-protocol network honeypot that mimics common services to detect and alert on attackers who have breached a non-public network, with extremely low resou… `BSD-3-Clause` · Python · ★3.2k · 2026-12
 - [bookwyrm-social/bookwyrm](https://github.com/bookwyrm-social/bookwyrm) - Federated, open-source social reading network for tracking books, writing reviews, and connecting with readers via ActivityPub — a privacy-respecting alterna… `MIT` · Python/Django · ★2.8k · 2026-12
 - [denislupookov/altersend](https://github.com/denislupookov/altersend) - Open source peer-to-peer file transfer app, send files directly between devices with end-to-end encryption, no accounts, no cloud storage, and no size limits. `Apache-2.0` · JavaScript/TypeScript · ★2.7k · 2026-12
-- [htrgouvea/nipe](https://github.com/htrgouvea/nipe) - An engine to make Tor network your default gateway. `MIT` · Non précisé · ★2.4k · 2026-09
 - [anycable/anycable](https://github.com/anycable/anycable) - Open-source, language-agnostic realtime server for reliable two-way communication over WebSockets and SSE, commonly used as a drop-in replacement for Rails A… `MIT` · Go · ★2.4k · 2026-12
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy) - Infrastructure as Effects. `Apache-2.0` · JavaScript/TypeScript · ★2.3k · 2026-12
 - [shellhub-io/shellhub](https://github.com/shellhub-io/shellhub) - :computer: Get seamless remote access to any Linux device. Centralized SSH for the edge and cloud computing. `Apache-2.0` · Go · ★2.3k · 2026-12
@@ -341,7 +346,9 @@
 - [spring-cloud/spring-cloud-config](https://github.com/spring-cloud/spring-cloud-config) - External configuration (server and client) for Spring Cloud. `Apache-2.0` · Java/Maven · ★2.1k · 2026-12
 - [dahlia/logtape](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions. `MIT` · JavaScript/TypeScript/Deno · ★2k · 2026-11
 - [cloudflare/workers-oauth-provider](https://github.com/cloudflare/workers-oauth-provider) - OAuth provider library for Cloudflare Workers. `MIT` · JavaScript/TypeScript · ★1.9k · 2026-12
+- [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) - Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop… `MIT` · JavaScript/TypeScript · ★1.6k · 2026-12
 - [eclipse-mosquitto/mosquitto](https://github.com/eclipse-mosquitto/mosquitto) - Mosquitto is an open source implementation of a server for version 5.0, 3.1.1, and 3.1 of the MQTT protocol. `EPL-2.0` · C/C++ · ★11.5k · 2026-12
+- [casvisor/casvisor](https://github.com/casvisor/casvisor) - An open-source bastion host (jump server) for SSH, RDP, VNC and Telnet with web access, session recording, audit logs and Casdoor SSO. `Apache-2.0` · Go · ★1.5k · 2026-12
 - [0x727/FingerprintHub](https://github.com/0x727/FingerprintHub) - 侦查守卫(ObserverWard)的指纹库. `MIT` · Rust · ★1.5k · 2026-12
 - [DnsChanger/dnsChanger-desktop](https://github.com/DnsChanger/dnsChanger-desktop) - DNS Changer for Windows, Linux, Mac operating systems. `MIT` · JavaScript/TypeScript · ★1.4k · 2026-11
 - [Decodo/Decodo](https://github.com/Decodo/Decodo) - HTTP(S)/SOCKS5 rotating residential proxies - code examples & general information. `MIT` · Java · ★1.3k · 2026-11
@@ -366,6 +373,7 @@
 - [karol-broda/snitch](https://github.com/karol-broda/snitch) - A prettier way to inspect network connections. `MIT` · Go · ★3.5k · 2026-06
 - [SagerNet/sing-box](https://github.com/SagerNet/sing-box) - The universal proxy platform. `GPL-3.0` · Go · ★40.6k · 2026-12
 - [gurucomputing/headscale-ui](https://github.com/gurucomputing/headscale-ui) - A web frontend for the headscale Tailscale-compatible coordination server. `BSD-3-Clause` · JavaScript/TypeScript/SvelteKit · ★2.7k · 2026-03
+- [htrgouvea/nipe](https://github.com/htrgouvea/nipe) - An engine to make Tor network your default gateway. `MIT` · Non précisé · ★2.4k · 2026-09
 - [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) - 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~. `GPL-3.0` · Go · ★30.5k · 2026-09
 - [Anuken/Mindustry](https://github.com/Anuken/Mindustry) - Open-source automation tower defense RTS combining factory building, resource logistics, strategy, and multiplayer gameplay across desktop, mobile, and serve… `GPL-3.0` · Java/Gradle · ★30k · 2026-11
 - [cs01/termpair](https://github.com/cs01/termpair) - View and control remote terminals from your browser with end-to-end encryption, using a zero-knowledge relay server that never sees your data. `MIT` · Rust · ★1.8k · 2026-03
@@ -468,13 +476,14 @@
 - [groue/GRDB.swift](https://github.com/groue/GRDB.swift) - A toolkit for SQLite databases, with a focus on application development. `MIT` · Swift/iOS · ★8.8k · 2026-12
 - [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) - Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more. `MIT` · Go · ★8.6k · 2026-12
 - [HariSekhon/DevOps-Bash-tools](https://github.com/HariSekhon/DevOps-Bash-tools) - 1200+ DevOps Bash Scripts - AWS, GCP, Kubernetes, Docker, CI/CD, APIs, SQL, PostgreSQL, MySQL, Hive, Impala, Kafka, Hadoop, Jenkins, GitHub, GitLab, BitBucke… `MIT` · Shell · ★8.4k · 2026-12
+- [lballabio/QuantLib](https://github.com/lballabio/QuantLib) - The QuantLib C++ library. `BSD-2-Clause` · C/C++ · ★7.9k · 2026-12
 - [apache/couchdb](https://github.com/apache/couchdb) - Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability. `Apache-2.0` · Elixir/Phoenix · ★7k · 2026-12
 - [likec4/likec4](https://github.com/likec4/likec4) - Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code. `MIT` · JavaScript/TypeScript · ★6.4k · 2026-12
 - [apache/iotdb](https://github.com/apache/iotdb) - Apache IoTDB. `Apache-2.0` · Java/Maven · ★6.4k · 2026-12
 - [lightdash/lightdash](https://github.com/lightdash/lightdash) - Agentic BI. Analytics at the speed of code ⚡️. `MIT` · JavaScript/TypeScript · ★6.3k · 2026-12
 - [komodorio/helm-dashboard](https://github.com/komodorio/helm-dashboard) - The missing UI for Helm - visualize your releases. `Apache-2.0` · JavaScript/TypeScript · ★5.9k · 2026-12
 - [isso-comments/isso](https://github.com/isso-comments/isso) - A Disqus alternative. `MIT` · Python · ★5.3k · 2026-11
-- [JabRef/jabref](https://github.com/JabRef/jabref) - Desktop app for managing BibTeX and BibLaTeX (.bib) libraries. `MIT` · Java/Gradle · ★4.9k · 2026-12
+- [JabRef/jabref](https://github.com/JabRef/jabref) - JabRef is an open-source, cross-platform citation and reference management tool. `MIT` · Java/Gradle · ★4.9k · 2026-12
 - [nicolargo/glances](https://github.com/nicolargo/glances) - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. `LGPL-3.0` · Python · ★34.1k · 2026-12
 - [wal-g/wal-g](https://github.com/wal-g/wal-g) - Archival and Restoration for databases in the Cloud. `Apache-2.0` · Go · ★4.4k · 2026-12
 - [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) - Pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManage… `Apache-2.0` · Python · ★4.1k · 2026-12
@@ -490,13 +499,13 @@
 - [antfu/node-modules-inspector](https://github.com/antfu/node-modules-inspector) - Interactive UI for local node modules inspection. `MIT` · JavaScript/TypeScript · ★3k · 2026-09
 - [armink/FlashDB](https://github.com/armink/FlashDB) - An ultra-lightweight database that supports key-value and time series data   一款支持 KV 数据和时序数据的超轻量级数据库. `Apache-2.0` · C/C++ · ★2.9k · 2026-11
 - [f5/unovis](https://github.com/f5/unovis) - Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript. `Apache-2.0` · JavaScript/TypeScript · ★2.9k · 2026-12
-- [tobi/walgit](https://github.com/tobi/walgit) - Walgit hosts git repositories with no database, no leader and no local state that matters. `MIT` · Rust · ★2.7k · 2026-09
 - [David-Crty/databasement](https://github.com/David-Crty/databasement) - Self-hosted database backup manager with a web UI. Schedule, backup, and restore MySQL, PostgreSQL, MariaDB, Microsoft SQL Server, MongoDB, SQLite & Redis to… `MIT` · PHP/Laravel · ★2.6k · 2026-12
 - [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) - OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S… `Apache-2.0` · Go · ★2.6k · 2026-12
 - [VictoriaMetrics/VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) - Fast and easy to use database for logs, which can efficiently handle terabytes of logs. `Apache-2.0` · Go · ★2.6k · 2026-12
 - [rails/solid_queue](https://github.com/rails/solid_queue) - Solid Queue is a database-based queuing backend for Active Job, designed with simplicity and performance in mind. `MIT` · Ruby · ★2.5k · 2026-11
 - [supabase/etl](https://github.com/supabase/etl) - A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary. `Apache-2.0` · Rust · ★2.4k · 2026-12
 - [ytsaurus/ytsaurus](https://github.com/ytsaurus/ytsaurus) - YTsaurus is a scalable and fault-tolerant open-source big data platform. `Apache-2.0` · C/C++/Gradle · ★2.3k · 2026-12
+- [apache/fluss](https://github.com/apache/fluss) - Apache Fluss is a streaming storage built for real-time analytics. `Apache-2.0` · Java/Maven · ★2.3k · 2026-12
 - [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) - Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend. `Unlicense` · JavaScript/TypeScript · ★2.2k · 2026-09
 - [lineofflight/frankfurter](https://github.com/lineofflight/frankfurter) - Currency data API. `MIT` · Ruby/Rails · ★2.2k · 2026-12
 - [dotnet/spark](https://github.com/dotnet/spark) - .NET for Apache® Spark™ makes Apache Spark™ easily accessible to .NET developers. `MIT` · C#/.NET · ★2.1k · 2026-11
@@ -509,6 +518,7 @@
 - [apache/cloudberry](https://github.com/apache/cloudberry) - One advanced and mature open-source MPP (Massively Parallel Processing) database. Open source alternative to Greenplum Database. `Apache-2.0` · C/C++/Maven · ★1.5k · 2026-12
 - [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) - Visualize Your Ideas With Code. `MIT` · JavaScript/TypeScript · ★20.8k · 2026-07
 - [sql-hkr/tiny8](https://github.com/sql-hkr/tiny8) - A tiny CPU simulator written in Python. `MIT` · Python · ★1.4k · 2026-10
+- [openspout/openspout](https://github.com/openspout/openspout) - Read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way. `MIT` · PHP · ★1.3k · 2026-12
 - [outray-platform/outray](https://github.com/outray-platform/outray) - Opensource ngrok alternative. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-11
 - [schemahero/schemahero](https://github.com/schemahero/schemahero) - A Kubernetes operator for declarative database schema management (gitops for database schemas). `Apache-2.0` · Go · ★1.3k · 2026-11
 - [liweiyi88/onedump](https://github.com/liweiyi88/onedump) - Effortless database administration tool. `MIT` · Go · ★1k · 2026-10
@@ -523,6 +533,7 @@
 - [nao1215/filesql](https://github.com/nao1215/filesql) - Loads CSV, TSV, LTSV, JSON, JSONL, Parquet, XLSX, ACH, and Fedwire files into SQLite; includes prep and frame for cleanup and in-memory transforms. `MIT` · Go · ★388 · 2026-12
 - [bnlqn/overlook](https://github.com/bnlqn/overlook) - Self-hosted, read-only homelab dashboard. One page showing what's wrong, how each area of your homelab is doing, and your chores — reads the tools you alread… `MIT` · Go · ★339 · 2026-12
 - [gobackup/gobackup](https://github.com/gobackup/gobackup) - 🗄 CLI tool for backup your databases, files to cloud storages in schedully. `MIT` · Go · ★3.1k · 2026-08
+- [tobi/walgit](https://github.com/tobi/walgit) - Walgit hosts git repositories with no database, no leader and no local state that matters. `MIT` · Rust · ★2.7k · 2026-09
 - [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection and database takeover tool. `GPL-2.0` · Python · ★39.1k · 2026-12
 - [maaslalani/sheets](https://github.com/maaslalani/sheets) - Terminal based spreadsheet tool. `MIT` · Go · ★2.3k · 2026-07
 - [gethomepage/homepage](https://github.com/gethomepage/homepage) - A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. `GPL-3.0` · JavaScript/TypeScript/Next.js · ★34k · 2026-12
@@ -562,6 +573,7 @@
 - [sorry-cypress/sorry-cypress](https://github.com/sorry-cypress/sorry-cypress) - Open-source, free, self-hosted alternative to Cypress Dashboard. `MIT` · JavaScript/TypeScript · ★2.8k · 2025-09
 - [algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) - Interactive Online Platform that Visualizes Algorithms from Code. `MIT` · JavaScript/TypeScript · ★49.7k · 2024-06
 - [sassanix/Warracker](https://github.com/sassanix/Warracker) - Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules! `AGPL-3.0` · Python · ★1.6k · 2026-12
+- [Windshiftapp/windshift](https://github.com/Windshiftapp/windshift) - Self-hosted, open-source work management platform and Jira alternative (AGPL v3). `AGPL-3.0` · Go · ★640 · 2026-12
 - [Hiro420/StellaSoraData](https://github.com/Hiro420/StellaSoraData) - Datamined data for the game Stella Sora, updates automatically. `GPL-3.0` · Non précisé · ★59 · 2026-12
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) - Development at the speed of light. `BUSL-1.1` · Rust · ★25.6k · 2026-12
 - [elastic/kibana](https://github.com/elastic/kibana) - Your window into all of your data. `LicenseRef-Mixed` · JavaScript/TypeScript · ★21.4k · 2026-12
@@ -570,6 +582,7 @@
 - [IAmTomShaw/f1-race-replay](https://github.com/IAmTomShaw/f1-race-replay) - An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️. `sans licence` · Python · ★7.1k · 2026-12
 - [biolab/orange3](https://github.com/biolab/orange3) - 🍊 :barchart: :bulb: Orange: Interactive data analysis. `NOASSERTION` · Python · ★5.8k · 2026-12
 - [camunda/camunda](https://github.com/camunda/camunda) - Camunda 8 delivers scalable, on-demand process automation as a service. Camunda 8 is combined with powerful execution engines for BPMN processes and DMN deci… `sans licence` · Java/Maven · ★4.4k · 2026-12
+- [man-group/ArcticDB](https://github.com/man-group/ArcticDB) - ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem. `BUSL-1.1` · C/C++ · ★3k · 2026-12
 - [duneanalytics/spellbook](https://github.com/duneanalytics/spellbook) - SQL views for Dune. `BUSL-1.1` · Python · ★1.5k · 2026-12
 - [microrealestate/microrealestate](https://github.com/microrealestate/microrealestate) - Self-hosted property management app for landlords to manage leases, rents and receipts. `LicenseRef-NoSale` · JavaScript/TypeScript · ★1.2k · 2026-12
 - [papermark/papermark](https://github.com/papermark/papermark) - Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains. `sans licence` · JavaScript/TypeScript · ★9.5k · 2026-08
@@ -591,6 +604,7 @@
 - [Dailin521/codex-provider-sync](https://github.com/Dailin521/codex-provider-sync) - Synchronize Codex session provider metadata across rollout files and SQLite state. `MIT` · JavaScript/TypeScript · ★3.7k · 2026-10
 - [malmeloo/FindMy.py](https://github.com/malmeloo/FindMy.py) - 🍏 + 🎯 + 🐍 = Query Apple's FindMy Network with Python! `MIT` · Python · ★3.4k · 2026-12
 - [mikestefanello/pagoda](https://github.com/mikestefanello/pagoda) - Rapid, easy full-stack web development starter kit and admin panel in Go. `MIT` · Go · ★3k · 2026-10
+- [freedns-my/freedns](https://github.com/freedns-my/freedns) - Free second-level domain registry - plain PHP 8.2 + MySQL. `MIT` · PHP · ★1.8k · 2026-12
 - [b0o/SchemaStore.nvim](https://github.com/b0o/SchemaStore.nvim) - JSON schemas for Neovim. `Apache-2.0` · Lua · ★1.1k · 2026-12
 - [FasterXML/jackson-dataformat-xml](https://github.com/FasterXML/jackson-dataformat-xml) - Extension for Jackson JSON processor that adds support for serializing POJOs as XML (and deserializing from XML) as an alternative to JSON. `Apache-2.0` · Java/Maven · ★637 · 2026-11
 - [ttskch/jp-postal-code-api](https://github.com/ttskch/jp-postal-code-api) - 無料で商用にも使える日本の郵便番号API. `MIT` · PHP · ★483 · 2026-12

@@ -1,6 +1,6 @@
 # Éducation & savoirs
 
-[← Retour au README](../README.md) · 328 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 340 projets, triés par qualité (licence, activité, popularité).
 
 ## Ressources, guides, listes
 
@@ -54,6 +54,7 @@
 - [remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) - Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies. `ISC` · JavaScript/TypeScript · ★41.4k · 2026-12
 - [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) - Integrate the DeepSeek API into popular software. `CC0-1.0` · Non précisé · ★40.1k · 2026-11
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. `MIT` · Non précisé · ★37.8k · 2026-11
+- [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) - Prompt as Code  GPT-Image2 Industrial Prompt Engine & Template Library, 500+ Reverse-Engineered Cases, 20+ Industrial Templates. `MIT` · JavaScript/TypeScript · ★36.7k · 2026-12
 - [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui) - Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API. `Apache-2.0` · JavaScript/TypeScript · ★29.1k · 2026-12
 - [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) - Collection of over 140,000 software packages installable with the Nix package manager, and the implementation behind NixOS, the purely-functional Linux distr… `MIT` · Non précisé · ★27.1k · 2026-12
 - [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases. `MIT` · Shell · ★27k · 2026-11
@@ -78,6 +79,7 @@
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) - 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open… `CC-BY` · JavaScript/TypeScript · ★13.9k · 2026-11
 - [jakubkrehel/skills](https://github.com/jakubkrehel/skills) - A collection of agent skills that help you build great interfaces. `MIT` · Non précisé · ★13.6k · 2026-11
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 74 game-dev skills for AI coding agents: Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, Roblox. Portable SKILL.md Agent Skills. `Apache-2.0` · Python · ★13.4k · 2026-12
+- [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia) - The project is built directly on Wayland and OpenGL ES with no Qt or GTK dependency, so the UI, rendering, configuration, and IPC model are designed as one c… `MIT` · C/C++ · ★12.7k · 2026-12
 - [NielsRogge/Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials) - This repository contains demos I made with the Transformers library by HuggingFace. `MIT` · Python · ★11.8k · 2026-09
 - [edoardottt/awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) - A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more. `MIT` · Shell · ★11.6k · 2026-11
 - [NVIDIA/cutlass](https://github.com/NVIDIA/cutlass) - CUTLASS is a collection of abstractions for implementing high-performance matrix-matrix multiplication (GEMM) and related computations at all levels and scal… `BSD-3-Clause` · C/C++ · ★10.8k · 2026-12
@@ -112,6 +114,7 @@
 - [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows) - All of the workflows of n8n i could find (also from the site itself). `MIT` · Python · ★57.4k · 2026-06
 - [iptv-org/epg](https://github.com/iptv-org/epg) - Utilities for downloading the EPG (Electronic Program Guide) for thousands of TV channels from hundreds of sources. `Unlicense` · JavaScript/TypeScript · ★3.6k · 2026-12
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components) - Curated List of React Components & Libraries. `CC0-1.0` · JavaScript/TypeScript · ★49k · 2026-01
+- [12britz/awesome-free-models](https://github.com/12britz/awesome-free-models) - A curated list of free AI models, APIs, and tools you can use without paying a cent. `CC0-1.0` · Non précisé · ★3.3k · 2026-12
 - [rafska/awesome-local-llm](https://github.com/rafska/awesome-local-llm) - A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally. `MIT` · Non précisé · ★3.1k · 2026-11
 - [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) - Awesome list of 300+ agentic AI resources. `MIT` · Go · ★3.1k · 2026-12
 - [RikkaApps/Shizuku-API](https://github.com/RikkaApps/Shizuku-API) - The API and the developer guide for Shizuku and Sui. `MIT` · Java/Gradle · ★2.9k · 2026-11
@@ -121,12 +124,14 @@
 - [qosf/awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) - Curated list of open-source quantum software projects. `CC0-1.0` · Non précisé · ★2.4k · 2026-09
 - [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) - A curated list of AI-powered coding tools. `MIT` · Non précisé · ★2.3k · 2026-12
 - [sudhakar3697/awesome-electron-alternatives](https://github.com/sudhakar3697/awesome-electron-alternatives) - A curated list of awesome Electron alternatives. `MIT` · Non précisé · ★2.2k · 2026-10
+- [westpoint-io/mimik](https://github.com/westpoint-io/mimik) - A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots. `MIT` · JavaScript/TypeScript · ★2.2k · 2026-12
 - [crshdn/mission-control](https://github.com/crshdn/mission-control) - The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code as PRs. Convoy mode, crash recovery, cost… `MIT` · JavaScript/TypeScript/Next.js · ★2.2k · 2026-12
 - [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) - A community collection of OpenClaw use cases for making life easier. `MIT` · Non précisé · ★31.6k · 2026-03
 - [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) - Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with answers linked wherever we have them. `Apache-2.0` · Non précisé · ★2.2k · 2026-12
 - [cyb3rxp/awesome-soc](https://github.com/cyb3rxp/awesome-soc) - A curated knowledge base to build, run and mature a SOC (including CSIRT). `CC0-1.0` · Non précisé · ★2k · 2026-12
 - [jaywcjlove/awesome-swift-macos-apps](https://github.com/jaywcjlove/awesome-swift-macos-apps) - A curated collection of open-source macOS applications built with Swift. `CC0-1.0` · Swift/iOS · ★1.8k · 2026-12
 - [microsoft/hve-core](https://github.com/microsoft/hve-core) - A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your exi… `MIT` · Shell · ★1.7k · 2026-12
+- [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. `Apache-2.0` · Python · ★1.6k · 2026-12
 - [infosecB/awesome-detection-engineering](https://github.com/infosecB/awesome-detection-engineering) - Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls… `CC0-1.0` · Non précisé · ★1.4k · 2026-11
 - [rswinkle/PortableGL](https://github.com/rswinkle/PortableGL) - An implementation of OpenGL 3.x-ish in clean C. `MIT` · C/C++ · ★1.3k · 2026-12
 - [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) - Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide an… `LGPL-2.1` · Java/Maven · ★9.7k · 2026-12
@@ -142,11 +147,13 @@
 - [xiaoiver/infinite-canvas-tutorial](https://github.com/xiaoiver/infinite-canvas-tutorial) - A tutorial on infinite canvas. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-12
 - [Ibexoft/awesome-startup-tools-list](https://github.com/Ibexoft/awesome-startup-tools-list) - List of all tools startups should use. `CC-BY-4.0` · Non précisé · ★1.1k · 2026-12
 - [mfornos/awesome-microservices](https://github.com/mfornos/awesome-microservices) - A curated list of Microservice Architecture related principles and technologies. `CC0-1.0` · Non précisé · ★14.6k · 2026-08
+- [oracle/skills](https://github.com/oracle/skills) - Oracle Skills is a collection of practical, installable skills for working with Oracle technologies. `UPL-1.0` · Shell · ★962 · 2026-12
 - [justinwetch/HIGAgentSkills](https://github.com/justinwetch/HIGAgentSkills) - Apple Human Interface Guidelines for Agents. `MIT` · Python · ★862 · 2026-10
 - [devmobasa/wayscriber](https://github.com/devmobasa/wayscriber) - Live overlay for drawing, annotating, presenting with zoom, hiding text, and capturing screenshots on Linux. Can be used as whiteboard or blackboard. Packed… `MIT` · Rust · ★806 · 2026-11
 - [AIPMAndy/how-to-survive-unemployment](https://github.com/AIPMAndy/how-to-survive-unemployment) - 被裁员/失业后怎么办：中国打工人失业自救手册｜N+1/2N、失业金、医保社保、公积金、求职与现金流，附政策原文并标注核验日期｜China layoff survival handbook ｜ 微信 AIPMAndy · 官网 https://metaver.vip/. `MIT` · JavaScript/TypeScript · ★633 · 2026-11
 - [jasonku09/grill-with-ui](https://github.com/jasonku09/grill-with-ui) - Agent-agnostic skill: run a grilling design interview on a local browser page instead of the terminal. `MIT` · JavaScript/TypeScript · ★564 · 2026-12
 - [folke/snacks.nvim](https://github.com/folke/snacks.nvim) - A collection of small QoL plugins for Neovim. `Apache-2.0` · Lua · ★8.3k · 2026-05
+- [microsoft/Dynamics-365-FastTrack-Implementation-Assets](https://github.com/microsoft/Dynamics-365-FastTrack-Implementation-Assets) - Dynamics 365 FastTrack Implementation guides. `MIT` · Python · ★520 · 2026-12
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers. `CC-BY-SA` · Non précisé · ★343.2k · 2026-12
 - [Evavic44/portfolio-ideas](https://github.com/Evavic44/portfolio-ideas) - A curation of awesome portfolio website ideas for developers and designers to draw inspiration from. Raise a pull request to add more. 💜. `MIT` · JavaScript/TypeScript · ★6.4k · 2026-08
 - [PacktPublishing/LLM-Engineers-Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook) - The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps best practices. `MIT` · Python · ★5.5k · 2026-04
@@ -154,6 +161,7 @@
 - [AlexAnys/awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) - 🇨🇳 OpenClaw中文用例大全  50个真实场景  国内特色 + 海外案例的国内适配  自动化办公·内容创作·运维·AI助理·知识管理  新手友好. `MIT` · Non précisé · ★4.5k · 2026-07
 - [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) - OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more. `MIT` · Shell · ★4.4k · 2026-08
 - [mhxion/awesome-discord-communities](https://github.com/mhxion/awesome-discord-communities) - A curated list of awesome Discord communities for programmers. `CC-BY-4.0` · Python · ★3.6k · 2026-04
+- [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) - An (unofficial) measurement-first collection of Agent Skills for optimizing web projects with Google Lighthouse, Chrome DevTools for agents, Core Web Vitals,… `MIT` · Shell · ★3.3k · 2026-08
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) - This repository contains free resources to learn System Design concepts and prepare for interviews. `GPL-3.0` · Java · ★43.7k · 2026-11
 - [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) - Useful tools for developer and people working in IT. `GPL-3.0` · JavaScript/TypeScript · ★41.4k · 2026-12
 - [fathulfahmy/aio-usb-drive](https://github.com/fathulfahmy/aio-usb-drive) - Curated collection of useful to have programs on a multiboot USB drive. `MIT` · Non précisé · ★2.8k · 2026-07
@@ -217,6 +225,7 @@
 - [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) - Python - 100天从新手到大师. `sans licence` · Python · ★188.1k · 2026-07
 - [MAZHARMIK/Interview_DS_Algo](https://github.com/MAZHARMIK/Interview_DS_Algo) - On a mission to make a Super Repository for Interview Prep for everyone. One stop Solution. `sans licence` · C/C++ · ★5.4k · 2026-12
 - [enaqx/awesome-react](https://github.com/enaqx/awesome-react) - A collection of awesome things regarding React ecosystem. `sans licence` · JavaScript/TypeScript · ★75.5k · 2026-09
+- [DavidHDev/vue-bits](https://github.com/DavidHDev/vue-bits) - An open source collection of animated, interactive & fully customizable Vue components for building stunning, memorable websites. `Commons-Clause` · JavaScript/TypeScript · ★4.7k · 2026-11
 - [javabuddy/best-system-design-resources](https://github.com/javabuddy/best-system-design-resources) - A collection of best resources to learn System Design, Software architecture, and prepare for System Design Interviews. `sans licence` · Non précisé · ★4.6k · 2026-11
 - [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) - An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. `sans licence` · Dart/Flutter · ★62.1k · 2026-09
 - [jekil/awesome-hacking](https://github.com/jekil/awesome-hacking) - Awesome hacking is an awesome collection of hacking tools. `sans licence` · Python · ★4.1k · 2026-12
@@ -277,6 +286,7 @@
 - [bigbluebutton/bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) - Open-source virtual classroom platform for online teaching with real-time audio, video, whiteboard, chat, polling, breakout rooms, and session recording. `LGPL-3.0` · JavaScript/TypeScript · ★9.3k · 2026-12
 - [Ralex91/Razzia](https://github.com/Ralex91/Razzia) - Open-source self-hosted quiz platform for hosting live trivia games, educational quizzes, and event competitions with real-time multiplayer participation. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-12
 - [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) - Production Agentic RAG Course: a hands-on course that walks you through building real RAG systems from scratch. `MIT` · Python · ★10.5k · 2026-06
+- [bohr109/cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) - An unofficial community wiki for Stanford's CS 329Z, a course on AI agents. It has 17 lecture guides and 60+ field notes on how to build, test, and debug age… `CC-BY-4.0` · JavaScript/TypeScript · ★653 · 2026-12
 - [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) - A complete computer science study plan to become a software engineer. `CC-BY-SA-4.0` · Non précisé · ★365.4k · 2026-11
 - [yhzhang0128/egos-2000](https://github.com/yhzhang0128/egos-2000) - Envision a future where everyone can read all the code of an educational operating system. `MIT` · C/C++ · ★3.7k · 2026-08
 - [ctrlaltwill/LearnKit](https://github.com/ctrlaltwill/LearnKit) - A native study system for your Obsidian vault. LearnKit turns notes into durable knowledge with flashcards, spaced repetition, reviews, tests, and AI tools. `MIT` · JavaScript/TypeScript · ★188 · 2026-10
@@ -288,7 +298,9 @@
 - [mouredev/Hello-Python](https://github.com/mouredev/Hello-Python) - Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fun… `Apache-2.0` · Python · ★38.2k · 2025-08
 - [trekhleb/homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) - 🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained. `MIT` · Python · ★24.9k · 2025-11
 - [changeweb/Unifiedtransform](https://github.com/changeweb/Unifiedtransform) - A school management Software. `GPL-3.0` · PHP/Laravel · ★3k · 2026-11
+- [techschool/simplebank](https://github.com/techschool/simplebank) - This repository contains the codes of the Backend Master Class course by TECH SCHOOL. `MIT` · Go · ★7k · 2025-04
 - [rphilipzhang/AI-PhD-S26](https://github.com/rphilipzhang/AI-PhD-S26) - Mono-repo for the PhD course AI for Business Research (DOTE 6635, S26). `MIT` · Non précisé · ★94 · 2026-07
+- [chamilo/chamilo-lms](https://github.com/chamilo/chamilo-lms) - Chamilo is a learning management system focused on ease of use and accessibility. `GPL-3.0` · PHP/Symfony · ★1.1k · 2026-12
 - [hajisensai/Fushi](https://github.com/hajisensai/Fushi) - Immersion language-learning suite: EPUB reader, video subtitle lookup, audiobook sync, and one-tap Anki mining. Android / Windows / macOS / iOS. `GPL-3.0` · Dart/Flutter/Flutter · ★1k · 2026-12
 - [echo-loop/Echo-Loop](https://github.com/echo-loop/Echo-Loop) - Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。. `AGPL-3.0` · Dart/Flutter/Flutter · ★5.1k · 2026-11
 - [OpenBMB/PilotDeck](https://github.com/OpenBMB/PilotDeck) - PilotDeck is an open-source agent operating system designed around the concept of "WorkSpace". It is jointly developed and open-sourced by Tsinghua Universit… `AGPL-3.0` · JavaScript/TypeScript · ★5.1k · 2026-12

@@ -1,6 +1,6 @@
 # Relation client & ventes
 
-[← Retour au README](../README.md) · 318 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 329 projets, triés par qualité (licence, activité, popularité).
 
 ## Messagerie (WhatsApp, SMS, e-mail)
 
@@ -12,12 +12,12 @@
 - [mattermost/mattermost](https://github.com/mattermost/mattermost) - Mattermost is an open source platform for secure collaboration across the entire software development lifecycle.. `MIT` · JavaScript/TypeScript · ★39.8k · 2026-12
 - [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) - Bluetooth mesh chat, IRC vibes. `Unlicense` · Swift/iOS · ★37.3k · 2026-12
 - [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) - Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Clau… `MIT` · JavaScript/TypeScript · ★31.2k · 2026-12
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) - Production-grade platform for building agentic IM bots. `Apache-2.0` · Python · ★24.7k · 2026-12
 - [wechaty/wechaty](https://github.com/wechaty/wechaty) - Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt. `Apache-2.0` · JavaScript/TypeScript · ★23.6k · 2026-12
 - [wwebjs/whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) - A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app. `Apache-2.0` · JavaScript/TypeScript · ★23k · 2026-11
 - [apache/rocketmq](https://github.com/apache/rocketmq) - Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications. `Apache-2.0` · Java/Maven · ★22.7k · 2026-12
 - [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) - A production-ready fullstack but simple containerized mail server (SMTP, IMAP, LDAP, Anti-spam, Anti-virus, etc.). `MIT` · Shell · ★19.8k · 2026-12
 - [wasp-lang/wasp](https://github.com/wasp-lang/wasp) - The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away co… `MIT` · JavaScript/TypeScript · ★18.8k · 2026-12
-- [jordan-cutler/path-to-senior-engineer-handbook](https://github.com/jordan-cutler/path-to-senior-engineer-handbook) - All the resources you need to get to Senior Engineer and beyond. `MIT` · Non précisé · ★18.5k · 2026-09
 - [caronc/apprise](https://github.com/caronc/apprise) - Apprise - Push Notifications that work with just about every platform! `BSD-2-Clause` · Python · ★17.9k · 2026-12
 - [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) - Free, Open Source, Self-Hosted WhatsApp API Gateway. `MIT` · JavaScript/TypeScript/NestJS · ★17.7k · 2026-12
 - [postalserver/postal](https://github.com/postalserver/postal) - A fully featured open source mail delivery platform for incoming & outgoing e-mail. `MIT` · Ruby/Rails · ★17k · 2026-12
@@ -40,8 +40,7 @@
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) - Open-source, Docker-based mail server providing a full-featured, self-hosted email solution with IMAP, SMTP, webmail, and strong security features. `MIT` · Python · ★7.7k · 2026-12
 - [di-sukharev/opencommit](https://github.com/di-sukharev/opencommit) - Top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports… `MIT` · JavaScript/TypeScript · ★7.6k · 2026-12
 - [nats-io/nats.go](https://github.com/nats-io/nats.go) - Golang client for NATS, the cloud native messaging system. `Apache-2.0` · Go · ★6.8k · 2026-12
-- [venomapi/venom](https://github.com/venomapi/venom) - Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, me… `Apache-2.0` · JavaScript/TypeScript · ★6.6k · 2026-09
-- [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) - Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & sche… `MIT` · JavaScript/TypeScript · ★6.2k · 2026-12
+- [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) - Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH), native Office editing, browser & computer use, multi-agent, MCP, plugins & sched… `MIT` · JavaScript/TypeScript · ★6.2k · 2026-12
 - [capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway) - The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server… `Apache-2.0` · Kotlin/Android/Gradle · ★6.1k · 2026-12
 - [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed) - FxEmbed fixes broken Twitter/X and Bluesky embeds on Discord and Telegram. `MIT` · JavaScript/TypeScript · ★6.1k · 2026-12
 - [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) - User-scanner scans 1,080+ platforms from a single email or username. `MIT` · Python · ★5.9k · 2026-12
@@ -70,6 +69,7 @@
 - [firecrawl/fire-enrich](https://github.com/firecrawl/fire-enrich) - 🔥 AI-powered data enrichment tool that transforms emails into rich datasets with company profiles, funding data, tech stacks, and more using Firecrawl and mu… `MIT` · JavaScript/TypeScript/Next.js · ★1.3k · 2026-10
 - [code-chat-br/whatsapp-api](https://github.com/code-chat-br/whatsapp-api) - CodeChat - WhatsApp Api. `Apache-2.0` · JavaScript/TypeScript · ★1.3k · 2026-11
 - [Aizistral-Studios/No-Chat-Reports](https://github.com/Aizistral-Studios/No-Chat-Reports) - This mod strips cryptographic signatures which are attached to every chat message sent from 1.19 and onwards. `WTFPL` · Java/Gradle · ★1.3k · 2026-12
+- [jordan-cutler/path-to-senior-engineer-handbook](https://github.com/jordan-cutler/path-to-senior-engineer-handbook) - All the resources you need to get to Senior Engineer and beyond. `MIT` · Non précisé · ★18.5k · 2026-09
 - [floatpane/matcha](https://github.com/floatpane/matcha) - A beautiful and functional email client for your terminal, built with Go and the charming Bubble Tea TUI library. Never leave your command line to check your… `MIT` · Go · ★1.2k · 2026-12
 - [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) - 🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions,… `MIT` · JavaScript/TypeScript · ★1.2k · 2026-11
 - [warmbly/warmbly](https://github.com/warmbly/warmbly) - The largest open-source B2B cold outreach and email warmup service. `Apache-2.0` · Go · ★1.1k · 2026-12
@@ -78,6 +78,7 @@
 - [ZingerLittleBee/Heeler](https://github.com/ZingerLittleBee/Heeler) - Native iOS agent console for herdr, watch and drive the coding agents on your machines over SSH, with a real libghostty terminal, QR pairing, and push notifi… `Apache-2.0` · Swift/iOS · ★974 · 2026-12
 - [mrifqidaffaaditya/WA-AKG](https://github.com/mrifqidaffaaditya/WA-AKG) - A self-hosted WhatsApp Gateway & Dashboard built with Next.js 16, Baileys, and Prisma. Manage multi-session accounts, schedule messages, create auto-replies,… `MIT` · JavaScript/TypeScript/Next.js · ★935 · 2026-12
 - [wppconnect-team/wa-js](https://github.com/wppconnect-team/wa-js) - Browser-side WhatsApp Web automation library. Exposes the WPP JavaScript API for chats, messages, contacts, groups, media and events; powers WPPConnect integ… `Apache-2.0` · JavaScript/TypeScript · ★850 · 2026-12
+- [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) - A native email client for macOS, Windows and Linux, written in Rust and drawn on the GPU with GPUI. `MIT` · Rust · ★820 · 2026-12
 - [wangrongding/wechat-bot](https://github.com/wangrongding/wechat-bot) - 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community… `MIT` · JavaScript/TypeScript · ★11.6k · 2026-09
 - [krypton-byte/neonize](https://github.com/krypton-byte/neonize) - A high-performance Python SDK for building real-time WhatsApp applications with a Go-powered core, event-driven APIs, and production-ready reliability. `Apache-2.0` · Python · ★778 · 2026-11
 - [momenbasel/Phosphor](https://github.com/momenbasel/Phosphor) - Free and open-source iOS device manager for macOS. Browse backups, export messages, extract photos, manage apps - no subscriptions, no iCloud lock-in. `MIT` · Swift/iOS · ★727 · 2026-12
@@ -86,8 +87,11 @@
 - [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) - A self-hosted email client with an AI agent, running entirely on Cloudflare Workers. `Apache-2.0` · JavaScript/TypeScript · ★8.9k · 2026-04
 - [david-lev/pywa](https://github.com/david-lev/pywa) - 🤖 Hey there! I am using Pywa. `MIT` · Python · ★605 · 2026-11
 - [yihong0618/tg_bot_collections](https://github.com/yihong0618/tg_bot_collections) - Collections of yihong0618's telegram bot. `MIT` · Python · ★593 · 2026-10
+- [soyenriquerocha/whatsapp-agentkit](https://github.com/soyenriquerocha/whatsapp-agentkit) - Construye tu agente de WhatsApp con IA en menos de 30 minutos. Claude Code te entrevista y escribe todo el código. Zernio o Meta Cloud API. Sin saber programar. `MIT` · Python · ★592 · 2026-12
 - [Hainrixz/whatsapp-agentkit](https://github.com/Hainrixz/whatsapp-agentkit) - Construye tu agente de WhatsApp con IA en menos de 30 minutos. Claude Code te entrevista y escribe todo el código. Zernio o Meta Cloud API. Sin saber programar. `MIT` · Python · ★588 · 2026-11
+- [nats-io/nats.net](https://github.com/nats-io/nats.net) - NATS .NET is the .NET client for NATS, a distributed messaging system. It provides pub/sub and request/reply (Core NATS), streaming and persistence (JetStrea… `Apache-2.0` · C#/.NET · ★536 · 2026-12
 - [wppconnect-team/wppconnect](https://github.com/wppconnect-team/wppconnect) - WhatsApp Web automation library for Node.js and TypeScript. Manage sessions, send and receive messages, handle media and build bots with Puppeteer. Part of t… `LGPL-3.0` · JavaScript/TypeScript · ★3.6k · 2026-12
+- [venomapi/venom](https://github.com/venomapi/venom) - Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as customer service, me… `Apache-2.0` · JavaScript/TypeScript · ★6.6k · 2026-09
 - [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker) - A phone number can reveal whether a device is active, in standby or offline (and more). This PoC demonstrates how delivery receipts + RTT timing leak sensiti… `MIT` · JavaScript/TypeScript · ★5.3k · 2025-12
 - [cypht-org/cypht](https://github.com/cypht-org/cypht) - Open-source modular webmail and unified inbox platform that combines multiple email accounts, news feeds, and messaging protocols into a single privacy-frien… `LGPL-2.1` · PHP · ★1.8k · 2026-11
 - [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) - Mobile companion for Google's Antigravity IDE. Mirror AI sessions on your phone, send messages, stop generation, automate via 9 MCP tools or OpenAPI. `MIT` · JavaScript/TypeScript · ★226 · 2026-11
@@ -123,8 +127,10 @@
 - [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) - Telegram client based on Android sources with new features. `GPL-3.0` · Java/Gradle · ★2k · 2026-11
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) - WhatsApp MCP server. `MIT` · Go · ★7k · 2025-07
 - [element-hq/element-web](https://github.com/element-hq/element-web) - Element is a messaging client built on the Matrix protocol, enabling federated and decentralized communication. Users can choose public or self-hosted server… `AGPL-3.0` · JavaScript/TypeScript · ★13.7k · 2026-12
+- [elie222/inbox-zero](https://github.com/elie222/inbox-zero) - The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. `AGPL-3.0` · JavaScript/TypeScript · ★13.4k · 2026-12
 - [misiektoja/instagram_monitor](https://github.com/misiektoja/instagram_monitor) - Track Instagram users' activities, followers, profile changes and capture content with beautiful dashboards and instant notifications. `GPL-3.0` · Python · ★1.6k · 2026-12
 - [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) - Fluxer is a free and open source instant messaging and VoIP chat app built for friends, groups, and communities. `AGPL-3.0` · JavaScript/TypeScript · ★11.3k · 2026-12
+- [iyear/tdl](https://github.com/iyear/tdl) - 📥 A Telegram toolkit written in Golang. `AGPL-3.0` · Go · ★8.4k · 2026-12
 - [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) - Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails,… `AGPL-3.0` · Python · ★8.4k · 2026-12
 - [simple-login/app](https://github.com/simple-login/app) - SimpleLogin allows you to create email aliases that forward messages to your real inbox,. `AGPL-3.0` · Python · ★7.2k · 2026-12
 - [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) - Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. `AGPL-3.0` · Go · ★7.1k · 2026-12
@@ -133,6 +139,7 @@
 - [briar/briar](https://github.com/briar/briar) - Mirror of https://code.briarproject.org/briar/briar. `GPL-3.0` · Java/Gradle · ★729 · 2026-12
 - [usesend/useSend](https://github.com/usesend/useSend) - Open source alternative to Resend, Sendgrid, Postmark etc. `AGPL-3.0` · JavaScript/TypeScript · ★4.8k · 2026-11
 - [mollyim/mollyim-android](https://github.com/mollyim/mollyim-android) - Privacy-focused Signal-compatible messaging app for Android with encrypted local storage, advanced security controls, and Google-free notification support. `AGPL-3.0` · Kotlin/Android/Gradle · ★3.9k · 2026-12
+- [TobyG74/ChisatoBOT](https://github.com/TobyG74/ChisatoBOT) - Chisato BOT is a WhatsApp BOT that uses a library from Baileys. `GPL-3.0` · JavaScript/TypeScript · ★504 · 2026-12
 - [Dominux/Pentaract](https://github.com/Dominux/Pentaract) - Unlimited file cloud storage based on using Telegram API. `MIT` · Rust · ★1.9k · 2025-01
 - [aliasvault/aliasvault](https://github.com/aliasvault/aliasvault) - Privacy-first password manager with built-in email aliasing. Fully encrypted and self-hostable. `AGPL-3.0` · JavaScript/TypeScript · ★3.6k · 2026-12
 - [danog/MadelineProto](https://github.com/danog/MadelineProto) - Async PHP client API for the telegram MTProto protocol. `AGPL-3.0` · PHP · ★3.6k · 2026-11
@@ -169,6 +176,7 @@
 - [aakashv8900/amazon_price_tracker](https://github.com/aakashv8900/amazon_price_tracker) - It is a web app which provides the user a HTML Form that asks for user’s name, link of the desired Amazon product, desired price and user’s email address. Wh… `Apache-2.0` · Python · ★43 · 2022-01
 - [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) - 100+ open-source clones of popular sites like Airbnb, Amazon, Instagram, Netflix, Tiktok, Spotify, Whatsapp, Youtube etc. See source code, demo links, tech s… `AGPL-3.0` · Non précisé · ★37.4k · 2024-08
 - [B16f00t/whapa](https://github.com/B16f00t/whapa) - WhatsApp Parser Toolset v1.59. `sans licence` · Python · ★1.7k · 2026-08
+- [shridarpatil/frappe_whatsapp](https://github.com/shridarpatil/frappe_whatsapp) - WhatsApp cloud  integration for frappe. `NOASSERTION` · Python · ★500 · 2026-08
 - [savoirfairelinux/jami-project](https://github.com/savoirfairelinux/jami-project) - Jami is a peer-to-peer communication platform offering encrypted messaging, audio, and video calls without central servers. Accounts are created locally, and… `GPL-3.0` · Shell · ★271 · 2024-04
 - [terranc/claude-telegram-bot-bridge](https://github.com/terranc/claude-telegram-bot-bridge) - A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile development. `sans licence` · Python · ★137 · 2026-05
 - [soberhacker/obsidian-telegram-sync](https://github.com/soberhacker/obsidian-telegram-sync) - Transfer messages and files from Telegram to Obsidian. `AGPL-3.0` · JavaScript/TypeScript · ★683 · 2024-10
@@ -212,6 +220,7 @@
 - [lichess-org/lila](https://github.com/lichess-org/lila) - Open-source online chess platform offering real-time multiplayer games, tournaments, analysis tools, studies, puzzles, APIs, and community features without ads. `AGPL-3.0` · JavaScript/TypeScript · ★19.1k · 2026-12
 - [misskey-dev/misskey](https://github.com/misskey-dev/misskey) - Misskey is a modern federated social platform with rich reactions, custom timelines, and strong privacy controls. `AGPL-3.0` · JavaScript/TypeScript · ★11.4k · 2026-12
 - [pixelfed/pixelfed](https://github.com/pixelfed/pixelfed) - Pixelfed is a privacy-focused alternative to Instagram with no ads, no tracking, and full federation with the Fediverse ecosystem. `AGPL-3.0` · PHP/Laravel · ★7.2k · 2026-12
+- [midudev/midulive](https://github.com/midudev/midulive) - Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust. `GPL-3.0` · Rust · ★827 · 2026-12
 - [LinkStackOrg/LinkStack](https://github.com/LinkStackOrg/LinkStack) - LinkStack - the ultimate solution for creating a personalized & professional profile page. Showcase all your important links in one place, forget the limitat… `AGPL-3.0` · PHP/Laravel · ★4k · 2026-12
 - [gcui-art/markdown-to-image](https://github.com/gcui-art/markdown-to-image) - This React component is used to render Markdown into a beautiful poster image, with support for copying as an image. Md to Poster/Image/Quote/Card/Instagram/… `Apache-2.0` · JavaScript/TypeScript · ★2k · 2025-03
 - [imputnet/cobalt](https://github.com/imputnet/cobalt) - Best way to save what you love. `AGPL-3.0` · JavaScript/TypeScript · ★47.8k · 2026-04
@@ -287,6 +296,7 @@
 - [directus-labs/agency-os](https://github.com/directus-labs/agency-os) - The open source operating system for digital agencies. Built with Directus and Nuxt. `MIT` · JavaScript/TypeScript · ★994 · 2026-11
 - [sneg55/warpdrive](https://github.com/sneg55/warpdrive) - Open-source alternative to Pipedrive, self-hosted business-development CRM. `MIT` · JavaScript/TypeScript/Next.js · ★885 · 2026-12
 - [etewiah/property_web_builder](https://github.com/etewiah/property_web_builder) - Create a fully featured real estate website on Rails in minutes! ⛺. `MIT` · Ruby/Rails · ★653 · 2026-11
+- [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) - 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS. `MIT` · JavaScript/TypeScript · ★542 · 2026-12
 - [useopendesk/opendesk](https://github.com/useopendesk/opendesk) - The open-source support inbox + live chat and inbox collaboration for teams. `Apache-2.0` · Go · ★523 · 2026-12
 - [polonel/trudesk](https://github.com/polonel/trudesk) - :coffee: :seedling: Trudesk is an open-source help desk/ticketing solution. `Apache-2.0` · JavaScript/TypeScript · ★1.5k · 2026-05
 - [thunderbird/appointment](https://github.com/thunderbird/appointment) - Invite others to grab times on your calendar. Choose a date. Make appointments as easy as it gets. `MPL-2.0` · Python · ★560 · 2026-12
@@ -326,5 +336,6 @@
 - [DjangoCRM/django-crm](https://github.com/DjangoCRM/django-crm) - CRM and Task management software, Email marketing and many more. Django CRM software app is built for individual use by businesses of any size or freelancers… `AGPL-3.0` · Python/Django · ★659 · 2026-12
 - [Tymeslot/tymeslot](https://github.com/Tymeslot/tymeslot) - Self-hosted scheduling software with booking pages, calendar sync, video rooms, and automated emails — open source under AGPLv3, running entirely on your own… `AGPL-3.0` · Elixir/Phoenix · ★335 · 2026-12
 - [avo-hq/avo](https://github.com/avo-hq/avo) - The Essential Toolkit for building Internal Tools and admin panels with Ruby on Rails. `NOASSERTION` · Ruby · ★1.8k · 2026-12
+- [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) - Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini, 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Visi… `BUSL-1.1` · C/C++ · ★641 · 2026-12
 - [chaskiq/chaskiq](https://github.com/chaskiq/chaskiq) - A full featured Live Chat, Support & Marketing platform, alternative to Intercom, Drift, Crisp. `Commons-Clause` · JavaScript/TypeScript/Rails · ★3.6k · 2026-06
 - [Bottelet/DaybydayCRM](https://github.com/Bottelet/DaybydayCRM) - DaybydayCRM an open-source CRM, to help you keep track of your daily workflow. `sans licence` · JavaScript/TypeScript/Laravel · ★2.3k · 2026-08

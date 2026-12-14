@@ -24,7 +24,7 @@
 
 ## Paiement, mobile money, fintech
 
-`paiement` · 49 projets · mots-clés : paiement, payer, mobile money, orange money, wave, mtn momo, portefeuille, tontine
+`paiement` · 51 projets · mots-clés : paiement, payer, mobile money, orange money, wave, mtn momo, portefeuille, tontine
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical use… `MIT` · C/C++ · ★91.1k · 2026-12
 - [microsoft/qlib](https://github.com/microsoft/qlib) - Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib s… `MIT` · Python · ★50.9k · 2026-12
@@ -104,7 +104,7 @@
 
 ## CRM, prospects, relances
 
-`crm` · 63 projets · mots-clés : crm, client, clients, prospect, prospects, relance, relances, pipeline
+`crm` · 64 projets · mots-clés : crm, client, clients, prospect, prospects, relance, relances, pipeline
 
 - [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、C… `MIT` · Java/Maven · ★40.8k · 2026-12
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) - NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides t… `Apache-2.0` · JavaScript/TypeScript · ★25.1k · 2026-12
@@ -124,7 +124,7 @@
 
 ## Support client, helpdesk, chat
 
-`support-client` · 34 projets · mots-clés : support, service client, assistance, chat, boîte de réception partagée, système de tickets, gestion des tickets, gestion de tickets
+`support-client` · 35 projets · mots-clés : support, service client, assistance, chat, boîte de réception partagée, système de tickets, gestion des tickets, gestion de tickets
 
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬. `MIT` · Ruby/Rails · ★41k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
@@ -144,7 +144,7 @@
 
 ## Prise de rendez-vous, réservation
 
-`rendez-vous` · 35 projets · mots-clés : rendez-vous, rdv, réservation, réserver, agenda, planning, créneau, salon
+`rendez-vous` · 36 projets · mots-clés : rendez-vous, rdv, réservation, réserver, agenda, planning, créneau, salon
 
 - [calcom/cal.diy](https://github.com/calcom/cal.diy) - Scheduling infrastructure for absolutely everyone. `MIT` · JavaScript/TypeScript · ★50.6k · 2026-11
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... `MIT` · Rust · ★33.9k · 2026-12
@@ -164,7 +164,7 @@
 
 ## WhatsApp, SMS, e-mail, notifications
 
-`messagerie` · 263 projets · mots-clés : whatsapp, sms, e-mail, email, courriel, newsletter, notification, notifications
+`messagerie` · 276 projets · mots-clés : whatsapp, sms, e-mail, email, courriel, newsletter, notification, notifications
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw) - Open-source personal AI assistant that runs locally across messaging platforms, voice interfaces, live canvas workspaces, and self-hosted automation tools. `MIT` · JavaScript/TypeScript · ★395.7k · 2026-12
 - [stablyai/orca](https://github.com/stablyai/orca) - The AI Orchestrator for 100x builders. Run Codex, ClaudeCode, OpenCode or Pi side-by-side, each in its own worktree, tracked in one place. `MIT` · JavaScript/TypeScript · ★156.7k · 2026-12
@@ -184,7 +184,7 @@
 
 ## Marketing, SEO, réseaux sociaux
 
-`marketing` · 149 projets · mots-clés : marketing, seo, référencement, réseaux sociaux, publicité, campagne, influence, affiliation
+`marketing` · 157 projets · mots-clés : marketing, seo, référencement, réseaux sociaux, publicité, campagne, influence, affiliation
 
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks. `MIT` · Python · ★121.1k · 2026-12
@@ -204,7 +204,7 @@
 
 ## Sites web, CMS, no-code
 
-`site-cms` · 193 projets · mots-clés : site, site web, site vitrine, cms, blog, page, landing, no-code
+`site-cms` · 196 projets · mots-clés : site, site web, site vitrine, cms, blog, page, landing, no-code
 
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure. `MIT` · Python · ★122.8k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
@@ -220,7 +220,7 @@
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) - Clone any website with one command using AI coding agents. `MIT` · JavaScript/TypeScript/Next.js · ★40.6k · 2026-12
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping. `Apache-2.0` · Rust · ★38.9k · 2026-12
 - [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) - Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, resto… `Apache-2.0` · Python · ★36.2k · 2026-12
-- [refinedev/refine](https://github.com/refinedev/refine) - A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. `MIT` · JavaScript/TypeScript · ★36.1k · 2026-09
+- [lissy93/web-check](https://github.com/lissy93/web-check) - 🕵️‍♂️ All-in-one OSINT tool for analysing any website. `MIT` · JavaScript/TypeScript/SvelteKit · ★35.7k · 2026-12
 
 ## Formulaires, enquêtes, collecte terrain
 
@@ -244,7 +244,7 @@
 
 ## Vidéo, audio, image, voix
 
-`medias` · 583 projets · mots-clés : vidéo, audio, image, photo, voix, transcription, sous-titres, podcast
+`medias` · 606 projets · mots-clés : vidéo, audio, image, photo, voix, transcription, sous-titres, podcast
 
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does no… `Apache-2.0` · C/C++/Gradle · ★156.6k · 2026-12
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
@@ -253,7 +253,6 @@
 - [openclaw/openclaw](https://github.com/openclaw/openclaw) - Open-source personal AI assistant that runs locally across messaging platforms, voice interfaces, live canvas workspaces, and self-hosted automation tools. `MIT` · JavaScript/TypeScript · ★395.7k · 2026-12
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader. `Unlicense` · Python · ★213k · 2026-12
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - Free and open-source privacy-focused video editor for web, desktop, and mobile platforms. `MIT` · JavaScript/TypeScript · ★99.9k · 2026-09
-- [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos. `MIT` · Python · ★97.3k · 2026-09
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HyperFrames: write HTML, render video, no React needed. `Apache-2.0` · JavaScript/TypeScript · ★95.9k · 2026-12
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Suppo… `Apache-2.0` · Python · ★93.8k · 2026-12
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message… `MIT` · Python · ★86.1k · 2026-12
@@ -261,10 +260,11 @@
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. `Apache-2.0` · Python · ★80.9k · 2026-12
 - [remotion-dev/remotion](https://github.com/remotion-dev/remotion) - Video tools for the agent era. `MIT` · JavaScript/TypeScript · ★77.7k · 2026-12
 - [bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) - Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more. `MIT` · Non précisé · ★67.5k · 2026-11
+- [jamiepine/voicebox](https://github.com/jamiepine/voicebox) - The open-source AI voice studio. Clone any voice. Generate speech. Dictate into any app. Talk to agents in voices you own. The full voice I/O stack, running… `MIT` · Python · ★61.8k · 2026-12
 
 ## Documents, PDF, OCR, signature
 
-`documents` · 297 projets · mots-clés : document, documents, pdf, ocr, scan, numérisation, archives, signature
+`documents` · 301 projets · mots-clés : document, documents, pdf, ocr, scan, numérisation, archives, signature
 
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process! `MIT` · Python · ★153.8k · 2026-12
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown. `MIT` · Python · ★199.9k · 2026-12
@@ -284,7 +284,7 @@
 
 ## École, scolarité, e-learning
 
-`education` · 119 projets · mots-clés : bulletin, bulletins, collège, cours, enseignant, enseignement, examen, formation
+`education` · 123 projets · mots-clés : bulletin, bulletins, collège, cours, enseignant, enseignement, examen, formation
 
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills. `CC-BY-4.0` · JavaScript/TypeScript/Astro · ★129.7k · 2026-11
 - [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) - :books: Freely available programming books. `CC-BY-4.0` · Python · ★403.2k · 2026-12
@@ -304,7 +304,7 @@
 
 ## Santé, clinique, pharmacie
 
-`sante` · 43 projets · mots-clés : santé, clinique, hôpital, patient, patients, médecin, pharmacie, dossier médical
+`sante` · 45 projets · mots-clés : santé, clinique, hôpital, patient, patients, médecin, pharmacie, dossier médical
 
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plu… `MIT` · Python · ★59.6k · 2026-11
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to… `MIT` · Python · ★41k · 2026-11
@@ -312,6 +312,7 @@
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support. `Apache-2.0` · Go · ★13k · 2026-12
 - [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) - Open-source cron job and background task monitoring service, written in Python & Django. `BSD-3-Clause` · Python/Django · ★10.6k · 2026-12
 - [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) - 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database. `MIT` · JavaScript/TypeScript/Next.js · ★8.7k · 2026-11
+- [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) - Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Py… `Apache-2.0` · Python · ★6.2k · 2026-12
 - [Hufe921/canvas-editor](https://github.com/Hufe921/canvas-editor) - A Canvas/SVG-based rich text editor. `MIT` · JavaScript/TypeScript · ★5.3k · 2026-12
 - [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) - Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-p… `MIT` · JavaScript/TypeScript · ★5.3k · 2026-12
 - [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) - Open source clone of Theme Hospital. `MIT` · Lua · ★4.8k · 2026-12
@@ -320,11 +321,10 @@
 - [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) - Self-hosted family planner with tasks, calendar, budget, meals, shopping, health and more in one app on your own server, with no tracking and optional databa… `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [dotnet/spark](https://github.com/dotnet/spark) - .NET for Apache® Spark™ makes Apache Spark™ easily accessible to .NET developers. `MIT` · C#/.NET · ★2.1k · 2026-11
 - [Start9Labs/start-technologies](https://github.com/Start9Labs/start-technologies) - Open-source Linux server OS for self-hosting, handling service discovery, installation, network configuration, backups, and health monitoring through a commu… `MIT` · Rust · ★2k · 2026-12
-- [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) - A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines. `MIT` · Python · ★1.7k · 2026-12
 
 ## Agriculture, élevage, traçabilité
 
-`agriculture` · 41 projets · mots-clés : agriculture, agricole, ferme, élevage, coopérative, récolte, cacao, traçabilité
+`agriculture` · 42 projets · mots-clés : agriculture, agricole, ferme, élevage, coopérative, récolte, cacao, traçabilité
 
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - Trivy is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues. `Apache-2.0` · Go · ★40k · 2026-12
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and more. `MIT` · Python · ★34.7k · 2026-12
@@ -344,7 +344,7 @@
 
 ## Cartes, GPS, logistique, flotte
 
-`geo-logistique` · 75 projets · mots-clés : carte, cartographie, gps, géolocalisation, livraison, logistique, flotte, transport
+`geo-logistique` · 76 projets · mots-clés : carte, cartographie, gps, géolocalisation, livraison, logistique, flotte, transport
 
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26)  Open Computer History  Continuously record your company computer work, map your workflows, help you find work worth automating, and power your agen… `MIT` · Rust · ★22.7k · 2026-12
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - ECCV 2026 Best Paper Award Candidate LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction. `Apache-2.0` · Python · ★19.5k · 2026-12
@@ -384,7 +384,7 @@
 
 ## Événements, billetterie
 
-`evenements` · 21 projets · mots-clés : événement, événements, billet, billetterie, concert, conférence, ticket d'entrée, inscription événement
+`evenements` · 22 projets · mots-clés : événement, événements, billet, billetterie, concert, conférence, ticket d'entrée, inscription événement
 
 - [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) - Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application. `Apache-2.0` · JavaScript/TypeScript · ★30.4k · 2026-12
 - [saltstack/salt](https://github.com/saltstack/salt) - Software to automate the management and configuration of infrastructure and applications at scale. `Apache-2.0` · Python · ★15.8k · 2026-12
@@ -392,6 +392,7 @@
 - [shitagaki-lab/see-through](https://github.com/shitagaki-lab/see-through) - "Single-image Layer Decomposition for Anime Characters" (SIGGRAPH 2026 Conference Paper). `Apache-2.0` · Python · ★6.1k · 2026-11
 - [golevelup/nestjs](https://github.com/golevelup/nestjs) - A collection of badass modules and utilities to help you level up your NestJS applications 🚀. `MIT` · JavaScript/TypeScript · ★2.8k · 2026-12
 - [qwdwqfwq/topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - Before drawing your Figure 1, see how leading conference papers organize theirs. A searchable, filterable gallery of Figure 1 and teaser figures. `MIT` · JavaScript/TypeScript · ★2.7k · 2026-12
+- [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) - Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues, blind peer… `MIT` · Python · ★1.1k · 2026-12
 - [laminas/laminas-eventmanager](https://github.com/laminas/laminas-eventmanager) - Trigger and listen to events within a PHP application. `BSD-3-Clause` · PHP · ★1k · 2026-11
 - [gookit/event](https://github.com/gookit/event) - 📢 Lightweight event manager and dispatcher implements by Go. Go实现的轻量级的事件管理、调度程序库, 支持设置监听器的优先级, 支持使用通配符来进行一组事件的监听. `MIT` · Go · ★582 · 2026-12
 - [polonel/trudesk](https://github.com/polonel/trudesk) - :coffee: :seedling: Trudesk is an open-source help desk/ticketing solution. `Apache-2.0` · JavaScript/TypeScript · ★1.5k · 2026-05
@@ -400,7 +401,6 @@
 - [uvdesk/community-skeleton](https://github.com/uvdesk/community-skeleton) - UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer supp… `OSL-3.0` · JavaScript/TypeScript · ★19.7k · 2026-10
 - [bestpractical/rt](https://github.com/bestpractical/rt) - Request Tracker, an enterprise-grade issue tracking system. `GPL-2.0` · Non précisé · ★1.2k · 2026-12
 - [zammad/zammad](https://github.com/zammad/zammad) - Zammad is a web based open source helpdesk/customer support system. `AGPL-3.0` · Ruby/Rails · ★6.2k · 2026-12
-- [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) - FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative). `AGPL-3.0` · PHP/Laravel · ★4.7k · 2026-12
 
 ## Associations, églises, membres, cotisations
 
@@ -444,7 +444,7 @@
 
 ## Projets, tâches, notes, wiki
 
-`gestion-projet` · 163 projets · mots-clés : projet, tâche, tâches, kanban, prise de notes, bloc-notes, wiki, base de connaissances
+`gestion-projet` · 171 projets · mots-clés : projet, tâche, tâches, kanban, prise de notes, bloc-notes, wiki, base de connaissances
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Open source virtual whiteboard for creating hand-drawn style diagrams and wireframes, collaborative, end-to-end encrypted, and works in the browser. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
@@ -464,7 +464,7 @@
 
 ## IA, agents, assistants, LLM
 
-`ia-agents` · 1923 projets · mots-clés : ia, intelligence artificielle, assistant, llm, chatbot, rag, modèle local, agent ia
+`ia-agents` · 2008 projets · mots-clés : ia, intelligence artificielle, assistant, llm, chatbot, rag, modèle local, agent ia
 
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) - Agent Skills: Addy Osmani packaged a senior engineer's workflow so your AI coding agent stops winging it. `MIT` · JavaScript/TypeScript · ★122.7k · 2026-12
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - ECC: the agent performance optimization system that blew up overnight. `MIT` · JavaScript/TypeScript · ★316.7k · 2026-12
@@ -484,7 +484,7 @@
 
 ## Données, tableaux de bord, BI
 
-`donnees` · 402 projets · mots-clés : données, tableau de bord, dashboard, statistiques, rapport, rapports, bi, base de données
+`donnees` · 421 projets · mots-clés : données, tableau de bord, dashboard, statistiques, rapport, rapports, bi, base de données
 
 - [d3/d3](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML. :barchart::chartwithupwardstrend::tada:. `ISC` · Shell · ★114.1k · 2026-11
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gem… `Apache-2.0` · Python · ★157.2k · 2026-12
@@ -504,7 +504,7 @@
 
 ## Auto-hébergement, DevOps, sauvegarde
 
-`auto-hebergement` · 895 projets · mots-clés : serveur, hébergement, auto-hébergé, déploiement, sauvegarde, monitoring, vps, docker
+`auto-hebergement` · 927 projets · mots-clés : serveur, hébergement, auto-hébergé, déploiement, sauvegarde, monitoring, vps, docker
 
 - [f/prompts.chat](https://github.com/f/prompts.chat) - F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete… `MIT` · JavaScript/TypeScript/Next.js · ★179.3k · 2026-12
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Kubernetes, also known as K8s, is an open source system for managing containerized applications across multiple hosts. It provides basic mechanisms for the d… `Apache-2.0` · Go · ★128.9k · 2026-12
@@ -524,7 +524,7 @@
 
 ## Sécurité, authentification, vie privée
 
-`securite` · 596 projets · mots-clés : sécurité, authentification, connexion, mot de passe, 2fa, vie privée, chiffrement, audit
+`securite` · 611 projets · mots-clés : sécurité, authentification, connexion, mot de passe, 2fa, vie privée, chiffrement, audit
 
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Open source virtual whiteboard for creating hand-drawn style diagrams and wireframes, collaborative, end-to-end encrypted, and works in the browser. `MIT` · JavaScript/TypeScript · ★136.9k · 2026-12
 - [f/prompts.chat](https://github.com/f/prompts.chat) - F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete… `MIT` · JavaScript/TypeScript/Next.js · ★179.3k · 2026-12
@@ -536,15 +536,15 @@
 - [home-assistant/core](https://github.com/home-assistant/core) - Open-source home automation platform that puts local control and privacy first, powered by a worldwide community of DIY enthusiasts. `Apache-2.0` · Python · ★92.7k · 2026-12
 - [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - A list of useful payloads and bypass for Web Application Security and Pentest/CTF. `MIT` · Python · ★83.2k · 2026-10
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) - There can be more than Notion and Miro. AFFiNE(pronounced ə‘fain) is a next-gen knowledge base that brings planning, sorting and creating all together. Priva… `MIT` · JavaScript/TypeScript · ★82.4k · 2026-12
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings. `MIT` · JavaScript/TypeScript · ★82.4k · 2026-09
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) - 215 curated tools across 21 categories — recon, OSINT, web, wireless, phishing, forensics, post-exploitation and more — with an AI layer that turns plain Eng… `MIT` · Python · ★82.4k · 2026-10
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) - Caddy is an extensible server platform that uses TLS by default. `Apache-2.0` · Go · ★80k · 2026-12
 - [usestrix/strix](https://github.com/usestrix/strix) - Strix are autonomous AI penetration testing agents that act just like real hackers - they run your code dynamically, find vulnerabilities, and validate them… `Apache-2.0` · Python · ★79.1k · 2026-12
 - [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) - SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List type… `MIT` · PHP · ★75.1k · 2026-12
+- [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser. `BSD-2-Clause` · Rust · ★70.5k · 2026-12
 
 ## Mobile, PWA, hors-ligne, faible bande passante
 
-`mobile-hors-ligne` · 690 projets · mots-clés : mobile, application mobile, android, hors ligne, hors-ligne, pwa, faible connexion, petit téléphone
+`mobile-hors-ligne` · 712 projets · mots-clés : mobile, application mobile, android, hors ligne, hors-ligne, pwa, faible connexion, petit téléphone
 
 - [angular/angular](https://github.com/angular/angular) - Deliver web apps with confidence 🚀. `MIT` · JavaScript/TypeScript · ★101.7k · 2026-12
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does no… `Apache-2.0` · C/C++/Gradle · ★156.6k · 2026-12

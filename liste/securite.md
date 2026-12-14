@@ -1,6 +1,6 @@
 # Sécurité
 
-[← Retour au README](../README.md) · 115 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 120 projets, triés par qualité (licence, activité, popularité).
 
 ## Cybersécurité, vie privée
 
@@ -20,9 +20,12 @@
 - [cure53/DOMPurify](https://github.com/cure53/DOMPurify) - DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configur… `Apache-2.0` · JavaScript/TypeScript · ★17.6k · 2026-12
 - [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) - The Zephyr Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, an… `Apache-2.0` · C/C++ · ★17.3k · 2026-12
 - [ffuf/ffuf](https://github.com/ffuf/ffuf) - Ffuf: the fast Go web fuzzer bug bounty hunters keep in their toolbox. `MIT` · Go · ★17.2k · 2026-09
+- [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and… `MIT` · Go · ★15k · 2026-12
 - [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) - Small and highly portable detection tests based on MITRE's ATT&CK. `MIT` · C/C++ · ★13k · 2026-11
 - [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) - VeraCrypt is a widely trusted open-source encryption tool that allows users to encrypt files, folders, and entire disks using strong cryptographic algorithms… `Apache-2.0` · C/C++ · ★12.3k · 2026-11
+- [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) - Program for determining types of files for Windows, Linux and MacOS. `MIT` · JavaScript/TypeScript · ★12.2k · 2026-12
 - [google/osv-scanner](https://github.com/google/osv-scanner) - Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. `Apache-2.0` · Go · ★11.7k · 2026-12
+- [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) - The open source threat intelligence platform at the heart of Continuous Threat Exposure Management. `Apache-2.0` · JavaScript/TypeScript · ★10.6k · 2026-12
 - [reconurge/flowsint](https://github.com/reconurge/flowsint) - Flowsint: open-source OSINT with a visual graph interface that actually makes sense. `Apache-2.0` · JavaScript/TypeScript · ★10.3k · 2026-10
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) - Secretive is an app for protecting and managing SSH keys with the Secure Enclave. `MIT` · Swift/iOS · ★9.6k · 2026-12
 - [firezone/firezone](https://github.com/firezone/firezone) - Blazing-fast remote access. `Apache-2.0` · Elixir · ★9.2k · 2026-12
@@ -35,7 +38,6 @@
 - [openziti/zrok](https://github.com/openziti/zrok) - Secure internet sharing made simple. `Apache-2.0` · Go · ★4.8k · 2026-11
 - [google/security-research](https://github.com/google/security-research) - This project hosts security advisories and their accompanying proof-of-concepts related to research conducted at Google which impact non-Google owned code. `Apache-2.0` · C/C++ · ★4.8k · 2026-12
 - [aquasecurity/tracee](https://github.com/aquasecurity/tracee) - Linux Runtime Security and Forensics using eBPF. `Apache-2.0` · Go · ★4.7k · 2026-12
-- [szabodanika/microbin](https://github.com/szabodanika/microbin) - A secure, configurable file-sharing and URL shortening web app written in Rust. `BSD-3-Clause` · Rust · ★4.7k · 2026-09
 - [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) - Free, open-source system cleaner and security scanner for Windows, macOS, and Linux that reclaims disk space, removes malware, and hardens privacy settings. `MIT` · JavaScript/TypeScript · ★4.6k · 2026-12
 - [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) - System-wide ad-blocker and privacy guard for Windows, macOS and Linux. `MIT` · Go · ★4.6k · 2026-12
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - Fckdatabrokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. `MIT` · Python · ★4.6k · 2026-12
@@ -66,14 +68,14 @@
 - [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) - Securely connect multiple Muses to Windows, Linux & macOS devices via Tailnet-only Serve or encrypted HTTPS tunnels, per-Muse folder-tree tokens, Windows wri… `MIT` · Rust · ★547 · 2026-12
 - [microsoft/zerotrustassessment](https://github.com/microsoft/zerotrustassessment) - The Zero Trust Assessment is a PowerShell module for administrators who want to review their Microsoft 365 tenant and Azure security configuration. `MIT` · JavaScript/TypeScript · ★527 · 2026-12
 - [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。. `MIT` · JavaScript/TypeScript · ★5.2k · 2026-06
+- [szabodanika/microbin](https://github.com/szabodanika/microbin) - A secure, configurable file-sharing and URL shortening web app written in Rust. `BSD-3-Clause` · Rust · ★4.7k · 2026-09
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation. `GPL-3.0` · Shell · ★48k · 2026-12
 - [openwrt/openwrt](https://github.com/openwrt/openwrt) - Open-source Linux-based operating system for routers and embedded devices with package management, full customization, and long-term device support. `GPL-2.0` · C/C++ · ★29.5k · 2026-12
 - [invertase/react-native-apple-authentication](https://github.com/invertase/react-native-apple-authentication) - A React Native library providing support for Apple Authentication on iOS and Android. `Apache-2.0` · JavaScript/TypeScript · ★1.7k · 2026-01
-- [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser. `GPL-3.0` · C/C++ · ★23.4k · 2026-12
+- [imputnet/helium](https://github.com/imputnet/helium) - The browser built around privacy, consent, and comfort. `GPL-3.0` · C/C++ · ★23.4k · 2026-12
 - [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) - Daemon to ban hosts that cause multiple authentication errors. `GPL-2.0` · Python · ★19.2k · 2026-12
 - [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) - Free and open-source privacy-friendly screen recorder and annotation tool for Chrome with no limits. `GPL-3.0` · JavaScript/TypeScript · ★19k · 2026-11
 - [hellzerg/optimizer](https://github.com/hellzerg/optimizer) - Welcome to Optimizer, an advanced configuration utility designed to enhance your privacy and security on Windows. `GPL-3.0` · C#/.NET · ★18.5k · 2026-11
-- [fuzzland/ityfuzz](https://github.com/fuzzland/ityfuzz) - Blazing Fast Bytecode-Level Hybrid Fuzzer for Smart Contracts. `MIT` · Rust · ★1.1k · 2025-12
 - [mvt-project/mvt](https://github.com/mvt-project/mvt) - MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise. `GPL-2.0` · Python · ★16.3k · 2026-12
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust. `GPL-3.0` · Rust · ★14.9k · 2026-11
 - [digininja/DVWA](https://github.com/digininja/DVWA) - Damn Vulnerable Web Application (DVWA). `GPL-3.0` · PHP · ★14.1k · 2026-11
@@ -100,13 +102,16 @@
 - [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) - Information gathering framework for phone numbers. `GPL-3.0` · Go · ★18.8k · 2026-08
 - [teamhanko/hanko](https://github.com/teamhanko/hanko) - Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch. `AGPL-3.0` · Go · ★9.1k · 2026-12
 - [gpg/gnupg](https://github.com/gpg/gnupg) - GNU Privacy Guard is a complete and free implementation of the OpenPGP standard. It allows users to encrypt and sign files securely and is widely used in pri… `GPL-3.0` · C/C++ · ★1k · 2026-12
+- [Bubka/2FAuth](https://github.com/Bubka/2FAuth) - A Web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes. `AGPL-3.0` · PHP/Laravel · ★4.4k · 2026-12
 - [cinnyapp/cinny](https://github.com/cinnyapp/cinny) - Modern, lightweight Matrix chat client focused on simplicity, elegance, and security. `AGPL-3.0` · JavaScript/TypeScript · ★4k · 2026-12
 - [urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Next generation web scanner. `GPL-2.0` · Ruby · ★7.1k · 2026-04
 - [TechUnRestricted/WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) - Open-source Windows USB installer creator for macOS, supporting UEFI and Legacy BIOS, Windows 11 requirement bypass, and EFI support for older Windows versions. `GPL-3.0` · C/C++ · ★5k · 2026-09
+- [fuzzland/ityfuzz](https://github.com/fuzzland/ityfuzz) - Blazing Fast Bytecode-Level Hybrid Fuzzer for Smart Contracts. `MIT` · Rust · ★1.1k · 2025-12
 - [veops/oneterm](https://github.com/veops/oneterm) - Provide secure access and control over all infrastructure. `AGPL-3.0` · Go · ★2k · 2026-11
 - [tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno) - Tirreno is your product's security layer. Event tracking, risk scoring and threat detection for your system. `AGPL-3.0` · PHP · ★1.6k · 2026-12
 - [wotschofsky/domain-digger](https://github.com/wotschofsky/domain-digger) - Discover in-depth details of any domain with just a few clicks. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★1.6k · 2026-11
 - [aixisstudio/Wiretap](https://github.com/aixisstudio/Wiretap) - The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident f… `AGPL-3.0` · Python · ★987 · 2026-12
+- [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) - Agentic ASPM, the open source Snyk alternative. A full security audit in one command. `AGPL-3.0` · JavaScript/TypeScript · ★569 · 2026-12
 - [Stanzin7/ExtensionShield](https://github.com/Stanzin7/ExtensionShield) - Chrome extension risk scanner — scan Chrome Web Store links or CRX/ZIP builds and generate evidence-based security/privacy reports. Open-core. `MIT` · Python · ★0 · 2026-08
 - [hashicorp/vault](https://github.com/hashicorp/vault) - A tool for secrets management, encryption as a service, and privileged access management. `BUSL-1.1` · Go · ★36.6k · 2026-12
 - [capstone-engine/capstone](https://github.com/capstone-engine/capstone) - Capstone is a disassembly framework with the target of becoming the ultimate disasm engine for binary analysis and reversing in the security community. `sans licence` · C/C++ · ★9.2k · 2026-12

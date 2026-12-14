@@ -1,8 +1,8 @@
 # Awesome Open Source Projet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Ne jamais commencer un projet de zéro. 4976 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
+> Ne jamais commencer un projet de zéro. 5163 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le 2026-12-07 · 4976 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 011/2 011 sur bestgithubrepositories.com et 3 216/3 216 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le 2026-12-14 · 5163 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 194/2 194 sur bestgithubrepositories.com et 3 269/3 269 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -32,24 +32,24 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 ## Sommaire
 
 - [Par besoin](liste/par-besoin.md)
-- [Commerce & finance](#commerce--finance) (186)
-- [Relation client & ventes](#relation-client--ventes) (318)
-- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (107)
-- [Éducation & savoirs](#éducation--savoirs) (328)
-- [Contenu & médias](#contenu--médias) (623)
-- [Productivité & collaboration](#productivité--collaboration) (240)
-- [Données & infrastructure](#données--infrastructure) (595)
-- [Sécurité](#sécurité) (115)
-- [IA & agents](#ia--agents) (1342)
-- [Développement logiciel](#développement-logiciel) (745)
-- [Divers & expérimental](#divers--expérimental) (269)
+- [Commerce & finance](#commerce--finance) (191)
+- [Relation client & ventes](#relation-client--ventes) (329)
+- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (110)
+- [Éducation & savoirs](#éducation--savoirs) (340)
+- [Contenu & médias](#contenu--médias) (643)
+- [Productivité & collaboration](#productivité--collaboration) (245)
+- [Données & infrastructure](#données--infrastructure) (609)
+- [Sécurité](#sécurité) (120)
+- [IA & agents](#ia--agents) (1408)
+- [Développement logiciel](#développement-logiciel) (778)
+- [Divers & expérimental](#divers--expérimental) (282)
 - [Méthode et limites](docs/METHODE.md)
 - [Contribuer](CONTRIBUTING.md)
 
 
 ## Commerce & finance
 
-186 projets · [liste complète](liste/commerce-finance.md)
+191 projets · [liste complète](liste/commerce-finance.md)
 
 ### Facturation, comptabilité, ERP
 
@@ -108,7 +108,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Relation client & ventes
 
-318 projets · [liste complète](liste/relation-client-ventes.md)
+329 projets · [liste complète](liste/relation-client-ventes.md)
 
 ### Messagerie (WhatsApp, SMS, e-mail)
 
@@ -145,7 +145,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Santé, agriculture & secteurs
 
-107 projets · [liste complète](liste/sante-agriculture-secteurs.md)
+110 projets · [liste complète](liste/sante-agriculture-secteurs.md)
 
 ### Santé, agriculture, géo, énergie
 
@@ -160,7 +160,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Éducation & savoirs
 
-328 projets · [liste complète](liste/education-savoirs.md)
+340 projets · [liste complète](liste/education-savoirs.md)
 
 ### Ressources, guides, listes
 
@@ -186,7 +186,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Contenu & médias
 
-623 projets · [liste complète](liste/contenu-medias.md)
+643 projets · [liste complète](liste/contenu-medias.md)
 
 ### Vidéo, audio, image
 
@@ -196,23 +196,23 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader. `Unlicense` · Python · ★213k · 2026-12
 - [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - Free and open-source privacy-focused video editor for web, desktop, and mobile platforms. `MIT` · JavaScript/TypeScript · ★99.9k · 2026-09
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. `MIT` · JavaScript/TypeScript/Gradle · ★98.1k · 2026-12
-- [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos. `MIT` · Python · ★97.3k · 2026-09
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HyperFrames: write HTML, render video, no React needed. `Apache-2.0` · JavaScript/TypeScript · ★95.9k · 2026-12
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Suppo… `Apache-2.0` · Python · ★93.8k · 2026-12
 
 ### Sites, CMS, no-code
 
 - [strapi/strapi](https://github.com/strapi/strapi) - 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. `MIT` · JavaScript/TypeScript · ★73.7k · 2026-12
 - [hexojs/hexo](https://github.com/hexojs/hexo) - A fast, simple & powerful blog framework, powered by Node.js. `MIT` · JavaScript/TypeScript · ★41.8k · 2026-10
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping. `Apache-2.0` · Rust · ★38.9k · 2026-12
-- [refinedev/refine](https://github.com/refinedev/refine) - A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. `MIT` · JavaScript/TypeScript · ★36.1k · 2026-09
 - [4ian/GDevelop](https://github.com/4ian/GDevelop) - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone. `MIT` · JavaScript/TypeScript · ★29.6k · 2026-12
 - [apify/crawlee](https://github.com/apify/crawlee) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, o… `Apache-2.0` · JavaScript/TypeScript · ★26.7k · 2026-12
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) - NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides t… `Apache-2.0` · JavaScript/TypeScript · ★25.1k · 2026-12
 - [lexmount/moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust. `Apache-2.0` · Rust · ★24.9k · 2026-12
+- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - A full-stack TypeScript CMS built on Astro. EmDash takes the ideas that made WordPress dominant -- extensibility, admin UX, a plugin ecosystem -- and rebuild… `MIT` · JavaScript/TypeScript · ★14.7k · 2026-12
 
 ## Productivité & collaboration
 
-240 projets · [liste complète](liste/productivite-collaboration.md)
+245 projets · [liste complète](liste/productivite-collaboration.md)
 
 ### Notes, docs, gestion de projet
 
@@ -222,8 +222,8 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git h… `MIT` · Go · ★59.5k · 2026-12
 - [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - Advanced, open-source todo list app with timeboxing, time tracking, and issue-tracker integrations for Jira, GitHub, GitLab, and more — no account required. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
 - [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your… `MIT` · JavaScript/TypeScript · ★17k · 2026-12
-- [plait-board/drawnix](https://github.com/plait-board/drawnix) - 开源白板工具（SaaS），一体化白板，包含思维导图、流程图、自由画等。All in one open-source whiteboard tool with mind, flowchart, freehand and etc. `MIT` · JavaScript/TypeScript · ★15.1k · 2026-09
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo) - ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud. `MIT` · JavaScript/TypeScript · ★10k · 2026-12
+- [basecamp/fizzy](https://github.com/basecamp/fizzy) - Kanban as it should be. Not as it has been. `MIT` · Ruby/Rails · ★8.3k · 2026-12
 
 ### Maison, cuisine, courses
 
@@ -234,7 +234,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Données & infrastructure
 
-595 projets · [liste complète](liste/donnees-infrastructure.md)
+609 projets · [liste complète](liste/donnees-infrastructure.md)
 
 ### Auto-hébergement, DevOps, réseau
 
@@ -260,7 +260,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Sécurité
 
-115 projets · [liste complète](liste/securite.md)
+120 projets · [liste complète](liste/securite.md)
 
 ### Cybersécurité, vie privée
 
@@ -275,7 +275,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## IA & agents
 
-1342 projets · [liste complète](liste/ia-agents.md)
+1408 projets · [liste complète](liste/ia-agents.md)
 
 ### Agents, assistants, LLM
 
@@ -290,7 +290,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Développement logiciel
 
-745 projets · [liste complète](liste/developpement-logiciel.md)
+778 projets · [liste complète](liste/developpement-logiciel.md)
 
 ### Outils dev, CLI, frameworks
 
@@ -305,7 +305,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Divers & expérimental
 
-269 projets · [liste complète](liste/divers-experimental.md)
+282 projets · [liste complète](liste/divers-experimental.md)
 
 ### Divers
 
