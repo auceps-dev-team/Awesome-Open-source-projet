@@ -1,8 +1,8 @@
 # Awesome Open Source Projet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Ne jamais commencer un projet de zéro. 5163 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
+> Ne jamais commencer un projet de zéro. 5375 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le 2026-12-14 · 5163 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 194/2 194 sur bestgithubrepositories.com et 3 269/3 269 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le 2026-12-21 · 5375 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 377/2 377 sur bestgithubrepositories.com et 3 318/3 318 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -32,24 +32,24 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 ## Sommaire
 
 - [Par besoin](liste/par-besoin.md)
-- [Commerce & finance](#commerce--finance) (191)
-- [Relation client & ventes](#relation-client--ventes) (329)
-- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (110)
-- [Éducation & savoirs](#éducation--savoirs) (340)
-- [Contenu & médias](#contenu--médias) (643)
-- [Productivité & collaboration](#productivité--collaboration) (245)
-- [Données & infrastructure](#données--infrastructure) (609)
-- [Sécurité](#sécurité) (120)
-- [IA & agents](#ia--agents) (1408)
-- [Développement logiciel](#développement-logiciel) (778)
-- [Divers & expérimental](#divers--expérimental) (282)
+- [Commerce & finance](#commerce--finance) (197)
+- [Relation client & ventes](#relation-client--ventes) (337)
+- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (114)
+- [Éducation & savoirs](#éducation--savoirs) (349)
+- [Contenu & médias](#contenu--médias) (679)
+- [Productivité & collaboration](#productivité--collaboration) (256)
+- [Données & infrastructure](#données--infrastructure) (632)
+- [Sécurité](#sécurité) (124)
+- [IA & agents](#ia--agents) (1474)
+- [Développement logiciel](#développement-logiciel) (811)
+- [Divers & expérimental](#divers--expérimental) (294)
 - [Méthode et limites](docs/METHODE.md)
 - [Contribuer](CONTRIBUTING.md)
 
 
 ## Commerce & finance
 
-191 projets · [liste complète](liste/commerce-finance.md)
+197 projets · [liste complète](liste/commerce-finance.md)
 
 ### Facturation, comptabilité, ERP
 
@@ -104,11 +104,11 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) - Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. `Apache-2.0` · Go · ★21.2k · 2026-11
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) - Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend… `Apache-2.0` · Python · ★21.2k · 2026-12
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
-- [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC. `MIT` · Non précisé · ★17.2k · 2026-12
 
 ## Relation client & ventes
 
-329 projets · [liste complète](liste/relation-client-ventes.md)
+337 projets · [liste complète](liste/relation-client-ventes.md)
 
 ### Messagerie (WhatsApp, SMS, e-mail)
 
@@ -129,8 +129,8 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、… `MIT` · Python · ★22.1k · 2026-12
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion) - The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTub… `Apache-2.0` · JavaScript/TypeScript · ★18.8k · 2026-12
 - [TheCraigHewitt/seomachine](https://github.com/TheCraigHewitt/seomachine) - A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and… `MIT` · Python · ★7.7k · 2026-10
+- [PopostAI/popost](https://github.com/PopostAI/popost) - Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ tem… `Apache-2.0` · JavaScript/TypeScript · ★7.7k · 2026-12
 - [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) - Debloat macOS: turn off Apple Intelligence, analytics, ads and pop-ups. A native app and CLI, and every change can be undone. `MIT` · Swift/iOS · ★6.5k · 2026-12
-- [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents. `MIT` · Python · ★4.4k · 2026-12
 
 ### CRM, support, prise de RDV
 
@@ -145,7 +145,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Santé, agriculture & secteurs
 
-110 projets · [liste complète](liste/sante-agriculture-secteurs.md)
+114 projets · [liste complète](liste/sante-agriculture-secteurs.md)
 
 ### Santé, agriculture, géo, énergie
 
@@ -160,7 +160,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Éducation & savoirs
 
-340 projets · [liste complète](liste/education-savoirs.md)
+349 projets · [liste complète](liste/education-savoirs.md)
 
 ### Ressources, guides, listes
 
@@ -168,10 +168,10 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) - Collection of Summer, Fall, Spring 2027 tech internships! `MIT` · Non précisé · ★9.2k · 2026-12
 - [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) - A collection of (mostly) technical things every software developer should know about. `CC-BY-4.0` · Non précisé · ★100.7k · 2025-12
 - [Jieyab89/OSINT-Cheat-sheet](https://github.com/Jieyab89/OSINT-Cheat-sheet) - OSINT cheat sheet, list OSINT tools, wiki, dataset, article, book , red team OSINT for hackers and OSINT tips and OSINT branch. This repository will grow eve… `MIT` · JavaScript/TypeScript · ★2.3k · 2026-11
+- [mannietech15/system-design-mastery](https://github.com/mannietech15/system-design-mastery) - Ace your system design interview by running the systems, not memorizing diagrams. `MIT` · Python · ★561 · 2026-12
 - [ishanvyas22/awesome-open-source-systems](https://github.com/ishanvyas22/awesome-open-source-systems) - :sunglasses: A curated list of awesome Free Open Source Softwares(FOSS). `WTFPL` · Non précisé · ★690 · 2026-06
 - [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) - Free domain registration and practical DNS learning resources for everyone. `AGPL-3.0` · Non précisé · ★210.1k · 2026-08
 - [krahets/hello-algo](https://github.com/krahets/hello-algo) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现. `CC-BY-NC` · Python · ★133.1k · 2026-12
-- [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) - End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment. `LicenseRef-NoSale` · Python · ★22k · 2026-11
 
 ### Apprentissage, LMS, école
 
@@ -181,12 +181,12 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) - All Algorithms implemented in Python. `MIT` · Python · ★226.6k · 2026-11
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all. `MIT` · Python · ★92.6k · 2026-12
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1. `MIT` · Python · ★81.3k · 2026-11
-- [PKUFlyingPig/cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) - 计算机自学指南. `MIT` · JavaScript/TypeScript · ★77k · 2026-09
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) - DeepTutor is an agent-native learning workspace that connects tutoring, problem solving, quiz generation, research, visualization, and mastery practice in on… `Apache-2.0` · Python · ★65.6k · 2026-12
+- [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) - Open Multi-Agent Interactive Classroom, Get an immersive, multi-agent learning experience in just one click. `MIT` · JavaScript/TypeScript/Next.js · ★45.8k · 2026-12
 
 ## Contenu & médias
 
-643 projets · [liste complète](liste/contenu-medias.md)
+679 projets · [liste complète](liste/contenu-medias.md)
 
 ### Vidéo, audio, image
 
@@ -208,11 +208,11 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [apify/crawlee](https://github.com/apify/crawlee) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, o… `Apache-2.0` · JavaScript/TypeScript · ★26.7k · 2026-12
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) - NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides t… `Apache-2.0` · JavaScript/TypeScript · ★25.1k · 2026-12
 - [lexmount/moli](https://github.com/lexmount/moli) - Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust. `Apache-2.0` · Rust · ★24.9k · 2026-12
-- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - A full-stack TypeScript CMS built on Astro. EmDash takes the ideas that made WordPress dominant -- extensibility, admin UX, a plugin ecosystem -- and rebuild… `MIT` · JavaScript/TypeScript · ★14.7k · 2026-12
+- [wagtail/wagtail](https://github.com/wagtail/wagtail) - A Django content management system focused on flexibility and user experience. `BSD-3-Clause` · Python · ★20.8k · 2026-12
 
 ## Productivité & collaboration
 
-245 projets · [liste complète](liste/productivite-collaboration.md)
+256 projets · [liste complète](liste/productivite-collaboration.md)
 
 ### Notes, docs, gestion de projet
 
@@ -234,7 +234,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Données & infrastructure
 
-609 projets · [liste complète](liste/donnees-infrastructure.md)
+632 projets · [liste complète](liste/donnees-infrastructure.md)
 
 ### Auto-hébergement, DevOps, réseau
 
@@ -260,7 +260,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Sécurité
 
-120 projets · [liste complète](liste/securite.md)
+124 projets · [liste complète](liste/securite.md)
 
 ### Cybersécurité, vie privée
 
@@ -275,7 +275,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## IA & agents
 
-1408 projets · [liste complète](liste/ia-agents.md)
+1474 projets · [liste complète](liste/ia-agents.md)
 
 ### Agents, assistants, LLM
 
@@ -290,22 +290,22 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Développement logiciel
 
-778 projets · [liste complète](liste/developpement-logiciel.md)
+811 projets · [liste complète](liste/developpement-logiciel.md)
 
 ### Outils dev, CLI, frameworks
 
 - [angular/angular](https://github.com/angular/angular) - Deliver web apps with confidence 🚀. `MIT` · JavaScript/TypeScript · ★101.7k · 2026-12
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) - JavaScript 3D Library. `MIT` · JavaScript/TypeScript · ★120.3k · 2026-12
 - [twbs/bootstrap](https://github.com/twbs/bootstrap) - The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. `MIT` · JavaScript/TypeScript · ★175.1k · 2026-12
+- [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open Source API Development Ecosystem. `MIT` · JavaScript/TypeScript · ★81k · 2026-11
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutte… `MIT` · Shell · ★64.4k · 2026-12
 - [skylot/jadx](https://github.com/skylot/jadx) - Jadx - Dex to Java decompiler. `Apache-2.0` · Java/Gradle · ★52.2k · 2026-11
 - [usebruno/bruno](https://github.com/usebruno/bruno) - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia). `MIT` · JavaScript/TypeScript · ★48.7k · 2026-12
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O. `MIT` · Rust · ★43.9k · 2026-12
-- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering. `MIT` · JavaScript/TypeScript · ★41k · 2026-12
 
 ## Divers & expérimental
 
-282 projets · [liste complète](liste/divers-experimental.md)
+294 projets · [liste complète](liste/divers-experimental.md)
 
 ### Divers
 

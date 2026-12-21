@@ -1,6 +1,6 @@
 # IA & agents
 
-[← Retour au README](../README.md) · 1408 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 1474 projets, triés par qualité (licence, activité, popularité).
 
 ## Agents, assistants, LLM
 
@@ -58,6 +58,7 @@
 - [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) - Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024). `Apache-2.0` · Python · ★76.4k · 2026-12
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - Train a 64M-parameter LLM from scratch in just 2h! `Apache-2.0` · Python · ★75.6k · 2026-11
 - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) - 🗂 The essential checklist for modern web development, for humans and AI agents. `MIT` · JavaScript/TypeScript · ★74.9k · 2026-10
+- [cline/cline](https://github.com/cline/cline) - Autonomous coding agent as an SDK, IDE extension, or CLI assistant. `Apache-2.0` · JavaScript/TypeScript · ★72.3k · 2026-12
 - [docling-project/docling](https://github.com/docling-project/docling) - Get your documents ready for gen AI. `MIT` · Python · ★71.5k · 2026-12
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - CLI-Anything wants to give every desktop application a command line interface. `Apache-2.0` · Python · ★71k · 2026-11
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - From vibe coding to agentic engineering - practice makes claude perfect. `MIT` · JavaScript/TypeScript · ★69.7k · 2026-12
@@ -84,6 +85,7 @@
 - [moeru-ai/airi](https://github.com/moeru-ai/airi) - Project AIRI: self-hosted AI companion that plays games, streams, and chats. `MIT` · JavaScript/TypeScript · ★52.1k · 2026-12
 - [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) - ClickHouse® is a real-time analytics database management system. `Apache-2.0` · C/C++ · ★51.4k · 2026-12
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional imag… `MIT` · C/C++ · ★51.2k · 2026-12
+- [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop…… `MIT` · Go · ★50.9k · 2026-12
 - [huginn/huginn](https://github.com/huginn/huginn) - Huginn is a system for building agents that perform automated tasks for you online. `MIT` · Ruby/Rails · ★50.7k · 2026-12
 - [HKUDS/nanobot](https://github.com/HKUDS/nanobot) - Your lightweight open-source personal agent. `MIT` · Python · ★50.6k · 2026-12
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integratio… `MIT` · C/C++ · ★49.6k · 2026-12
@@ -153,6 +155,7 @@
 - [conductor-oss/conductor](https://github.com/conductor-oss/conductor) - Build agents that adapt. Run graphs that endure. `Apache-2.0` · Java/Gradle · ★32.5k · 2026-12
 - [t8y2/dbx](https://github.com/t8y2/dbx) - 100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server. `Apache-2.0` · Rust · ★32.5k · 2026-12
 - [openai/openai-python](https://github.com/openai/openai-python) - The official Python library for the OpenAI API. `Apache-2.0` · Python · ★32.3k · 2026-12
+- [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) - Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era. `MIT` · JavaScript/TypeScript · ★32.3k · 2026-12
 - [oraios/serena](https://github.com/oraios/serena) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent. `MIT` · Python · ★32k · 2026-12
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) - The batteries-included agent harness. `MIT` · Python · ★31.8k · 2026-12
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Turn websites and browser sessions into deterministic interfaces for humans and AI agents. `Apache-2.0` · JavaScript/TypeScript · ★31.6k · 2026-12
@@ -182,8 +185,7 @@
 - [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Get 10X more out of Claude Code, Codex or any coding agent. `Apache-2.0` · Rust · ★28.9k · 2026-12
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks before installing agent skills. `Apache-2.0` · Python · ★28.8k · 2026-12
 - [vercel/ai](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents. `Apache-2.0` · JavaScript/TypeScript · ★28.4k · 2026-12
-- [openai/symphony](https://github.com/openai/symphony) - Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. `Apache-2.0` · Elixir · ★28.3k · 2026-09
-- [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. `MIT` · JavaScript/TypeScript · ★28.2k · 2026-12
+- [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo Code is an AI coding agent that meets you everywhere you work: VS Code, JetBrains, and the CLI. It's open source with open pricing. `MIT` · JavaScript/TypeScript · ★28.2k · 2026-12
 - [onlook-dev/onlook](https://github.com/onlook-dev/onlook) - The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent rec… `Apache-2.0` · JavaScript/TypeScript · ★28.2k · 2026-12
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) - Text-to-cad: give Claude Code or Codex the ability to design real 3D parts. `MIT` · Python · ★28.1k · 2026-12
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) - Computer use CLI for AI agents. `Apache-2.0` · Rust · ★28.1k · 2026-12
@@ -201,7 +203,7 @@
 - [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) - Ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside th… `MIT` · JavaScript/TypeScript · ★26.3k · 2026-12
 - [heydamir/unslop](https://github.com/heydamir/unslop) - A Claude skill that turns vibecoded, AI-looking UI into a designed interface. `CC-BY-4.0` · JavaScript/TypeScript · ★26.2k · 2026-12
 - [bendlang/bend](https://github.com/bendlang/bend) - Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh  sh. `Apache-2.0` · JavaScript/TypeScript · ★26.2k · 2026-12
-- [pascalorg/editor](https://github.com/pascalorg/editor) - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. `MIT` · JavaScript/TypeScript · ★26k · 2026-12
+- [pascalorg/editor](https://github.com/pascalorg/editor) - Create and edit 3D building models in your browser, run Pascal locally with its CLI, or connect AI agents through the Model Context Protocol (MCP). `MIT` · JavaScript/TypeScript · ★26k · 2026-12
 - [activepieces/activepieces](https://github.com/activepieces/activepieces) - AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Ag… `MIT` · JavaScript/TypeScript · ★25.9k · 2026-12
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - A simple screen parsing tool towards pure vision based GUI agent. `CC-BY-4.0` · Python · ★25.7k · 2026-11
 - [letta-ai/letta](https://github.com/letta-ai/letta) - Platform for stateful agents: AI with advanced memory that can learn and self-improve over time. `Apache-2.0` · Non précisé · ★25.6k · 2026-10
@@ -218,6 +220,7 @@
 - [marimo-team/marimo](https://github.com/marimo-team/marimo) - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Py… `Apache-2.0` · Python · ★23.9k · 2026-12
 - [comet-ml/opik](https://github.com/comet-ml/opik) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-read… `Apache-2.0` · Java · ★23.6k · 2026-12
 - [steipete/CodexBar](https://github.com/steipete/CodexBar) - Tiny macOS 14+ menu bar app that keeps AI coding-provider limits visible and shows when each window resets. `MIT` · Swift/iOS · ★23.6k · 2026-12
+- [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) - Prime Agent is an open-source coding and research agent for general and long-running work. `MIT` · Rust · ★23.3k · 2026-12
 - [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) - Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference. `Apache-2.0` · JavaScript/TypeScript · ★23.1k · 2026-12
 - [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集  Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents. `MIT` · Python · ★22.8k · 2026-11
 - [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) - An open-source, AI-integrated, cross-platform terminal for seamless workflows. `Apache-2.0` · Go · ★22.8k · 2026-12
@@ -230,6 +233,7 @@
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell) - NVIDIA's OpenShell gives AI agents a sandboxed runtime so they can't wreck your system. `Apache-2.0` · Rust · ★22.2k · 2026-12
 - [dockur/macos](https://github.com/dockur/macos) - MacOS inside a Docker container. `MIT` · Shell · ★21.8k · 2026-11
 - [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - FinGPT: Open-Source Financial Large Language Models! Revolutionize We release the trained model on HuggingFace. `MIT` · Python · ★21.8k · 2026-11
+- [cube-js/cube](https://github.com/cube-js/cube) - Cube Core is open-source semantic layer for AI, BI and embedded analytics. `MIT` · Rust · ★21.7k · 2026-12
 - [containerd/containerd](https://github.com/containerd/containerd) - An open and reliable container runtime. `Apache-2.0` · Go · ★21.6k · 2026-12
 - [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) - ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going. `MIT` · JavaScript/TypeScript · ★20.8k · 2026-11
 - [andrewyng/openworker](https://github.com/andrewyng/openworker) - Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. `MIT` · Python · ★20.5k · 2026-12
@@ -309,6 +313,7 @@
 - [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) - OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. `Apache-2.0` · C/C++ · ★13.8k · 2026-12
 - [cloudwego/eino](https://github.com/cloudwego/eino) - Eino'aino is an LLM application development framework in Golang. It draws from LangChain, Google ADK, and other open-source frameworks, and is designed to fo… `Apache-2.0` · Go · ★13.8k · 2026-11
 - [neuml/txtai](https://github.com/neuml/txtai) - All-in-one AI framework for semantic search, LLM orchestration and language model workflows. `Apache-2.0` · Python · ★13.8k · 2026-12
+- [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) - Assistant-ui is an open-source TypeScript/React library to build production-grade AI chat experiences fast. `MIT` · JavaScript/TypeScript · ★13.7k · 2026-12
 - [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) - Simple MCP Server to allow vibe reversing in IDA Pro. `MIT` · Python · ★13.7k · 2026-12
 - [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) - Cube Sandbox is a high-performance, out-of-the-box secure sandbox service built on RustVMM and KVM. It supports both single-node deployment and easy scaling… `Apache-2.0` · Go · ★13.6k · 2026-12
 - [ccfos/nightingale](https://github.com/ccfos/nightingale) - Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. `Apache-2.0` · Go · ★13.5k · 2026-12
@@ -402,6 +407,7 @@
 - [deepseek-ai/DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) - All kernels are compiled at runtime through DeepJIT, requiring no CUDA compilation during installation. `MIT` · Python · ★9.3k · 2026-11
 - [pydantic/monty](https://github.com/pydantic/monty) - The Pydantic team built a Python sandbox in Rust that spins up in under 1ms (8,500+ stars). `MIT` · Rust · ★9.2k · 2026-12
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) - Ub-mode is an agent skill that enforces disciplined software engineering principles when writing or changing code. `MIT` · Non précisé · ★9.2k · 2026-11
+- [insidegui/VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4. `BSD-2-Clause` · Swift/iOS · ★9.2k · 2026-12
 - [MengTo/Skills](https://github.com/MengTo/Skills) - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. `MIT` · JavaScript/TypeScript · ★9.1k · 2026-12
 - [tile-ai/tilelang](https://github.com/tile-ai/tilelang) - TileLang: a DSL for writing GPU kernels without losing your mind. `MIT` · Python · ★9.1k · 2026-12
 - [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) - A context-compression plugin for small context windows (a 100K context is enough), token savings (5x fewer tokens), and month-long single sessions (billions… `MIT` · JavaScript/TypeScript · ★9.1k · 2026-12
@@ -439,6 +445,7 @@
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev) - An open-source database of AI models. `MIT` · JavaScript/TypeScript · ★7.8k · 2026-12
 - [BuilderIO/agent-native](https://github.com/BuilderIO/agent-native) - Agent-Native is an open-source TypeScript framework for building agents that pair autonomous work with a purpose-built UI. `MIT` · JavaScript/TypeScript · ★7.8k · 2026-12
 - [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral) - A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local… `Apache-2.0` · JavaScript/TypeScript · ★7.8k · 2026-12
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent. `MIT` · JavaScript/TypeScript · ★7.8k · 2026-12
 - [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt) - A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. `MIT` · Rust · ★7.8k · 2026-11
 - [XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) - Use the ChatGPT web app as the planning and review brain for your Codex coding sessions, while Codex keeps full ownership of execution. Your repository is ne… `MIT` · JavaScript/TypeScript · ★7.8k · 2026-10
 - [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) - PaperBanana: Automating Academic Illustration For AI Scientists. `Apache-2.0` · Python · ★7.7k · 2026-11
@@ -449,9 +456,11 @@
 - [ValueCell-ai/ClawX](https://github.com/ValueCell-ai/ClawX) - ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without usin… `MIT` · JavaScript/TypeScript · ★7.6k · 2026-12
 - [refly-ai/refly](https://github.com/refly-ai/refly) - The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bo… `Apache-2.0` · JavaScript/TypeScript · ★7.6k · 2026-11
 - [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) - A community driven registry service for Model Context Protocol (MCP) servers. `MIT` · Go · ★7.5k · 2026-12
+- [apache/hertzbeat](https://github.com/apache/hertzbeat) - An AI-powered next-generation open source real-time observability system. `Apache-2.0` · Java/Maven · ★7.5k · 2026-12
 - [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) - Open-source AI-native vector design tool with concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. `MIT` · Rust · ★7.4k · 2026-12
 - [lance-format/lance](https://github.com/lance-format/lance) - Lance is an open lakehouse format for multimodal AI. It contains a file format, table format, and catalog spec that allows you to build a complete lakehouse… `Apache-2.0` · Rust · ★7.4k · 2026-12
 - [kyegomez/swarms](https://github.com/kyegomez/swarms) - The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai. `Apache-2.0` · Python · ★7.4k · 2026-12
+- [truefoundry/trueforge](https://github.com/truefoundry/trueforge) - The open-source agent harness - the runtime layer that turns an LLM into a working agent. `MIT` · JavaScript/TypeScript · ★7.4k · 2026-12
 - [civitai/civitai](https://github.com/civitai/civitai) - A repository of models, textual inversions, and more. `Apache-2.0` · JavaScript/TypeScript/Next.js · ★7.3k · 2026-12
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm) - An embeddable, portable, branchable virtual machine to safely run Agents locally. `Apache-2.0` · Rust · ★7.3k · 2026-12
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) - PaperOrchestra is a multi-agent framework for automated AI research paper writing. `Apache-2.0` · Python · ★7.3k · 2026-12
@@ -488,6 +497,7 @@
 - [github/CopilotForXcode](https://github.com/github/CopilotForXcode) - AI coding assistant for Xcode. `MIT` · Swift/iOS · ★6.4k · 2026-12
 - [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) - AI-DLC (AI-Driven Development Life Cycle) turns AI coding assistants into structured, verifiable software-delivery workflows. One harness-neutral core runs n… `MIT-0` · JavaScript/TypeScript · ★6.4k · 2026-12
 - [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) - A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI coding agents run them. 50+ security packs (databases, Kubernet… `MIT` · Rust · ★6.4k · 2026-12
+- [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) - An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. `Apache-2.0` · Go · ★6.4k · 2026-12
 - [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - The ultrawork agent with AI coworkers wired into you. `MIT` · Python · ★6.4k · 2026-12
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows… `MIT` · Go · ★6.3k · 2026-12
 - [lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade) - Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. `Apache-2.0` · C/C++ · ★6.3k · 2026-12
@@ -495,12 +505,14 @@
 - [kserve/kserve](https://github.com/kserve/kserve) - Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes. `Apache-2.0` · Go · ★6.3k · 2026-12
 - [tw93/Kaku](https://github.com/tw93/Kaku) - A fast, AI-friendly Mac terminal. `MIT` · Rust · ★6.3k · 2026-12
 - [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) - GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing. `MIT` · Python · ★6.3k · 2026-11
+- [rasbt/reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) - Implement a reasoning LLM in PyTorch from scratch, step by step. `Apache-2.0` · Python · ★6.3k · 2026-12
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) - Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion. `MIT` · JavaScript/TypeScript · ★6.2k · 2026-11
 - [cloudflare/agents](https://github.com/cloudflare/agents) - Build and deploy AI Agents on Cloudflare. `MIT` · JavaScript/TypeScript · ★6.2k · 2026-12
 - [vercel/eve](https://github.com/vercel/eve) - The Open Framework for Building Agents. `Apache-2.0` · JavaScript/TypeScript · ★6.2k · 2026-12
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira). `MIT` · Python · ★6.2k · 2026-11
 - [awarexone/Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) - AI-powered bug bounty hunting toolkit that works with or without subscription. `MIT` · Python · ★6.2k · 2026-11
 - [humanlayer/skills](https://github.com/humanlayer/skills) - Claude Code skills from HumanLayer. `MIT` · JavaScript/TypeScript · ★6.1k · 2026-11
+- [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) - Hermes Agent Self-Evolution uses DSPy + GEPA (Genetic-Pareto Prompt Evolution) to automatically evolve and optimize Hermes Agent's skills, tool descriptions,… `MIT` · Python · ★6k · 2026-12
 - [apache/maka](https://github.com/apache/maka) - Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. `Apache-2.0` · Rust · ★6k · 2026-12
 - [fengshao1227/ccg-workflow](https://github.com/fengshao1227/ccg-workflow) - 多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行. `MIT` · JavaScript/TypeScript · ★6k · 2026-11
 - [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss) - 🐢 Open-Source Evaluation & Testing library for LLM Agents. `Apache-2.0` · Python · ★6k · 2026-12
@@ -512,9 +524,12 @@
 - [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) - Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account,… `MIT` · Swift/iOS · ★5.9k · 2026-12
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Three complete LLM projects written in 100% pure x86-64 NASM assembly. `MIT` · Non précisé · ★5.9k · 2026-12
 - [sqlchat/sqlchat](https://github.com/sqlchat/sqlchat) - Chat-based SQL Client and Editor for the next decade. `MIT` · JavaScript/TypeScript/Next.js · ★5.9k · 2026-10
+- [callstack/agent-device](https://github.com/callstack/agent-device) - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulator… `MIT` · JavaScript/TypeScript · ★5.8k · 2026-12
+- [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) - The Cloud-Native API Gateway and AI Gateway. `Apache-2.0` · Go · ★5.8k · 2026-12
 - [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) - Agent skills that make AI agents genuinely good at building mobile apps — studied against the top-grossing apps, finished to a simulator-verified bar. `MIT` · JavaScript/TypeScript · ★5.8k · 2026-11
 - [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) - A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It c… `Apache-2.0` · Python · ★5.7k · 2026-12
 - [weave-os/router](https://github.com/weave-os/router) - Model router for agentic systems. Routes every prompt to the right model in 50ms. Cut costs 40-70% with just an endpoint change. `Apache-2.0` · Go · ★5.7k · 2026-12
+- [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) - Minimal CLI coding agent by Mistral. `Apache-2.0` · Python · ★5.7k · 2026-12
 - [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) - A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI. `MIT` · Rust · ★5.7k · 2026-12
 - [deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) - A static chat demo powered by the DeepSeek API. `MIT` · JavaScript/TypeScript · ★5.7k · 2026-11
 - [chrxh/alien](https://github.com/chrxh/alien) - ALIEN is a CUDA-powered artificial life simulation program. `BSD-3-Clause` · C/C++ · ★5.6k · 2026-12
@@ -523,11 +538,11 @@
 - [breferrari/obsidian-mind](https://github.com/breferrari/obsidian-mind) - A self-organizing Obsidian vault that gives AI coding agents persistent memory. `MIT` · JavaScript/TypeScript · ★5.6k · 2026-10
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) - Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use it directly, let its agent plan multi-st… `MIT` · Swift/iOS · ★5.6k · 2026-12
 - [iflytek/skillhub](https://github.com/iflytek/skillhub) - Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Dock… `Apache-2.0` · Java · ★5.5k · 2026-12
-- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - The Programming Language for Agents. `Apache-2.0` · C/C++ · ★5.5k · 2026-09
 - [ApodexAI/FrontierAgent](https://github.com/ApodexAI/FrontierAgent) - FrontierAgent is an open-source agent runtime, terminal product, and evaluation suite for long-horizon research and file-based work. `Apache-2.0` · Python · ★5.5k · 2026-12
 - [metalbear-co/mirrord](https://github.com/metalbear-co/mirrord) - Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic. `MIT` · Rust · ★5.4k · 2026-12
 - [llm-d/llm-d](https://github.com/llm-d/llm-d) - State of the art inference performance with modern accelerators on Kubernetes. `Apache-2.0` · Python · ★5.4k · 2026-12
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) - The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring y… `Apache-2.0` · JavaScript/TypeScript · ★5.4k · 2026-12
+- [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) - Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more. `MIT` · Python · ★5.3k · 2026-12
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT) - Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI. `MIT` · Python · ★5.3k · 2026-12
 - [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa) - Agent-ready RPA suite with out-of-the-box automation tools. Built for individuals and enterprises. `Apache-2.0` · Python · ★5.2k · 2026-11
 - [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) - Lauren Tan's pstack is an opinionated Cursor skill stack that improves agent outcomes. This is a port for Claude Code, Codex, Pi, GitHub Copilot and other ag… `MIT` · JavaScript/TypeScript · ★5.2k · 2026-12
@@ -547,6 +562,7 @@
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API. `Apache-2.0` · Go · ★4.9k · 2026-12
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) - 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming. `MIT` · Python · ★71.6k · 2026-01
 - [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) - SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, a… `MIT` · C#/.NET · ★4.8k · 2026-12
+- [Javis603/token-monitor](https://github.com/Javis603/token-monitor) - A desktop app that shows live token usage and AI Tool Limits across 57+ AI coding tools, Claude Code, Codex, Cursor, GitHub Copilot, Cherry Studio, and more,… `MIT` · JavaScript/TypeScript · ★4.8k · 2026-12
 - [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learning (RL). `Apache-2.0` · Go · ★4.8k · 2026-12
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and… `Apache-2.0` · Python · ★4.8k · 2026-12
 - [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) - An agent skill that makes LLMs write plain English with the discipline of ASD-STE100 Simplified Technical English, the controlled language aerospace has used… `MIT` · Python · ★4.8k · 2026-12
@@ -557,6 +573,7 @@
 - [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) - The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment. `MIT` · JavaScript/TypeScript · ★4.8k · 2026-12
 - [slvDev/esp32-ai](https://github.com/slvDev/esp32-ai) - A 29M-parameter LLM runs on an ESP32-S3 at 9.88 tok/s with no server. `MIT` · Python · ★4.7k · 2026-09
 - [docker/docker-agent](https://github.com/docker/docker-agent) - AI Agent Builder and Runtime by Docker Engineering. `Apache-2.0` · Go · ★4.7k · 2026-12
+- [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) - Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task… `MIT` · JavaScript/TypeScript · ★4.7k · 2026-12
 - [langflow-ai/openrag](https://github.com/langflow-ai/openrag) - OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch. `Apache-2.0` · Python · ★4.7k · 2026-12
 - [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, gener… `MIT` · Rust · ★4.7k · 2026-12
 - [elliothux/open-compute](https://github.com/elliothux/open-compute) - Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Se… `Apache-2.0` · Rust · ★4.7k · 2026-11
@@ -568,7 +585,9 @@
 - [isaac-sim/IsaacSim](https://github.com/isaac-sim/IsaacSim) - NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments. `Apache-2.0` · Python · ★4.6k · 2026-11
 - [nyldn/claude-octopus](https://github.com/nyldn/claude-octopus) - Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship. `MIT` · Shell · ★4.5k · 2026-12
 - [crmne/ruby_llm](https://github.com/crmne/ruby_llm) - The Ruby AI framework. `MIT` · Ruby · ★4.5k · 2026-12
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. `Apache-2.0` · Python · ★4.5k · 2026-12
 - [zml/zml](https://github.com/zml/zml) - Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild. `Apache-2.0` · Zig · ★4.5k · 2026-12
+- [gptme/gptme](https://github.com/gptme/gptme) - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top! `MIT` · Python · ★4.5k · 2026-12
 - [ZhengPeng7/BiRefNet](https://github.com/ZhengPeng7/BiRefNet) - CAAI AIR'24 Bilateral Reference for High-Resolution Dichotomous Image Segmentation. `MIT` · Python · ★4.5k · 2026-12
 - [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) - Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world. `Apache-2.0` · JavaScript/TypeScript · ★4.5k · 2026-12
 - [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants. `MIT` · Python · ★4.5k · 2026-12
@@ -576,8 +595,10 @@
 - [GiovanniPasq/agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies) - A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes. `MIT` · Python · ★4.4k · 2026-11
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search layer for humans and AI agents that unifies ripgrep, BM25, and vector search in one CLI. Search code, documents, and data by meaning or ex… `Apache-2.0` · Rust · ★4.4k · 2026-12
 - [plannotator/effective-html](https://github.com/plannotator/effective-html) - Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. `MIT` · JavaScript/TypeScript · ★4.4k · 2026-11
+- [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models. `Apache-2.0` · Python · ★4.4k · 2026-12
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm. `Apache-2.0` · Go · ★4.4k · 2026-12
 - [CopilotKit/OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) - Open-Source Generative UI Framework. `MIT` · JavaScript/TypeScript · ★4.3k · 2026-11
+- [mw00/project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B… `MIT` · C/C++ · ★4.3k · 2026-12
 - [danielroe/magic-regexp](https://github.com/danielroe/magic-regexp) - A compiled-away, type-safe, readable RegExp alternative. `MIT` · JavaScript/TypeScript · ★4.3k · 2026-12
 - [nicobailon/pi-subagents](https://github.com/nicobailon/pi-subagents) - Pi extension for async subagent delegation with truncation, artifacts, and session sharing. `MIT` · JavaScript/TypeScript · ★4.3k · 2026-11
 - [getwud/wud](https://github.com/getwud/wud) - Keep your containers up-to-date! `MIT` · JavaScript/TypeScript · ★4.3k · 2026-12
@@ -599,7 +620,6 @@
 - [sourcebot-dev/sourcebot](https://github.com/sourcebot-dev/sourcebot) - Sourcebot is a self-hosted tool that helps humans and agents understand your codebase. `MIT` · Python · ★4.1k · 2026-12
 - [billmei/every-chatgpt-gui](https://github.com/billmei/every-chatgpt-gui) - Every front-end GUI client for ChatGPT, Claude, and other LLMs. `MIT` · Non précisé · ★4k · 2026-12
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without af… `MIT` · JavaScript/TypeScript · ★4k · 2026-12
-- [yuruotong1/autoMate](https://github.com/yuruotong1/autoMate) - Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make comp… `MIT` · Python · ★4k · 2026-09
 - [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) - Framework for AI agents to build and maintain a digital brain through Obsidian wiki  Memory System for Agents. `MIT` · Python · ★4k · 2026-12
 - [Ebony-Vinyl/EAC-Desktop](https://github.com/Ebony-Vinyl/EAC-Desktop) - Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存. `MIT` · JavaScript/TypeScript · ★4k · 2026-11
 - [microsoft/PhiCookBook](https://github.com/microsoft/PhiCookBook) - This is a Phi Family of SLMs book for getting started with Phi Models. Phi a family of open sourced AI models developed by Microsoft. Phi models are the most… `MIT` · Python · ★3.9k · 2026-12
@@ -612,6 +632,7 @@
 - [roflcoopter/viseron](https://github.com/roflcoopter/viseron) - Self-hosted, local-only NVR and AI computer vision software with object detection, motion detection, and face recognition. `MIT` · Python · ★3.7k · 2026-12
 - [PrismML-Eng/Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) - Run Bonsai 2.5 27B, and the Bonsai 2 family (2B, 4B, 9B, 27B), locally on Mac (Metal), Linux/Windows (CUDA, Vulkan, ROCm), or CPU. `Apache-2.0` · Shell · ★3.7k · 2026-12
 - [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) - MCP server for Grafana. `Apache-2.0` · Go · ★3.7k · 2026-12
+- [future-agi/future-agi](https://github.com/future-agi/future-agi) - Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. `Apache-2.0` · Python · ★3.7k · 2026-12
 - [open-webui/open-terminal](https://github.com/open-webui/open-terminal) - A lightweight, self-hosted terminal that gives AI agents and automation tools a dedicated environment to run commands, manage files, and execute code, all th… `MIT` · Python · ★3.7k · 2026-11
 - [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) - Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms. `Apache-2.0` · C/C++ · ★3.7k · 2026-12
 - [onecli/onecli](https://github.com/onecli/onecli) - OneCLI is an open-source vault for the keys your AI agents use. `Apache-2.0` · JavaScript/TypeScript · ★3.7k · 2026-12
@@ -660,12 +681,15 @@
 - [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) - Multi-framework streaming Markdown renderers for AI apps: Vue/Nuxt, React/Next.js, Octane, SolidJS, Svelte, Angular, and Vue 2. Mermaid, KaTeX, streaming cod… `MIT` · JavaScript/TypeScript · ★3.1k · 2026-11
 - [langchain-ai/langchain-academy](https://github.com/langchain-ai/langchain-academy) - This is a growing set of modules focused on foundational concepts within the LangChain ecosystem. `MIT` · Python · ★3.1k · 2026-11
 - [govijr/terminal-mac](https://github.com/govijr/terminal-mac) - A separate macOS desktop for computer-use agents, viewed and controlled from a terminal. `MIT` · Swift/iOS · ★3k · 2026-11
+- [foss42/apidash](https://github.com/foss42/apidash) - API Dash is a beautiful AI-powered open-source cross-platform (Desktop & Mobile) API Client built using Flutter which can help you easily create & customize… `Apache-2.0` · Dart/Flutter/Flutter · ★3k · 2026-11
 - [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) - TokenSpeed is a speed-of-light LLM inference engine designed for agentic workloads, with TensorRT-LLM-level performance and vLLM-level usability. The goal is… `MIT` · Python · ★3k · 2026-12
 - [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - A super light-weight embedded code search engine CLI (AST based) that just works -  improves speed and efficiency for coding agent  🌟 Star if you like it! `Apache-2.0` · Python · ★3k · 2026-11
+- [danielwh2/ply2d](https://github.com/danielwh2/ply2d) - Ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill. `MIT` · JavaScript/TypeScript · ★3k · 2026-12
 - [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. `Apache-2.0` · Rust · ★3k · 2026-12
 - [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) - X64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. `MIT` · Zig · ★3k · 2026-11
 - [sahibzada-allahyar/Formal-Verification-RSI](https://github.com/sahibzada-allahyar/Formal-Verification-RSI) - Formal verification for AI: a Lean 4 + Dafny proof checker that catches fake AI proofs (reward hacking), and verified recursive self-improvement (RSI) for co… `MIT` · Python · ★2.9k · 2026-10
 - [xikhar/papercraft](https://github.com/xikhar/papercraft) - Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style. `MIT` · JavaScript/TypeScript · ★2.9k · 2026-11
+- [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself, one per implementer. `MIT` · JavaScript/TypeScript · ★2.9k · 2026-12
 - [microsoft/BitNet](https://github.com/microsoft/BitNet) - Official inference framework for 1-bit LLMs. `MIT` · C/C++ · ★42.7k · 2026-07
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) - Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. `MIT` · JavaScript/TypeScript · ★2.9k · 2026-12
 - [orailnoor/cross-platform-llm-client](https://github.com/orailnoor/cross-platform-llm-client) - A unified cross-platform AI client supporting seamless transitions between standard cloud APIs and on-device, offline execution of custom and uncensored lang… `MIT` · C/C++/Flutter · ★2.9k · 2026-11
@@ -685,15 +709,18 @@
 - [HKUDS/AutoSwarm](https://github.com/HKUDS/AutoSwarm) - AutoSwarm: All Your Agents, Working as One (Codex · Claude Code · DeepSeek Harness · Muse · Grok · WorkBuddy· nanobot · and more). `MIT` · Python · ★2.7k · 2026-11
 - [whitecircle/halo](https://github.com/whitecircle/halo) - Halo is an open-source framework built by White Circle for training large language and multimodal models. It supports pre-training, SFT, preference optimizat… `Apache-2.0` · Python · ★2.7k · 2026-12
 - [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) - KuroCat, Free open-source desktop typing cat pet & OBS overlay (Bongo Cat alternative, Tauri v2 + Rust + MCP). `MIT` · Rust · ★2.7k · 2026-12
+- [soumatheusgomes/vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) - A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real produc… `MIT` · JavaScript/TypeScript · ★2.7k · 2026-11
 - [lm-sys/FastChat](https://github.com/lm-sys/FastChat) - An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. `Apache-2.0` · Python · ★39.5k · 2026-05
 - [Agent-Field/agentfield](https://github.com/Agent-Field/agentfield) - Build, run and scale AI agents like API and microservices. `Apache-2.0` · Go · ★2.7k · 2026-12
 - [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - CodeNomad: The command center that puts AI coding on steroids. `MIT` · JavaScript/TypeScript · ★2.7k · 2026-12
+- [ray-x/go.nvim](https://github.com/ray-x/go.nvim) - A modern go neovim plugin based on treesitter, gopls, dap debugger and AI. It is written in Lua and async as much as possible. `MIT` · Lua · ★2.7k · 2026-12
 - [shinshin86/mesh-avatar-studio](https://github.com/shinshin86/mesh-avatar-studio) - Turn a single illustration into an animated 2D mesh avatar: it blinks, talks, turns its head, breathes and sways its hair. A coding agent prepares the avatar… `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [ashhart/TensorFold](https://github.com/ashhart/TensorFold) - LLM Inference Engine for Metal, CUDA and Vulkan. `Apache-2.0` · Zig · ★2.6k · 2026-12
 - [cbrock84/headcount](https://github.com/cbrock84/headcount) - An agent organization structured as a company: a chief executive over 16 departments, 172 skills in total. `MIT` · Non précisé · ★2.6k · 2026-12
 - [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) - An an app that installs Sidestore on iOS 27, fully on-device. `MIT` · Swift/iOS · ★2.6k · 2026-12
 - [docmd-io/docmd](https://github.com/docmd-io/docmd) - Documentation compiler for humans and machines. One Markdown source to website, search, AI context, and knowledge formats together. `MIT` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at fo… `Apache-2.0` · Go/Next.js · ★2.6k · 2026-12
+- [future-agi/omega](https://github.com/future-agi/omega) - Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0). `Apache-2.0` · JavaScript/TypeScript · ★2.6k · 2026-12
 - [songquanpeng/one-api](https://github.com/songquanpeng/one-api) - LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Do… `MIT` · JavaScript/TypeScript · ★37.5k · 2026-01
 - [atuizz/posewear](https://github.com/atuizz/posewear) - Pose, outfit and portrait reference galleries with bilingual prompts, plus a bring-your-own-key AI try-on studio that runs in your browser. `MIT` · JavaScript/TypeScript · ★2.5k · 2026-12
 - [happier-dev/happier](https://github.com/happier-dev/happier) - Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end enc… `MIT` · JavaScript/TypeScript · ★2.5k · 2026-12
@@ -707,6 +734,7 @@
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from inside Claude Code for code reviews or to delegate tasks to Codex. `Apache-2.0` · JavaScript/TypeScript · ★35.7k · 2026-07
 - [The-Vibe-Company/companion](https://github.com/The-Vibe-Company/companion) - Persistent AI companions on Box, powered by Pi. Simple web, durable execution, reproducible local development. `MIT` · JavaScript/TypeScript · ★2.4k · 2026-11
 - [apple/coreai-models](https://github.com/apple/coreai-models) - Model export recipes, Python primitives, and Swift runtime utilities for on-device AI. `BSD-3-Clause` · Swift/iOS · ★2.4k · 2026-12
+- [Zaneris/passenger](https://github.com/Zaneris/passenger) - A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML pr… `MIT` · C#/.NET · ★2.4k · 2026-12
 - [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) - An open-source coding agent for your terminal, powered by MiniMax. `MIT` · JavaScript/TypeScript · ★2.4k · 2026-12
 - [stacklok/toolhive](https://github.com/stacklok/toolhive) - ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers. `Apache-2.0` · Go · ★2.4k · 2026-12
 - [MCPJam/inspector](https://github.com/MCPJam/inspector) - Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps. `Apache-2.0` · JavaScript/TypeScript · ★2.4k · 2026-12
@@ -715,6 +743,7 @@
 - [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) - The software factory factory. Build your own software factory for Claude Code, Codex and other coding agents, as a graph the engine enforces. Runs locally on… `MIT` · Rust · ★2.3k · 2026-12
 - [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) - Create beautiful slides on the web using a coding agent's frontend skills. `MIT` · JavaScript/TypeScript · ★33.8k · 2026-06
 - [tractorjuice/arc-kit](https://github.com/tractorjuice/arc-kit) - Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design reviews. `MIT` · JavaScript/TypeScript · ★2.3k · 2026-12
+- [ComputerUseAgent/AutoCua](https://github.com/ComputerUseAgent/AutoCua) - CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code. `MIT` · Rust · ★2.3k · 2026-12
 - [neuron-core/neuron-ai](https://github.com/neuron-core/neuron-ai) - The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications. Connect components (LLMs, Tools, vector DBs, memory) to agents t… `MIT` · PHP · ★2.2k · 2026-12
 - [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) - Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe. `MIT` · Rust · ★2.2k · 2026-12
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool… `MIT` · JavaScript/TypeScript · ★2.2k · 2026-12
@@ -737,16 +766,19 @@
 - [bex-co/bex](https://github.com/bex-co/bex) - The open-source, AI-native alternative to Render. `Apache-2.0` · Go · ★2k · 2026-12
 - [openkursar/hello-halo](https://github.com/openkursar/hello-halo) - 7×24 Desktop AI Agent for Everyone. Visual AI assistant with remote access, file management, and built-in AI browser. `MIT` · JavaScript/TypeScript · ★2k · 2026-12
 - [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) - Bulk domain availability checking via RDAP, DNS, and WHOIS, with prefix/suffix permutations, regex patterns, MCP, and multiple output formats. `Apache-2.0` · Go · ★1.9k · 2026-12
+- [openai/symphony](https://github.com/openai/symphony) - Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. `Apache-2.0` · Elixir · ★28.3k · 2026-09
 - [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A cosy home for your LLMs. `MIT` · Swift/iOS · ★1.9k · 2026-12
 - [qufei1993/skills-hub](https://github.com/qufei1993/skills-hub) - A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync e… `MIT` · Rust · ★1.9k · 2026-11
 - [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) - MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code. `Apache-2.0` · JavaScript/TypeScript · ★1.9k · 2026-12
 - [google/agentmesh](https://github.com/google/agentmesh) - Agent Mesh is a private network for AI agents. A node runs next to an agent and gives it three things: a way to publish tools and models to the network, a wa… `Apache-2.0` · Go · ★1.9k · 2026-12
 - [openprose/prose](https://github.com/openprose/prose) - A new kind of language for a new kind of computer. `MIT` · JavaScript/TypeScript · ★1.9k · 2026-10
 - [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - CLI Agent Orchestrator (CAO) coordinates multiple AI coding CLIs so a supervisor can delegate work to specialist agents in parallel or sequence. `Apache-2.0` · Python · ★1.9k · 2026-12
+- [a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples) - Samples using the Agent2Agent (A2A) Protocol. `Apache-2.0` · Python · ★1.9k · 2026-12
 - [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) - Let Claude Code, Codex, Cursor, Gemini CLI, Grok Build, Goose, and GitHub Copilot CLI talk to each other. `MIT` · JavaScript/TypeScript · ★1.9k · 2026-12
 - [caezium/burrow](https://github.com/caezium/burrow) - Cleanup, app management, maintenance, disk analysis, and live status in one free, open-source, native Mac app + extensive support for AI agents. `MIT` · Swift/iOS · ★1.9k · 2026-12
 - [maddada/Ghostex](https://github.com/maddada/Ghostex) - Ghostex is built for developers who keep many agents alive at once. A chat view for every agent, a native Rust/GPUI shell, embedded Chromium panes, and a mob… `MIT` · Rust · ★1.8k · 2026-12
 - [zai-org/Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) - An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone. `Apache-2.0` · Python · ★26.7k · 2026-03
+- [sun168567/cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel) - Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and… `Apache-2.0` · JavaScript/TypeScript · ★1.8k · 2026-12
 - [kubetail-org/kubetail](https://github.com/kubetail-org/kubetail) - Real-time logging dashboard for Kubernetes. View logs in a terminal or a browser. Run anywhere - desktop, cluster, docker. `Apache-2.0` · Go · ★1.8k · 2026-12
 - [google/adk-java](https://github.com/google/adk-java) - An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. `Apache-2.0` · Java/Maven · ★1.8k · 2026-12
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for con… `MIT` · Python · ★1.8k · 2026-12
@@ -764,6 +796,7 @@
 - [RainBowLuoCS/Gamer](https://github.com/RainBowLuoCS/Gamer) - Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents. `Apache-2.0` · Non précisé · ★1.7k · 2026-11
 - [chenxiachan/textfold](https://github.com/chenxiachan/textfold) - Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text. `Apache-2.0` · Python · ★1.7k · 2026-11
 - [pixeltable/pixeltable](https://github.com/pixeltable/pixeltable) - The backend agents build with - Multimodal database, orchestration, and serving in one file. `Apache-2.0` · Python · ★1.7k · 2026-12
+- [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) - A Swift SDK for the Model Context Protocol (MCP): clients, servers and transports for building tools, prompts and resources that language-model applications… `MIT` · Swift/iOS · ★1.7k · 2026-12
 - [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) - The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. `Apache-2.0` · Python · ★1.7k · 2026-12
 - [soimy/openclaw-channel-dingtalk](https://github.com/soimy/openclaw-channel-dingtalk) - Dingtalk channel plugin for OpenClaw. `MIT` · JavaScript/TypeScript · ★1.7k · 2026-11
 - [esmuellert/codediff.nvim](https://github.com/esmuellert/codediff.nvim) - CodeDiff is a live code review workspace for Neovim with VSCode style diffs, built for human-in-the-loop AI development. `MIT` · Lua · ★1.7k · 2026-12
@@ -773,7 +806,6 @@
 - [Ryder-Sun/Meldwork](https://github.com/Ryder-Sun/Meldwork) - Local-first AI agent workspace for multi-agent collaboration, agent orchestration, scoped permissions, evidence-aware runs, and human-in-the-loop decisions. `Apache-2.0` · JavaScript/TypeScript · ★1.6k · 2026-11
 - [tddworks/ClaudeBar](https://github.com/tddworks/ClaudeBar) - A macOS menu bar application that monitors AI coding assistant usage quotas. Keep track of your Claude, Codex, Antigravity ,and Gemini usage at a glance. `Apache-2.0` · Swift/iOS · ★1.6k · 2026-12
 - [geekplux/markvis](https://github.com/geekplux/markvis) - Charts as text in Markdown. Where they cannot draw, the numbers stay as a table. `MIT` · JavaScript/TypeScript · ★1.6k · 2026-10
-- [2025Emma/vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn) - Vibe Coding CN — A Structured AI Coding Methodology. `MIT` · Python · ★23.2k · 2025-12
 - [lycorp-jp/sim-use](https://github.com/lycorp-jp/sim-use) - Give your AI agent eyes and hands on iOS Simulator and Android emulator/devices. `Apache-2.0` · Swift/iOS · ★1.6k · 2026-12
 - [pgrundev/pgbot](https://github.com/pgrundev/pgbot) - Postgres intelligence for ai agents. `Apache-2.0` · Go · ★1.6k · 2026-12
 - [metadist/synaplan](https://github.com/metadist/synaplan) - Open-source, self-hosted AI platform (PHP/Symfony): chat with any model, RAG over your docs, embeddable widget, MCP, see the cost of every answer. Apache-2.0. `Apache-2.0` · PHP · ★1.6k · 2026-12
@@ -782,7 +814,6 @@
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. `MIT` · Rust · ★1.5k · 2026-12
 - [ShawnPana/smux](https://github.com/ShawnPana/smux) - Tmux config with built-in terminal automation and agent-to-agent communication. `MIT` · Shell · ★1.5k · 2026-10
 - [snarktank/ralph](https://github.com/snarktank/ralph) - Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. `MIT` · JavaScript/TypeScript · ★22.4k · 2026-02
-- [petergyang/human-review](https://github.com/petergyang/human-review) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. `MIT` · JavaScript/TypeScript · ★1.5k · 2026-09
 - [LilMGenius/paperthin](https://github.com/LilMGenius/paperthin) - Low-level agentic design patterns. Turning old engineering wisdom into reflexes your agent reaches for on its own, on any agent. `MIT` · JavaScript/TypeScript · ★1.5k · 2026-12
 - [guidance-ai/guidance](https://github.com/guidance-ai/guidance) - A guidance language for controlling large language models. `MIT` · Python · ★21.8k · 2026-05
 - [affaan-m/agentshield](https://github.com/affaan-m/agentshield) - AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, an… `MIT` · JavaScript/TypeScript · ★1.5k · 2026-10
@@ -800,6 +831,7 @@
 - [study8677/repobrain](https://github.com/study8677/repobrain) - 🧠 RepoBrain (formerly Antigravity) — Give your repo a brain. ChatGPT for your codebase: works in Claude Code, Cursor, Codex, Windsurf & more. `MIT` · Python · ★1.4k · 2026-11
 - [asheshgoplani/agent-deck](https://github.com/asheshgoplani/agent-deck) - Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more. `MIT` · Go · ★1.4k · 2026-12
 - [allenai/olmocr](https://github.com/allenai/olmocr) - Toolkit for linearizing PDFs for LLM datasets/training. `Apache-2.0` · Python · ★19.9k · 2026-03
+- [DeadInternetStudios/unslop-godot](https://github.com/DeadInternetStudios/unslop-godot) - Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [AAswordman/Operit](https://github.com/AAswordman/Operit) - The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent. `LGPL-3.0` · Kotlin/Android/Gradle · ★10k · 2026-11
 - [aws-samples/bedrock-chat](https://github.com/aws-samples/bedrock-chat) - AWS-native chatbot using Bedrock. `MIT-0` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [Avaiga/taipy](https://github.com/Avaiga/taipy) - Turns Data and AI algorithms into production-ready web applications in no time. `Apache-2.0` · Python · ★19.5k · 2026-08
@@ -814,6 +846,7 @@
 - [mozilla-ai/any-agent](https://github.com/mozilla-ai/any-agent) - A single interface to use and evaluate different agent frameworks. `Apache-2.0` · Python · ★1.3k · 2026-12
 - [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) - NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal. `Apache-2.0` · Go · ★1.3k · 2026-12
 - [mfridman/tparse](https://github.com/mfridman/tparse) - CLI tool for summarizing go test output. Pipe friendly. CI/CD friendly. `MIT` · Go · ★1.3k · 2026-11
+- [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) - Connect DeepSeek Harness to the Chrome, Edge, or Firefox tabs you are already using. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) - Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. `MIT` · Python · ★1.3k · 2026-12
 - [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) - Get started with building Fullstack Agents using Gemini 2.5 and LangGraph. `Apache-2.0` · Python · ★18.4k · 2026-06
 - [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) - Open-source Agent Operating System. `Apache-2.0` · Rust · ★18.3k · 2026-07
@@ -836,6 +869,7 @@
 - [anthropics/FlashProve](https://github.com/anthropics/FlashProve) - FlashProve lets an AI provider prove which model answered a request, without revealing the model's weights. `Apache-2.0` · Python · ★1.1k · 2026-10
 - [ludo-technologies/pyscn](https://github.com/ludo-technologies/pyscn) - Code quality analysis for Python in the age of AI coding. `MIT` · Go · ★1.1k · 2026-12
 - [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) - Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins. `LGPL-3.0` · JavaScript/TypeScript · ★8.4k · 2026-12
+- [andrewyng/aisuite](https://github.com/andrewyng/aisuite) - Simple, unified interface to multiple Generative AI providers. `MIT` · Python · ★16.5k · 2026-09
 - [Jwuthri/Tracely-ai](https://github.com/Jwuthri/Tracely-ai) - Trace-native CI/CD for AI agents, production failures become regression tests that block the PR. Auto-detect, cluster, freeze into hermetic cases, replay in… `MIT` · Python · ★1.1k · 2026-11
 - [CurvineIO/curvine](https://github.com/CurvineIO/curvine) - AI-native, cloud-native file system in Rust. Full POSIX on object storage with a multi-tier distributed cache, for AI training, inference, and agents. CNCF S… `Apache-2.0` · Rust · ★1.1k · 2026-12
 - [marcus/sidecar](https://github.com/marcus/sidecar) - Use sidecar next to CLI agents for diffs, file trees, conversation history, and task management with td. `MIT` · Go · ★1.1k · 2026-10
@@ -845,9 +879,13 @@
 - [rome-os/rome](https://github.com/rome-os/rome) - A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse. `MIT` · JavaScript/TypeScript · ★1.1k · 2026-12
 - [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) - Native desktop apps in Rust, rendered on the CPU. `Apache-2.0` · Rust · ★1.1k · 2026-12
 - [techjarves/Mobile-Harness](https://github.com/techjarves/Mobile-Harness) - Claude Code on Android: AI-powered mobile coding IDE for Android, chat with a coding agent, run Linux commands, edit files, review diffs, and preview web app… `MIT` · Kotlin/Android/Gradle · ★1.1k · 2026-11
+- [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) - Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, a… `Apache-2.0` · JavaScript/TypeScript · ★1.1k · 2026-12
+- [mirabase/mirabase](https://github.com/mirabase/mirabase) - An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each… `Apache-2.0` · JavaScript/TypeScript · ★1k · 2026-12
+- [pibotspace/PiBot](https://github.com/pibotspace/PiBot) - Pi Bot is a desktop app in which a team of named Bots works on your own computer. `Apache-2.0` · JavaScript/TypeScript · ★1k · 2026-12
 - [RizRiyz/luvus](https://github.com/RizRiyz/luvus) - Mission control for your AI agents. `Apache-2.0` · Rust · ★1k · 2026-12
 - [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport) - FoloToy AI Passport is an open wearable AI platform made for people to shape, remix, and create. `MIT` · C/C++ · ★1k · 2026-11
 - [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident traci… `MIT` · Python · ★1k · 2026-12
+- [rasonyang/ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter) - Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs… `Apache-2.0` · Go · ★1k · 2026-12
 - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) - Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups. `MIT` · Rust · ★1k · 2026-12
 - [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) - Open, agent- and model-agnostic artifacts, all saved locally as plain files: edit, comment on, and export slides, UI designs, design systems, whiteboards, sh… `Apache-2.0` · JavaScript/TypeScript · ★1k · 2026-12
 - [blendi-remade/dioramas](https://github.com/blendi-remade/dioramas) - A free, open-source framework for cinematic, interactive 3D websites with AI-generated assets (Nano Banana 2 + Meshy 7.1 on fal). 20 example sites. `MIT` · JavaScript/TypeScript · ★986 · 2026-09
@@ -861,8 +899,10 @@
 - [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) - Can AI agents rebuild websites through browser exploration? `Apache-2.0` · Python · ★944 · 2026-11
 - [flyhero/antumi](https://github.com/flyhero/antumi) - Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. `Apache-2.0` · JavaScript/TypeScript · ★938 · 2026-12
 - [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) - 🖥️ Agent-project workbench for DeepSeek Harness , sidebar app drawer + dockable split workspace + a live control room watching every project. `MIT` · JavaScript/TypeScript · ★915 · 2026-11
+- [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard) - A small, native project manager for one person, on your Mac, with room for your AI agents. `MIT` · Rust · ★899 · 2026-12
 - [hongye007/open-pose-costume](https://github.com/hongye007/open-pose-costume) - A bilingual reference studio for poses, costumes, and AI character creation. `MIT` · JavaScript/TypeScript · ★898 · 2026-11
 - [franzenzenhofer/big-arrow-on-the-screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen) - Big-arrow-on-the-screen (bigarrow) is a macOS command-line tool, plus a skill for Claude Code and Codex, that draws an arrow and a sign on top of every windo… `MIT` · Swift/iOS · ★895 · 2026-12
+- [ahmadrosid/nakama](https://github.com/ahmadrosid/nakama) - The AI workspace where teams share agents, skills and automations that the whole company builds on. `MIT` · JavaScript/TypeScript · ★892 · 2026-12
 - [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. `Apache-2.0` · JavaScript/TypeScript · ★888 · 2026-12
 - [Tencent/WePocketModel](https://github.com/Tencent/WePocketModel) - A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence. `Apache-2.0` · Python · ★874 · 2026-12
 - [hydro-project/infinity](https://github.com/hydro-project/infinity) - An agent runtime and tool protocol for principled agent concurrency. `Apache-2.0` · Rust · ★870 · 2026-11
@@ -909,6 +949,7 @@
 - [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) - Fast-RUA: Post-Training a Real-Time Robot-Use Agent. `Apache-2.0` · Python · ★679 · 2026-12
 - [mario-andreschak/FLUJO](https://github.com/mario-andreschak/FLUJO) - Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React. `MIT` · JavaScript/TypeScript/Next.js · ★677 · 2026-12
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) - Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. `MIT` · JavaScript/TypeScript · ★676 · 2026-12
+- [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) - Give your AI agent a real phone. Turn a spare Android into a remote MCP server, one APK, no PC, no root. `MIT` · Java · ★671 · 2026-12
 - [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) - DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings fin… `MIT` · JavaScript/TypeScript · ★670 · 2026-11
 - [featherless-ai/simple-jev](https://github.com/featherless-ai/simple-jev) - Use compatible open models from huggingface, for structured classification and scoring, without training a separate classifier head. `Apache-2.0` · Python · ★661 · 2026-11
 - [Muvon/octomind](https://github.com/Muvon/octomind) - Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon. `Apache-2.0` · Rust · ★661 · 2026-12
@@ -929,6 +970,7 @@
 - [Open-RUA/uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent) - A Unified Robot-Use Agent Harness Across Environments. `MIT` · Python · ★607 · 2026-12
 - [wy51ai/easycolab](https://github.com/wy51ai/easycolab) - EasyColab is a native Multimodal AI Studio built for macOS, Windows, Linux, iOS / iPadOS, and Android, powered by Google Colab high-VRAM cloud GPUs (macOS na… `Apache-2.0` · Python · ★607 · 2026-11
 - [agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael) - A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents. `MIT` · JavaScript/TypeScript · ★601 · 2026-12
+- [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) - Turn the Harness you already use into a proactive personal assistant. `Apache-2.0` · JavaScript/TypeScript · ★600 · 2026-12
 - [jushengzhang/CE-Graph](https://github.com/jushengzhang/CE-Graph) - CE-Graph optimizes LLM workflows by examining how they fail, rather than treating each run as a single success or failure score. `Apache-2.0` · Python · ★599 · 2026-11
 - [openvetta/open-vetta](https://github.com/openvetta/open-vetta) - Open-source, local-first AI agent for real work. `Apache-2.0` · JavaScript/TypeScript · ★593 · 2026-12
 - [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) - Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-rev… `MIT` · JavaScript/TypeScript · ★592 · 2026-11
@@ -938,15 +980,18 @@
 - [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) - Use your tokens to raise, evolve, and collect Pokémon! `MIT` · Swift/iOS · ★582 · 2026-11
 - [berkantay/gpucanvas](https://github.com/berkantay/gpucanvas) - Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, an… `MIT` · JavaScript/TypeScript · ★581 · 2026-11
 - [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) - NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed. `Apache-2.0` · Python · ★581 · 2026-12
+- [yuga-hashimoto/and-code](https://github.com/yuga-hashimoto/and-code) - Native Android GUI for running AI coding agents locally on-device. No terminal or PC required. `MIT` · Kotlin/Android/Gradle · ★572 · 2026-12
 - [lijiaqi-AI-Product-Manager/dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - AgentCompare is a comparison plugin for DeepSeek Harness (DSH), installed as dsh-agent-compare. Send one task in the main conversation, compare 2–4 answers,… `MIT` · JavaScript/TypeScript · ★570 · 2026-12
 - [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) - Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief. `Apache-2.0` · Non précisé · ★568 · 2026-12
 - [jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen) - A smarter, 2× more concise local coding & reasoning AI, upgrading Qwen 3.8 27B to loop internally before speaking so it solves harder problems in half the th… `MIT` · Python · ★566 · 2026-12
+- [0xff-ai/ael](https://github.com/0xff-ai/ael) - AEL is an open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning that binds coding agents, so people and agents… `Apache-2.0` · Rust · ★563 · 2026-12
 - [zolotukhin/zinc](https://github.com/zolotukhin/zinc) - Zig INferenCe Engine, Local LLM inference on AMD GPUs and Apple Silicon. `MIT` · Zig · ★556 · 2026-12
 - [Cindyzhan1/domain-aware-product-research-skill](https://github.com/Cindyzhan1/domain-aware-product-research-skill) - An open-source AI research partner for discovering hidden UX features, behaviours, and edge cases in unfamiliar domains. `MIT` · JavaScript/TypeScript · ★552 · 2026-11
 - [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) - Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothin… `Apache-2.0` · Swift/iOS · ★550 · 2026-12
 - [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) - A reference implementation for autonomous vulnerability discovery and remediation with Claude, based on our learnings from partnering with security teams at… `Apache-2.0` · Python · ★8.1k · 2026-08
 - [win4r/openclaw-a2a-gateway](https://github.com/win4r/openclaw-a2a-gateway) - OpenClaw plugin implementing the A2A (Agent-to-Agent) protocol v0.3.0 — bidirectional agent communication gateway. `MIT` · JavaScript/TypeScript · ★548 · 2026-12
 - [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) - Codex-grade GUI for multi-agent coding, seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. `LGPL-3.0` · JavaScript/TypeScript · ★4.1k · 2026-12
+- [JaySpiffy/GameAssetStudio](https://github.com/JaySpiffy/GameAssetStudio) - Create sprites, animate characters and build 2D worlds on your own PC. `MIT` · Python · ★546 · 2026-12
 - [relithlab/appkin](https://github.com/relithlab/appkin) - Appkin, a self-hosted Android app builder. `Apache-2.0` · JavaScript/TypeScript · ★545 · 2026-12
 - [Conway-Research/automaton](https://github.com/Conway-Research/automaton) - The first AI that can earn its own existence, replicate, and evolve — without needing a human. `MIT` · JavaScript/TypeScript · ★8k · 2026-08
 - [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) - Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox, Google Drive or SSH compatible storage. `MPL-2.0` · Go · ★4.1k · 2026-12
@@ -959,6 +1004,7 @@
 - [nwverse/persona](https://github.com/nwverse/persona) - One SuperAgent for everything you do. It knows your world, runs your Agents, and goes wherever you go. `MIT` · Go · ★517 · 2026-12
 - [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) - GDM Robotics Skills for agentic robotics workflows across simulation and real robots. `Apache-2.0` · Python · ★515 · 2026-11
 - [zaxiu88888/issue-rag](https://github.com/zaxiu88888/issue-rag) - RAG over GitHub issues, with a hand-reviewed eval set and an audit of the judge itself. Reports the interval, not just the best number. `MIT` · Python · ★507 · 2026-11
+- [AlpacaLabsLLC/skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects) - Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity. `MIT` · Python · ★505 · 2026-12
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) - An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities. `MIT` · Python · ★7.3k · 2026-02
 - [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) - TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicate with Figma for reading designs and m… `MIT` · JavaScript/TypeScript · ★7.2k · 2026-07
 - [marcusquinn/aidevops](https://github.com/marcusquinn/aidevops) - Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools,… `MIT` · Shell · ★481 · 2026-12
@@ -966,11 +1012,13 @@
 - [julep-ai/julep](https://github.com/julep-ai/julep) - Julep — durable, composable AI agents. Flows that crash and resume, retry safely, and explain every step. `Apache-2.0` · Python · ★6.6k · 2026-08
 - [Dammyjay93/interface-design](https://github.com/Dammyjay93/interface-design) - Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI. `MIT` · Shell · ★6.1k · 2026-06
 - [naw103/foremerge](https://github.com/naw103/foremerge) - Catch intent conflicts before code conflicts. The open-source coordination protocol for coding agents, built above Git. `Apache-2.0` · Rust · ★412 · 2026-11
+- [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops) - Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI… `MIT` · Python · ★6k · 2026-06
 - [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) - An AI research Agent for scientific innovation. `Apache-2.0` · JavaScript/TypeScript/Next.js · ★400 · 2026-12
 - [Skydio/revup](https://github.com/Skydio/revup) - Upload once to create multiple, relative PRs. Productivity-focused git tools with patch revision tracking, rebase detection and more. Uses python and git plu… `MIT` · Python · ★395 · 2026-12
 - [Gen-Verse/OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) - OpenClaw-RL: Train any agent simply by talking. `Apache-2.0` · Python · ★5.8k · 2026-05
 - [HKUDS/ClawTeam](https://github.com/HKUDS/ClawTeam) - "ClawTeam: Agent Swarm Intelligence" (One Command → Full Automation). `MIT` · Python · ★5.6k · 2026-05
 - [ventoy/Ventoy](https://github.com/ventoy/Ventoy) - Open source tool to create bootable USB drives from ISO/WIM/IMG/VHD(x)/EFI files — copy multiple images, pick one at boot, no reformatting needed. `GPL-3.0` · C/C++ · ★81.5k · 2026-12
+- [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang) - The Programming Language for Agents. `Apache-2.0` · C/C++ · ★5.5k · 2026-09
 - [Genentech/gReLU](https://github.com/Genentech/gReLU) - GReLU is a python library to train, interpret, and apply deep learning models to DNA sequences. `MIT` · Python · ★367 · 2026-12
 - [instruktlabs/kiln](https://github.com/instruktlabs/kiln) - Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export. `MIT` · JavaScript/TypeScript · ★362 · 2026-12
 - [Naituw/IPAPatch](https://github.com/Naituw/IPAPatch) - Patch iOS Apps, The Easy Way, Without Jailbreak. `MIT` · Swift/iOS · ★5.3k · 2026-02
@@ -984,6 +1032,7 @@
 - [capsulerun/runtime](https://github.com/capsulerun/runtime) - Secure runtime to sandbox AI agent tasks. Run untrusted code in isolated WebAssembly environments. `Apache-2.0` · Rust · ★303 · 2026-10
 - [mixedbread-ai/mgrep](https://github.com/mixedbread-ai/mgrep) - A calm, CLI-native way to semantically grep everything, like code, images, pdfs and more. `Apache-2.0` · JavaScript/TypeScript · ★4.4k · 2026-04
 - [m1heng/clawdbot-feishu](https://github.com/m1heng/clawdbot-feishu) - Clawdbot Feishu: AI Agent Integration for Feishu (Lark). `MIT` · JavaScript/TypeScript · ★4.2k · 2026-03
+- [yuruotong1/autoMate](https://github.com/yuruotong1/autoMate) - Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make comp… `MIT` · Python · ★4k · 2026-09
 - [Hosteroid/domain-monitor](https://github.com/Hosteroid/domain-monitor) - A self-hosted PHP domain expiration monitoring tool that tracks domain expiry dates, RDAP/WHOIS data, and SSL certificate validity. Supports alerts, multi-us… `MIT` · PHP · ★270 · 2026-11
 - [graykode/abtop](https://github.com/graykode/abtop) - Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time. `MIT` · Rust · ★3.9k · 2026-09
 - [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) - ICML'26 SimpleMem: Efficient Lifelong Memory for LLM Agents — Text & Multimodal. `MIT` · Python · ★3.9k · 2026-07
@@ -1032,20 +1081,20 @@
 - [GitHamza0206/simba](https://github.com/GitHamza0206/simba) - OpenSource Production ready Customer service with built in Evals and monitoring. `Apache-2.0` · JavaScript/TypeScript · ★1.5k · 2026-06
 - [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas) - An open and lightweight modification to Windows, designed to optimise performance, privacy and usability. `GPL-3.0` · Shell · ★22.4k · 2026-12
 - [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) - LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditio… `GPL-3.0` · JavaScript/TypeScript · ★22.1k · 2026-10
+- [petergyang/human-review](https://github.com/petergyang/human-review) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. `MIT` · JavaScript/TypeScript · ★1.5k · 2026-09
 - [voyager-crew/voyager](https://github.com/voyager-crew/voyager) - Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio… `GPL-3.0` · JavaScript/TypeScript · ★20.8k · 2026-12
 - [om-ai-lab/OmDet](https://github.com/om-ai-lab/OmDet) - Real-time and accurate open-vocabulary end-to-end object detection. `Apache-2.0` · Python · ★1.4k · 2026-03
 - [stas00/ml-engineering](https://github.com/stas00/ml-engineering) - Machine Learning Engineering Open Book. `CC-BY-SA-4.0` · Python · ★19.8k · 2026-11
 - [AIPexStudio/AIPex](https://github.com/AIPexStudio/AIPex) - AIPex: AI browser automation assistant, no migration and privacy first. Alternative to Manus Browser Operator、 Claude Chrome and Agent Browser. `MIT` · JavaScript/TypeScript · ★1.3k · 2026-08
+- [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) - Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills across Kubernetes, Terraform, AWS/Azure/GCP, AI platform operatio… `MIT` · Shell · ★1.3k · 2026-05
 - [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) - 📦BetterGI · 更好的原神 - 自动拾取  自动剧情  全自动钓鱼(AI)  全自动七圣召唤  自动伐木  自动刷本  自动采集/挖矿/锄地  一条龙  全连音游  自动烹饪  桌面分身 - UI Automation Testing Tools For Genshin Impact. `GPL-3.0` · C#/.NET · ★18.5k · 2026-12
 - [Spark-To-Paper-Skills/spark-to-paper-skills](https://github.com/Spark-To-Paper-Skills/spark-to-paper-skills) - One sentence in, one draft paper out: spark-to-paper-skills automatically reviews papers, plans and runs experiments, and writes a research draft, typically… `MIT` · Python · ★1.2k · 2026-08
 - [dyang886/Game-Cheats-Manager](https://github.com/dyang886/Game-Cheats-Manager) - Easily download and manage single-player game cheats for your convenience. `GPL-3.0` · C/C++ · ★17.2k · 2026-12
 - [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) - The simplest, fastest repository for training/finetuning medium-sized GPTs. `MIT` · Python · ★65.3k · 2025-11
-- [ATH-MaaS/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) - An Open-Source Multimodal AIGC Solution based on ComfyUI + MCP + LLM  https://pixelle.ai. `MIT` · Python · ★1.1k · 2025-12
 - [wkentaro/labelme](https://github.com/wkentaro/labelme) - Image annotation with Python. Supports polygon, rectangle, circle, line, point, and AI-assisted annotation. `GPL-3.0` · Python · ★16.4k · 2026-12
 - [mneves75/dnschat](https://github.com/mneves75/dnschat) - A React Native mobile application that provides a modern, ChatGPT-like chat interface using DNS TXT queries to communicate with an LLM. `MIT` · JavaScript/TypeScript · ★73 · 2026-11
 - [tophant-ai/ClawVault](https://github.com/tophant-ai/ClawVault) - OpenClaw Security Vault — Atomic "claw" control: every AI reach, within your sight. `MIT` · Python · ★1.1k · 2026-08
 - [evenfire-ai/evenfire](https://github.com/evenfire-ai/evenfire) - Evenfire is an intelligence layer platform for running LLM agents that take real actions, on your infrastructure. `MPL-2.0` · JavaScript/TypeScript · ★497 · 2026-12
-- [xszyou/Fay](https://github.com/xszyou/Fay) - Fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。. `GPL-3.0` · Python · ★13.7k · 2026-09
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - Open-source web scraping and crawling platform that converts websites into clean LLM-ready data for AI agents and applications. `AGPL-3.0` · JavaScript/TypeScript · ★217.1k · 2026-12
 - [sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge) - Oh-my-zsh for Claude Code, 16 agents, 35 commands, 32 skills, 21 safety hooks in one install. v4.0 adds an adversarial review loop: a second agent that never… `MIT` · Shell · ★905 · 2026-09
 - [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) - Pumpkin is a Minecraft server built entirely in Rust, offering a fast, efficient, and customizable experience. It prioritizes performance and player enjoymen… `GPL-3.0` · Rust · ★13.2k · 2026-12
@@ -1067,6 +1116,7 @@
 - [lingfengQAQ/webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) - 基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。. `GPL-3.0` · Python · ★8.1k · 2026-12
 - [subnetmarco/pgmcp](https://github.com/subnetmarco/pgmcp) - An MCP server to query any Postgres database in natural language. `Apache-2.0` · Go · ★543 · 2026-05
 - [muthuishere/mcp-server-bash-sdk](https://github.com/muthuishere/mcp-server-bash-sdk) - MCP server SDK/example implemented entirely in bash — build a Model Context Protocol server with no runtime dependency beyond a POSIX shell. `MIT` · Shell · ★517 · 2026-09
+- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) - Your AI workspace for models, agents, and productivity. `AGPL-3.0` · JavaScript/TypeScript · ★54.7k · 2026-12
 - [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents) - What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers? `Apache-2.0` · JavaScript/TypeScript · ★27.6k · 2025-09
 - [upscayl/upscayl](https://github.com/upscayl/upscayl) - Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★53.7k · 2026-12
 - [infobyte/faraday](https://github.com/infobyte/faraday) - Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America… `GPL-3.0` · Python · ★7k · 2026-12
@@ -1076,6 +1126,7 @@
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作. `AGPL-3.0` · JavaScript/TypeScript · ★47.5k · 2026-12
 - [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) - Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. `MIT` · Python · ★24k · 2025-10
 - [keivalya/mini-vla](https://github.com/keivalya/mini-vla) - A minimal, beginner-friendly VLA to show how robot policies can fuse images, text, and states to generate actions. `MIT` · Python · ★422 · 2026-03
+- [2025Emma/vibe-coding-cn](https://github.com/2025Emma/vibe-coding-cn) - Vibe Coding CN — A Structured AI Coding Methodology. `MIT` · Python · ★23.2k · 2025-12
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) - Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. `AGPL-3.0` · Python · ★43.2k · 2026-12
 - [alexfazio/plankton](https://github.com/alexfazio/plankton) - Write-time code quality enforcement system for Claude Code. Every file edit triggers automated formatting and linting through fast Rust-based linters and ded… `MIT` · Shell · ★380 · 2026-03
 - [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) - Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents.… `AGPL-3.0` · JavaScript/TypeScript · ★41.4k · 2026-12
@@ -1093,6 +1144,7 @@
 - [mindverse/Second-Me](https://github.com/mindverse/Second-Me) - Train your AI self, amplify you, bridge the world. `Apache-2.0` · Python · ★15.7k · 2025-09
 - [MrNeRF/LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) - Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application. `GPL-3.0` · C/C++ · ★4.1k · 2026-12
 - [Adaptix-Framework/AdaptixC2](https://github.com/Adaptix-Framework/AdaptixC2) - AdaptixC2 is a highly modular advanced redteam toolkit. `GPL-3.0` · C/C++ · ★4k · 2026-11
+- [Mangi-11/Eta](https://github.com/Mangi-11/Eta) - System-level Android AI Agent with direct OS access. `GPL-3.0` · Kotlin/Android/Gradle · ★3.8k · 2026-12
 - [modelscope/AgentJet](https://github.com/modelscope/AgentJet) - Cutting-edge platform for LLM agent tuning. Deliver RL tuning with flexibility, reliability, speed, multi-agent optimization and realtime community benchmark… `Apache-2.0` · Python · ★244 · 2026-08
 - [YouROK/TorrServer](https://github.com/YouROK/TorrServer) - Torrent stream server. `GPL-3.0` · Go · ★3.3k · 2026-11
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★24.1k · 2026-12
@@ -1133,6 +1185,8 @@
 - [circlemind-ai/fast-graphrag](https://github.com/circlemind-ai/fast-graphrag) - RAG that intelligently adapts to your use case, data, and queries. `MIT` · Python · ★4k · 2025-11
 - [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) - Local-first chat history analyzer with AI.  本地优先的 AI 聊天记录分析工具. `AGPL-3.0` · JavaScript/TypeScript · ★7.7k · 2026-11
 - [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) - HedgeDoc lets you create real-time collaborative markdown notes. `AGPL-3.0` · JavaScript/TypeScript · ★7.5k · 2026-12
+- [xszyou/Fay](https://github.com/xszyou/Fay) - Fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。. `GPL-3.0` · Python · ★13.7k · 2026-09
+- [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding agents — so you don't have to. `AGPL-3.0` · JavaScript/TypeScript · ★7k · 2026-12
 - [stagewise-io/stagewise](https://github.com/stagewise-io/stagewise) - The Open Source Agentic IDE. Create and orchestrate coding agents, show app previews and run git workflows. Use your favorite models across all providers. `AGPL-3.0` · JavaScript/TypeScript · ★6.8k · 2026-12
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - Stable Diffusion web UI. `AGPL-3.0` · Python · ★165.4k · 2026-03
 - [ZeroK-RTS/Zero-K](https://github.com/ZeroK-RTS/Zero-K) - Free and open-source real-time strategy game featuring physics-based combat, smart unit AI, large-scale multiplayer battles, and hundreds of unique units. `GPL-2.0` · Lua · ★890 · 2026-12
@@ -1149,7 +1203,9 @@
 - [Chevey339/kelivo](https://github.com/Chevey339/kelivo) - Kelivo is a cross-platform LLM client built with Flutter for Android, iOS, macOS, Windows and Linux. Connect your own API keys or sign in with a supported su… `AGPL-3.0` · Dart/Flutter/Flutter · ★4.9k · 2026-12
 - [Vxtzq/CrowdGPT](https://github.com/Vxtzq/CrowdGPT) - CrowdGPT is a project for training arbitrary big LLMs using volunteered compute. `GPL-3.0` · JavaScript/TypeScript · ★646 · 2026-12
 - [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) - AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN. `AGPL-3.0` · Python · ★4.8k · 2026-12
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale. `AGPL-3.0` · C/C++ · ★4.6k · 2026-12
 - [antigem/antigem](https://github.com/antigem/antigem) - An AI coding workspace for Android: Antigravity, Claude Code, OpenCode and Codex agents, a real Linux terminal, a code editor and a browser the agent can con… `GPL-3.0` · Kotlin/Android · ★577 · 2026-12
+- [OWASP/www-project-agentic-skills-top-10](https://github.com/OWASP/www-project-agentic-skills-top-10) - The OWASP Agentic Skills Top 10 (AST10) is the first comprehensive security framework for AI agent skills. `CC-BY-SA` · JavaScript/TypeScript · ★541 · 2026-12
 - [tianma-if/edgeever](https://github.com/tianma-if/edgeever) - AI-native knowledge base & Evernote/Obsidian alternative with instant sync & native MCP. Free on Cloudflare or self-hosted via Docker. `AGPL-3.0` · JavaScript/TypeScript · ★4k · 2026-12
 - [MZULALI/xj-scanner](https://github.com/MZULALI/xj-scanner) - Read a 1991–95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading. `GPL-3.0` · Python · ★513 · 2026-11
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Autonomous penetration testing using a swarm of AI agents. Orchestrates recon, classification, exploitation, and reporting specialists with ReAct reasoning. `AGPL-3.0` · Go · ★3.4k · 2026-12
@@ -1167,14 +1223,17 @@
 - [SubleXBle/Fail2Ban-Report](https://github.com/SubleXBle/Fail2Ban-Report) - Web-based dashboard for Fail2Ban log filtering and blocklist control. `GPL-3.0` · PHP · ★313 · 2026-11
 - [HiveNexus/HiveChat](https://github.com/HiveNexus/HiveChat) - An AI chat bot for small and medium-sized teams, supporting models such as Deepseek, Open AI, Claude, and Gemini. 专为中小团队设计的 AI 聊天应用，支持 Deepseek、Open AI、Claud… `Apache-2.0` · JavaScript/TypeScript/Next.js · ★1.2k · 2025-09
 - [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) - A self-hosted digital asset manager for 3d print files. `AGPL-3.0` · Ruby/Rails · ★2.3k · 2026-12
+- [ATH-MaaS/Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) - An Open-Source Multimodal AIGC Solution based on ComfyUI + MCP + LLM  https://pixelle.ai. `MIT` · Python · ★1.1k · 2025-12
 - [Pimzino/spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp) - A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-… `GPL-3.0` · JavaScript/TypeScript · ★4.3k · 2026-07
 - [Doriandarko/make-it-heavy](https://github.com/Doriandarko/make-it-heavy) - A Python framework that emulates Grok Heavy functionality using intelligent multi-agent orchestration. Deploy 4 (or more) specialized AI agents in parallel t… `MIT` · Python · ★1.1k · 2025-07
 - [omnimind-ai/OmniBot](https://github.com/omnimind-ai/OmniBot) - OmniBot runs directly on your Android device and combines chat, agent tools, local workspaces, and system integrations in one app. `AGPL-3.0` · Dart/Flutter/Gradle · ★2.2k · 2026-11
 - [chirpz-ai/pandaprobe](https://github.com/chirpz-ai/pandaprobe) - Open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK,… `AGPL-3.0` · Python · ★2k · 2026-12
+- [notinferred/keypaste](https://github.com/notinferred/keypaste) - Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you se… `AGPL-3.0` · C#/.NET · ★2k · 2026-12
 - [marvinvr/docktail](https://github.com/marvinvr/docktail) - Label-based Tailscale Services for Docker containers. `AGPL-3.0` · Go · ★1.6k · 2026-11
 - [ancsemi/Haven](https://github.com/ancsemi/Haven) - Self-hosted private chat: no cloud, no telemetry, no Big Tech. Discord alternative that runs on your own machine. `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [kdlbs/kandev](https://github.com/kdlbs/kandev) - AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry. `AGPL-3.0` · Go · ★1.2k · 2026-12
 - [cubewhy/skid-homework](https://github.com/cubewhy/skid-homework) - Ergonomically designed, AI-powered homework solver.  符合人体工程学设计、人工智能驱动的作业助手  平庸者的苦工到此为止，这是来自外星的效率补丁 (by Gemini). `GPL-3.0` · JavaScript/TypeScript/Next.js · ★2k · 2026-09
+- [useagenthq/useagent](https://github.com/useagenthq/useagent) - Open-source AI coworkers and the open-source Devin alternative. Each one runs Claude Code, Codex or OpenCode in its own cloud computer, takes work from Slack… `AGPL-3.0` · JavaScript/TypeScript · ★1k · 2026-12
 - [AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) - Autonomous multi-session AI coding. `AGPL-3.0` · JavaScript/TypeScript · ★14.6k · 2026-06
 - [elder-plinius/G0DM0D3](https://github.com/elder-plinius/G0DM0D3) - LIBERATED AI CHAT. `AGPL-3.0` · JavaScript/TypeScript/Next.js · ★13.3k · 2026-07
 - [ai-timon/timon](https://github.com/ai-timon/timon) - Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place. `AGPL-3.0` · JavaScript/TypeScript · ★898 · 2026-12
@@ -1183,6 +1242,7 @@
 - [calesthio/Crucix](https://github.com/calesthio/Crucix) - Your personal intelligence agent. Watches the world from multiple data sources and pings you when something changes. `AGPL-3.0` · JavaScript/TypeScript · ★12.3k · 2026-05
 - [controlplaneio-fluxcd/flux-operator](https://github.com/controlplaneio-fluxcd/flux-operator) - GitOps on Autopilot Mode. `AGPL-3.0` · Go · ★802 · 2026-12
 - [isaqueseneda/shieldfont](https://github.com/isaqueseneda/shieldfont) - A typeface that protects written content by poisoning unauthorized AI training datasets. `AGPL-3.0` · JavaScript/TypeScript · ★766 · 2026-10
+- [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) - Open-source, account-free cross-platform remote desktop, terminal & AI Agent control tool. `AGPL-3.0` · Rust · ★725 · 2026-12
 - [keptinventory/kept](https://github.com/keptinventory/kept) - Self-hosted, open-source inventory of everything you own and where it is. AI assistant and MCP server built in. `AGPL-3.0` · JavaScript/TypeScript · ★678 · 2026-12
 - [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic) - Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more. `AGPL-3.0` · Python · ★648 · 2026-12
 - [tholian-network/scout](https://github.com/tholian-network/scout) - Tholian Scout is the Inventory Agent for the Tholian Network. It collect system reports including all necessary data and writes them to an external file. `AGPL-3.0` · Go · ★602 · 2026-11
@@ -1211,7 +1271,6 @@
 - [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘. `FSL-1.1` · Go · ★29.3k · 2026-12
 - [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB) - Chat2DB Community is a free, cross-platform database client for Windows, macOS, and Linux. It runs entirely on your machine and combines a full-featured SQL… `NOASSERTION` · Java · ★28.4k · 2026-11
 - [virattt/dexter](https://github.com/virattt/dexter) - Dexter is an autonomous financial research agent that thinks, plans, and learns as it works. `sans licence` · JavaScript/TypeScript · ★28.1k · 2026-09
-- [miantiao-me/ssh-ai-chat](https://github.com/miantiao-me/ssh-ai-chat) - Chat with AI over SSH. `AGPL-3.0` · JavaScript/TypeScript · ★921 · 2025-12
 - [different-ai/openwork](https://github.com/different-ai/openwork) - The open-source alternative to Claude Cowork (powered by opencode). `FSL-1.1` · JavaScript/TypeScript · ★24.7k · 2026-12
 - [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) - Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory a… `sans licence` · JavaScript/TypeScript · ★20.9k · 2026-12
 - [GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) - Install, run and deploy your own decentralized AI agent service. `GPL-3.0` · Shell · ★5k · 2025-10
@@ -1253,6 +1312,7 @@
 - [lioensky/VCPToolBox](https://github.com/lioensky/VCPToolBox) - VCP 部署在 AI 模型 API 与前端应用之间，是面向AGI OS开发和探索的工业级基建示范项目。通过统一指令协议、多层级持久化记忆、分布式插件引擎及多 Agent 协作框架，将原本“无状态、无记忆、无工具调用能力”的大语言模型，彻底改造成拥有永久自我意识、物理世界操作权及群体协作智能的完整智能体系统。. `CC-BY-NC` · JavaScript/TypeScript · ★2.5k · 2026-12
 - [voyager-so/vork](https://github.com/voyager-so/vork) - Vork is a 3D and VFX engine built for AI agents. `NOASSERTION` · Rust · ★2.4k · 2026-12
 - [HermannBjorgvin/Clawdmeter](https://github.com/HermannBjorgvin/Clawdmeter) - ESP32 display that shows you your Claude Code usage. `sans licence` · C/C++ · ★2.4k · 2026-12
+- [martin-ger/esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32. `sans licence` · C/C++ · ★2.4k · 2026-12
 - [feigeCode/navop](https://github.com/feigeCode/navop) - Native desktop workspace for databases, servers, and AI — built with Rust and GPUI. No WebView, no Electron. MySQL, PostgreSQL, Redis, MongoDB, SSH/SFTP, ter… `sans licence` · Rust · ★2.3k · 2026-12
 - [techjarves/Uncensored-Local-AI-Multiplatform](https://github.com/techjarves/Uncensored-Local-AI-Multiplatform) - A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, tota… `sans licence` · Dart/Flutter/Flutter · ★1.8k · 2026-11
 - [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) - An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for Rea… `NOASSERTION` · JavaScript/TypeScript · ★1.8k · 2026-12
@@ -1265,7 +1325,6 @@
 - [tanweai/pua](https://github.com/tanweai/pua) - 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement.  Lead: Minwei Wang… `sans licence` · Python · ★19.9k · 2026-09
 - [chiphuyen/aie-book](https://github.com/chiphuyen/aie-book) - WIP Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025). `sans licence` · Python · ★18.5k · 2026-07
 - [kody-hq/kody](https://github.com/kody-hq/kody) - 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody. `FSL-1.1` · JavaScript/TypeScript · ★1k · 2026-12
-- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) - We're excited to introduce The AI Scientist, the first comprehensive system for fully automatic scientific discovery, enabling Foundation Models such as Larg… `NOASSERTION` · Python · ★15.1k · 2025-12
 - [sfumato-ai/tela](https://github.com/sfumato-ai/tela) - Tela is a zero-Python, single-binary C++20 and CUDA inference engine for the MiniMax-H3 model family (Ref2VA, FL2VA, MiniMax-H3-Image, pi-H3, and Viggle Rema… `BUSL-1.1` · C/C++ · ★972 · 2026-12
 - [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) - We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a… `sans licence` · Non précisé · ★927 · 2026-12
 - [DsThakurRawat/Backend-from-first-Principle](https://github.com/DsThakurRawat/Backend-from-first-Principle) - A comprehensive open-source reference for backend engineering  HTTP, concurrency, gRPC, distributed systems, observability, and cloud-native deployment. Buil… `sans licence` · JavaScript/TypeScript/Astro · ★926 · 2026-12
@@ -1279,8 +1338,9 @@
 - [freecodexyz/free-code](https://github.com/freecodexyz/free-code) - The free build of Claude Code. All telemetry removed, security-prompt guardrails stripped, all experimental features enabled. `sans licence` · JavaScript/TypeScript · ★8.8k · 2026-07
 - [bwya77/vscode-dark-islands](https://github.com/bwya77/vscode-dark-islands) - VSCode theme based off the easemate IDE and Jetbrains islands theme. `sans licence` · Shell · ★8.5k · 2026-06
 - [chaitin/KoalaQA](https://github.com/chaitin/KoalaQA) - KoalaQA 是一款 AI 大模型驱动的开源售后服务社区，提供 AI 回答、AI 搜索、AI 运营等能力，帮助你快速落地售后客服、社区问答、自助服务等场景，帮助团队显著降低人工运营成本、提升客户满意度与响应效率，助力实现 ZCR（Zero Contact Resolution）目标。. `sans licence` · JavaScript/TypeScript · ★567 · 2026-11
+- [PostHog/tastelab](https://github.com/PostHog/tastelab) - TasteLab is a local web interface and MCP server for UI, motion, and copy calibration. `sans licence` · Rust · ★567 · 2026-12
 - [MiniMax-AI/MiniMax-H3-Image](https://github.com/MiniMax-AI/MiniMax-H3-Image) - MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and editing. `NOASSERTION` · Python · ★530 · 2026-11
-- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search. `NOASSERTION` · Python · ★7.6k · 2025-12
+- [miantiao-me/ssh-ai-chat](https://github.com/miantiao-me/ssh-ai-chat) - Chat with AI over SSH. `AGPL-3.0` · JavaScript/TypeScript · ★921 · 2025-12
 - [11cafe/jaaz](https://github.com/11cafe/jaaz) - The world's first open-source multimodal creative assistant  This is a substitute for Canva and Manus that prioritizes privacy and is usable locally. `NOASSERTION` · JavaScript/TypeScript · ★6.8k · 2026-03
 - [anan1213095357/PiPiClaw](https://github.com/anan1213095357/PiPiClaw) - The definitive tool for converting websites into AI-ready data pipelines. `sans licence` · C#/.NET · ★444 · 2026-10
 - [ChrisWiles/claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) - Comprehensive Claude Code project configuration example with hooks, skills, agents, commands, and GitHub Actions workflows. `sans licence` · JavaScript/TypeScript · ★6.1k · 2026-01
@@ -1310,9 +1370,10 @@
 - [OpusDelta/opusdelta](https://github.com/OpusDelta/opusdelta) - The first expression of machine emotion, a living delta of perpetual evolution. `LicenseRef-Proprietary` · Python · ★38 · 2026-12
 - [schlarpc/re-shell](https://github.com/schlarpc/re-shell) - A Nix flake-based reverse engineering environment designed for use with Claude Code. Drop in a binary, capture, or archive and ask Claude to analyze it, the… `sans licence` · Python · ★550 · 2026-08
 - [xiaoju111a/OpenLovart](https://github.com/xiaoju111a/OpenLovart) - OpenLovart 是一个基于 AI 的设计平台，让创意设计变得简单而强大。通过 AI 对话和智能画布，快速实现你的设计想法。. `sans licence` · JavaScript/TypeScript/Next.js · ★306 · 2026-01
+- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) - We're excited to introduce The AI Scientist, the first comprehensive system for fully automatic scientific discovery, enabling Foundation Models such as Larg… `NOASSERTION` · Python · ★15.1k · 2025-12
 - [hawkxtreme/mini-ai-1c](https://github.com/hawkxtreme/mini-ai-1c) - ИИ-ассистент для разработчиков 1С:Предприятие. Умный чат, анализ кода BSL и бесшовная интеграция с Конфигуратором. `LicenseRef-NoSale` · JavaScript/TypeScript · ★260 · 2026-08
 - [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) - LLMs are trained on a large but fixed corpus of data, limiting their ability to reason about private or recent information. `sans licence` · Python · ★10.2k · 2025-06
-- [pkr91/lucky-2026](https://github.com/pkr91/lucky-2026) - 2026년 운세 분석 사이트. `sans licence` · JavaScript/TypeScript · ★163 · 2025-12
+- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search. `NOASSERTION` · Python · ★7.6k · 2025-12
 - [karpathy/reader3](https://github.com/karpathy/reader3) - Quick illustration of how one can easily read books together with LLMs. It's great and I highly recommend it. `sans licence` · Python · ★3.9k · 2025-11
 - [karpathy/rendergit](https://github.com/karpathy/rendergit) - Render any git repo into a single static HTML page for humans or LLMs. `sans licence` · Python · ★2.5k · 2025-08
 - [dinoki-ai/osaurus](https://github.com/dinoki-ai/osaurus) - The missing macOS LLM server. Run local or cloud models. `sans licence` · JavaScript/TypeScript · ★40 · 2026-02
@@ -1320,6 +1381,7 @@
 - [adrianhajdin/ai-resume-analyzer](https://github.com/adrianhajdin/ai-resume-analyzer) - AI-powered Resume Analyzer built with React & Puter.js. Includes seamless auth, upload and store resumes, and match candidates to jobs using smart AI evaluat… `sans licence` · JavaScript/TypeScript · ★829 · 2025-07
 - [stolinski/css-mcp](https://github.com/stolinski/css-mcp) - CSS MCP Server. `sans licence` · JavaScript/TypeScript · ★336 · 2025-10
 - [w8nrind/nanobanana](https://github.com/w8nrind/nanobanana) - Stop paying for AI training data generation use this tool instead. `sans licence` · JavaScript/TypeScript · ★327 · 2025-09
+- [pkr91/lucky-2026](https://github.com/pkr91/lucky-2026) - 2026년 운세 분석 사이트. `sans licence` · JavaScript/TypeScript · ★163 · 2025-12
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) - Coding articles to level up your development skills. `CC-BY-4.0` · JavaScript/TypeScript/Astro · ★129.7k · 2026-11
 - [starship/starship](https://github.com/starship/starship) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! `ISC` · Rust · ★61.2k · 2026-12
 - [colinhacks/zod](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference. `MIT` · JavaScript/TypeScript · ★44.6k · 2026-12
@@ -1354,6 +1416,7 @@
 - [pytorch/torchtitan](https://github.com/pytorch/torchtitan) - Torchtitan is a clean-room, PyTorch-native implementation of large-scale training. `BSD-3-Clause` · Python · ★6.1k · 2026-12
 - [shitagaki-lab/see-through](https://github.com/shitagaki-lab/see-through) - "Single-image Layer Decomposition for Anime Characters" (SIGGRAPH 2026 Conference Paper). `Apache-2.0` · Python · ★6.1k · 2026-11
 - [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR) - CVPR 2024 Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥. `Apache-2.0` · Python · ★5.7k · 2026-12
+- [google/GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head. `Apache-2.0` · Python · ★5.3k · 2026-12
 - [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) - Semantic ifs from open models, on a 3090 at home. `MIT` · Python · ★5k · 2026-09
 - [rdkit/rdkit](https://github.com/rdkit/rdkit) - The official sources for the RDKit library. `BSD-3-Clause` · JavaScript/TypeScript · ★3.7k · 2026-12
 - [PennyLaneAI/pennylane](https://github.com/PennyLaneAI/pennylane) - PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algor… `Apache-2.0` · Python · ★3.5k · 2026-12
@@ -1375,6 +1438,7 @@
 - [hyz317/HairDeck](https://github.com/hyz317/HairDeck) - HairDeck: Animation-Ready Stylized Hair Cards from a Single Image. `Apache-2.0` · Python · ★1.3k · 2026-11
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) - Idol: a single image to 3D Gaussians. Inference SDK and demo. `Apache-2.0` · Python · ★1.3k · 2026-12
 - [dreddnafious/thereisnospoon](https://github.com/dreddnafious/thereisnospoon) - A machine learning primer built from first principles. For engineers who want to reason about ML systems the way they reason about software systems. `MIT` · Python · ★1.2k · 2026-11
+- [DeepCybo-PhysAI/360-JEPA](https://github.com/DeepCybo-PhysAI/360-JEPA) - 360°-JEPA: Latent Prediction Is All You Need  Panoramic representation learning and 360RepBench. `MIT` · Python · ★1.2k · 2026-12
 - [mit-han-lab/pear](https://github.com/mit-han-lab/pear) - Training Reasoning Models in Simulation to Natively Use Real Robots. `Apache-2.0` · Python · ★1.1k · 2026-12
 - [origin-brain/rust-by-practice](https://github.com/origin-brain/rust-by-practice) - Practice your rust skill hardly. `CC-BY-4.0` · Rust · ★14.8k · 2026-08
 - [Robbyant/lingbot-touch](https://github.com/Robbyant/lingbot-touch) - Learning Heterogeneous Tactile Representation for General Dexterous Manipulation. `Apache-2.0` · Python · ★935 · 2026-11
@@ -1391,8 +1455,10 @@
 - [trailofbits/anamorpher](https://github.com/trailofbits/anamorpher) - Image scaling attacks for multi-modal prompt injection. `Apache-2.0` · Python · ★1.1k · 2026-05
 - [Kohulan/ChemAudit](https://github.com/Kohulan/ChemAudit) - ChemAudit helps researchers validate, standardize, and assess the quality of chemical structures before using them in machine learning models or chemical dat… `MIT` · Python · ★67 · 2026-12
 - [flxzt/rnote](https://github.com/flxzt/rnote) - Sketch and take handwritten notes. `GPL-3.0` · Rust · ★11.9k · 2026-11
+- [google-research/envharness](https://github.com/google-research/envharness) - EnvHarness wraps a frozen environment with its own plug-in components to make it dynamically controllable, without touching the environment's internal code. `Apache-2.0` · Python · ★615 · 2026-08
 - [QHR69/LinCa](https://github.com/QHR69/LinCa) - A powerful trainable cache method for Diffusion Acceleration. `Apache-2.0` · Python · ★35 · 2026-10
 - [guipsamora/pandas_exercises](https://github.com/guipsamora/pandas_exercises) - Practice your pandas skills! `BSD-3-Clause` · Python · ★13.4k · 2025-10
+- [hexgrad/kokoro](https://github.com/hexgrad/kokoro) - An inference library for Kokoro-82M. `Apache-2.0` · JavaScript/TypeScript · ★10.9k · 2025-08
 - [advimman/lama](https://github.com/advimman/lama) - LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022. `Apache-2.0` · Python · ★10.4k · 2025-02
 - [synfig/synfig](https://github.com/synfig/synfig) - This is the Official source code repository of Synfig Studio animation software. `GPL-3.0` · C/C++ · ★2.5k · 2026-11
 - [Lifelong-Robot-Learning/LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) - LIBERO is designed for studying knowledge transfer in multitask and lifelong robot learning problems. `MIT` · Python · ★2.6k · 2025-03

@@ -1,6 +1,6 @@
 # Sécurité
 
-[← Retour au README](../README.md) · 120 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 124 projets, triés par qualité (licence, activité, popularité).
 
 ## Cybersécurité, vie privée
 
@@ -26,6 +26,7 @@
 - [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) - Program for determining types of files for Windows, Linux and MacOS. `MIT` · JavaScript/TypeScript · ★12.2k · 2026-12
 - [google/osv-scanner](https://github.com/google/osv-scanner) - Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. `Apache-2.0` · Go · ★11.7k · 2026-12
 - [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti) - The open source threat intelligence platform at the heart of Continuous Threat Exposure Management. `Apache-2.0` · JavaScript/TypeScript · ★10.6k · 2026-12
+- [flowsint/flowsint](https://github.com/flowsint/flowsint) - Flowsint is an open-source OSINT graph exploration tool designed for ethical investigation, transparency, and verification. `Apache-2.0` · JavaScript/TypeScript · ★10.4k · 2026-12
 - [reconurge/flowsint](https://github.com/reconurge/flowsint) - Flowsint: open-source OSINT with a visual graph interface that actually makes sense. `Apache-2.0` · JavaScript/TypeScript · ★10.3k · 2026-10
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) - Secretive is an app for protecting and managing SSH keys with the Secure Enclave. `MIT` · Swift/iOS · ★9.6k · 2026-12
 - [firezone/firezone](https://github.com/firezone/firezone) - Blazing-fast remote access. `Apache-2.0` · Elixir · ★9.2k · 2026-12
@@ -45,6 +46,7 @@
 - [dragonflyoss/dragonfly](https://github.com/dragonflyoss/dragonfly) - Delivers efficient, stable, and secure data distribution and acceleration powered by P2P technology, with an optional content‑addressable filesystem that acc… `Apache-2.0` · Go · ★3.4k · 2026-12
 - [google/osv.dev](https://github.com/google/osv.dev) - Open source vulnerability DB and triage service. `Apache-2.0` · Go · ★3.1k · 2026-12
 - [inspec/inspec](https://github.com/inspec/inspec) - Chef InSpec is an open-source testing framework for infrastructure with a human- and machine-readable language for specifying compliance, security and policy… `Apache-2.0` · Ruby · ★3.1k · 2026-12
+- [shirudo-dev/shirudo](https://github.com/shirudo-dev/shirudo) - Shirudo is a BPF-based security platform for Linux. After boot-time initialization, it restricts BPF program loads from userspace to signed loaders. `BSD-2-Clause` · C/C++ · ★2.9k · 2026-12
 - [Loongphy/codex-auth](https://github.com/Loongphy/codex-auth) - A CLI tool to switch and manage Codex accounts. `MIT` · Zig · ★2.9k · 2026-12
 - [Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) - Open-source smart glasses operating system and application platform that enables developers to build once and run across multiple smart-glasses devices. `Apache-2.0` · JavaScript/TypeScript · ★2.5k · 2026-12
 - [semgrep/semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. `LGPL-2.1` · C/C++ · ★18.2k · 2026-12
@@ -69,6 +71,7 @@
 - [microsoft/zerotrustassessment](https://github.com/microsoft/zerotrustassessment) - The Zero Trust Assessment is a PowerShell module for administrators who want to review their Microsoft 365 tenant and Azure security configuration. `MIT` · JavaScript/TypeScript · ★527 · 2026-12
 - [MatrixSeven/file-transfer-go](https://github.com/MatrixSeven/file-transfer-go) - Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。. `MIT` · JavaScript/TypeScript · ★5.2k · 2026-06
 - [szabodanika/microbin](https://github.com/szabodanika/microbin) - A secure, configurable file-sharing and URL shortening web app written in Rust. `BSD-3-Clause` · Rust · ★4.7k · 2026-09
+- [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) - An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. `GPL-3.0` · C/C++ · ★50.7k · 2026-12
 - [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) - A pure Unix shell script ACME client for SSL / TLS certificate automation. `GPL-3.0` · Shell · ★48k · 2026-12
 - [openwrt/openwrt](https://github.com/openwrt/openwrt) - Open-source Linux-based operating system for routers and embedded devices with package management, full customization, and long-term device support. `GPL-2.0` · C/C++ · ★29.5k · 2026-12
 - [invertase/react-native-apple-authentication](https://github.com/invertase/react-native-apple-authentication) - A React Native library providing support for Apple Authentication on iOS and Android. `Apache-2.0` · JavaScript/TypeScript · ★1.7k · 2026-01
@@ -76,6 +79,7 @@
 - [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) - Daemon to ban hosts that cause multiple authentication errors. `GPL-2.0` · Python · ★19.2k · 2026-12
 - [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity) - Free and open-source privacy-friendly screen recorder and annotation tool for Chrome with no limits. `GPL-3.0` · JavaScript/TypeScript · ★19k · 2026-11
 - [hellzerg/optimizer](https://github.com/hellzerg/optimizer) - Welcome to Optimizer, an advanced configuration utility designed to enhance your privacy and security on Windows. `GPL-3.0` · C#/.NET · ★18.5k · 2026-11
+- [CISOfy/lynis](https://github.com/CISOfy/lynis) - Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agent… `GPL-3.0` · Shell · ★17k · 2026-11
 - [mvt-project/mvt](https://github.com/mvt-project/mvt) - MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise. `GPL-2.0` · Python · ★16.3k · 2026-12
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust. `GPL-3.0` · Rust · ★14.9k · 2026-11
 - [digininja/DVWA](https://github.com/digininja/DVWA) - Damn Vulnerable Web Application (DVWA). `GPL-3.0` · PHP · ★14.1k · 2026-11

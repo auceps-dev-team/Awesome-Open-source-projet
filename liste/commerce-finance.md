@@ -1,6 +1,6 @@
 # Commerce & finance
 
-[← Retour au README](../README.md) · 191 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 197 projets, triés par qualité (licence, activité, popularité).
 
 ## Facturation, comptabilité, ERP
 
@@ -15,6 +15,7 @@
 - [piratuks/invoice-builder](https://github.com/piratuks/invoice-builder) - Invoice and quotation builder desktop app with PDF export, designed for small businesses and freelancers. Create, manage, and export invoices and quotes easi… `MIT` · JavaScript/TypeScript · ★1.7k · 2026-12
 - [kittendevv/Invio](https://github.com/kittendevv/Invio) - Self-hosted invoicing without the bloat. `Unlicense` · JavaScript/TypeScript · ★1.2k · 2026-11
 - [apache/ofbiz-framework](https://github.com/apache/ofbiz-framework) - Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing a… `Apache-2.0` · Java/Gradle · ★1.2k · 2026-12
+- [w8123/EnterpriseAgentFramework](https://github.com/w8123/EnterpriseAgentFramework) - ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。Self-hosted enterprise AI agent platform… `MIT` · Java/Maven · ★1.1k · 2026-12
 - [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) - Simple and elegant invoicing solution. `MIT` · PHP/Symfony · ★999 · 2026-12
 - [karanb192/itr-wala](https://github.com/karanb192/itr-wala) - File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill. `MIT` · Python · ★894 · 2026-12
 - [bex-co/beancount-io](https://github.com/bex-co/beancount-io) - 💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo. `MIT` · JavaScript/TypeScript · ★808 · 2026-12
@@ -32,6 +33,7 @@
 - [hledgerorg/hledger](https://github.com/hledgerorg/hledger) - Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces. `GPL-3.0` · Non précisé · ★4.9k · 2026-12
 - [getlago/lago](https://github.com/getlago/lago) - Open-source, AI-native billing platform for usage-based, subscription, and hybrid pricing models, with metering, invoicing, and payment orchestration. `AGPL-3.0` · Go · ★11k · 2026-12
 - [arrobalytics/django-ledger](https://github.com/arrobalytics/django-ledger) - Django Ledger is a double entry accounting system and financial analysis engine built on the Django Web Framework. `GPL-3.0` · Python/Django · ★1.4k · 2026-12
+- [beenuar/AiSOC](https://github.com/beenuar/AiSOC) - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step.… `AGPL-3.0` · Python · ★9.3k · 2026-12
 - [idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) - Free Open Source ERP CRM Software Accounting Invoicing  Node.Js React. `AGPL-3.0` · JavaScript/TypeScript · ★9k · 2026-12
 - [ever-co/gauzy](https://github.com/ever-co/gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
 - [ever-co/ever-gauzy](https://github.com/ever-co/ever-gauzy) - Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co. `AGPL-3.0` · JavaScript/TypeScript/NestJS · ★8.9k · 2026-12
@@ -81,6 +83,7 @@
 - [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) - Free and open-source webshop solution for hostings. `MIT` · PHP/Laravel · ★2.9k · 2026-12
 - [DigitalShieldOfficial/USDT-Payment-Gateway](https://github.com/DigitalShieldOfficial/USDT-Payment-Gateway) - A lightweight USDT/USDC payment gateway with multi-chain support, integration guides, SDK documentation, and merchant demos.轻量级 USDT/USDC 支付网关，提供多链支持、接入指南、SD… `MIT` · Python · ★2.6k · 2026-11
 - [openmeterio/openmeter](https://github.com/openmeterio/openmeter) - Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing. `Apache-2.0` · Go · ★2.5k · 2026-12
+- [sparrowwallet/sparrow](https://github.com/sparrowwallet/sparrow) - Desktop Bitcoin Wallet focused on security and privacy. Free and open source. `Apache-2.0` · Java/Gradle · ★2.2k · 2026-12
 - [cake-tech/cake_wallet](https://github.com/cake-tech/cake_wallet) - Cake Wallet is an open-source, non-custodial, and private multi-currency crypto wallet for Android, iOS, macOS, and Linux. `MIT` · Dart/Flutter · ★2.1k · 2026-12
 - [slothflowlabs/duckle](https://github.com/slothflowlabs/duckle) - Open-source ETL/ELT you deploy on your own servers or cloud. Built on DuckDB: no-code/low-code visual pipelines or SQL, 446 components, dbt, CDC, data qualit… `Apache-2.0` · Rust · ★1.6k · 2026-12
 - [juspay/hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) - One library  Many payment processors  Scale to multiple processors with few lines of code. `Apache-2.0` · Rust · ★1.4k · 2026-12
@@ -145,6 +148,7 @@
 - [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) - A collection of full time roles in SWE, Quant, and PM for new grads. `sans licence` · Non précisé · ★18.4k · 2026-12
 - [edtechre/pybroker](https://github.com/edtechre/pybroker) - Algorithmic Trading in Python with Machine Learning. `Commons-Clause` · Python · ★3.7k · 2026-12
 - [jackson-cmd/zeus-options-terminal](https://github.com/jackson-cmd/zeus-options-terminal) - Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz ·… `PolyForm` · Python · ★518 · 2026-12
+- [romanmichaelpaolucci/Quant-Guild-Library](https://github.com/romanmichaelpaolucci/Quant-Guild-Library) - A library of Jupyter notebooks and corresponding YouTube lectures by Roman Paolucci. `sans licence` · Python · ★1.7k · 2026-08
 - [164149043/AlphaCouncil](https://github.com/164149043/AlphaCouncil) - 多智能体股票分析决策系统，需Gemini、DeepSeek、聚合数据这三个平台的API来获取数据后进行分析决策和参考意见。. `sans licence` · JavaScript/TypeScript · ★336 · 2026-02
 
 ## Finances personnelles, budget
@@ -188,8 +192,10 @@
 - [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) - Sample cloud-first application with 10 microservices showcasing Kubernetes, Istio, and gRPC. `Apache-2.0` · Go · ★21.2k · 2026-11
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) - Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend… `Apache-2.0` · Python · ★21.2k · 2026-12
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - The Apify Model Context Protocol (MCP) server at mcp.apify.com enables your AI agents to extract data from social media, search engines, maps, e-commerce sit… `MIT` · JavaScript/TypeScript · ★19.3k · 2026-12
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC. `MIT` · Non précisé · ★17.2k · 2026-12
 - [spree/spree](https://github.com/spree/spree) - Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Ow… `BSD-3-Clause` · Ruby · ★15.9k · 2026-12
 - [antiwork/gumroad](https://github.com/antiwork/gumroad) - See what sticks. `MIT` · Ruby/Rails · ★10.3k · 2026-12
+- [Sylius/Sylius](https://github.com/Sylius/Sylius) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform. `MIT` · PHP/Symfony · ★8.6k · 2026-12
 - [inventree/InvenTree](https://github.com/inventree/InvenTree) - InvenTree is an open-source Inventory Management System which provides powerful low-level stock control and part tracking. `MIT` · Python · ★8.1k · 2026-12
 - [GreaterWMS/GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) - This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start thi… `Apache-2.0` · Python/Django · ★4.5k · 2026-10
 - [davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) - A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw. `MIT` · Python · ★3.8k · 2026-12
@@ -203,7 +209,7 @@
 - [Part-DB/Part-DB-server](https://github.com/Part-DB/Part-DB-server) - Part-DB is an Open source inventory management system for your electronic components. `AGPL-3.0` · PHP/Symfony · ★1.9k · 2026-11
 - [smartstore/Smartstore](https://github.com/smartstore/Smartstore) - A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10. `AGPL-3.0` · C#/.NET · ★1.7k · 2026-12
 - [givanz/Vvveb](https://github.com/givanz/Vvveb) - Powerful and easy to use cms to build websites, blogs or ecommerce stores. `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-10
-- [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) - Open-source online marketplace connecting farmers and food hubs directly with individuals and local businesses, offering an alternative to concentrated agri-… `AGPL-3.0` · Ruby/Rails · ★1.3k · 2026-12
+- [openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) - The Open Food Network is an online marketplace for local food. It enables a network of independent online food stores that connects farmers and food hubs (in… `AGPL-3.0` · Ruby/Rails · ★1.3k · 2026-12
 - [chatgptuk/ldc-shop](https://github.com/chatgptuk/ldc-shop) - Linux DO Credit Virtual Goods Shop. `sans licence` · JavaScript/TypeScript/Next.js · ★499 · 2026-10
 - [fajarghifar/inventory-management-system](https://github.com/fajarghifar/inventory-management-system) - ✍Building an Inventory Management System with Laravel 10. `sans licence` · PHP/Laravel · ★526 · 2026-09
 - [skr-shop/manuals](https://github.com/skr-shop/manuals) - Do design No code 💻📱🛒📚. `sans licence` · JavaScript/TypeScript · ★2.5k · 2025-12

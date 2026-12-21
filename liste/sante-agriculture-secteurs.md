@@ -1,6 +1,6 @@
 # Santé, agriculture & secteurs
 
-[← Retour au README](../README.md) · 110 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 114 projets, triés par qualité (licence, activité, popularité).
 
 ## Santé, agriculture, géo, énergie
 
@@ -42,6 +42,8 @@
 - [Fields2Cover/Fields2Cover](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.  A modular and extensible Coverage Path Planning library. `BSD-3-Clause` · C/C++ · ★940 · 2026-12
 - [microsoft/farmvibes-ai](https://github.com/microsoft/farmvibes-ai) - FarmVibes.AI: Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability. `MIT` · Python · ★917 · 2026-11
 - [ashish0kumar/stormy](https://github.com/ashish0kumar/stormy) - Neofetch-style weather cli. `MIT` · Go · ★744 · 2026-09
+- [cristipufu/strata-files](https://github.com/cristipufu/strata-files) - Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. `MIT` · Swift/iOS · ★707 · 2026-12
+- [Azure/azure-dev](https://github.com/Azure/azure-dev) - A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor. `MIT` · Go · ★581 · 2026-12
 - [geezacoleman/OpenWeedLocator](https://github.com/geezacoleman/OpenWeedLocator) - An open-source, low-cost, image-based weed detection device for in-crop and fallow scenarios. `MIT` · Python · ★513 · 2026-12
 - [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) - Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain… `MIT` · Shell · ★3.9k · 2026-06
 - [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core) - OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system (EMR). `MPL-2.0` · Java/Maven · ★2k · 2026-12
@@ -72,6 +74,7 @@
 - [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) - Fast-paced open-source top-down tactical shooter featuring moddable gameplay, dedicated servers, map editor, and competitive multiplayer. `AGPL-3.0` · C/C++ · ★1.7k · 2026-11
 - [CNCKitchen/ScanRuler](https://github.com/CNCKitchen/ScanRuler) - Check a 3D scan against what it should have been, entirely in your browser: fit spheres, cylinders and planes to the scan and measure between them, paint its… `AGPL-3.0` · JavaScript/TypeScript · ★1.3k · 2026-12
 - [OpenStrap/edge](https://github.com/OpenStrap/edge) - App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Exercise, Sleep, Recovery, Stra… `AGPL-3.0` · Dart/Flutter/Flutter · ★1k · 2026-12
+- [ekylibre/ekylibre](https://github.com/ekylibre/ekylibre) - Open source Farm management Information System (FMIS) -  Connecting farms to the world. `AGPL-3.0` · Ruby/Rails · ★500 · 2026-12
 - [lifedever/health-tick-release](https://github.com/lifedever/health-tick-release) - HealthTick - macOS Menu Bar Sedentary Reminder Tool. `GPL-3.0` · Swift/iOS · ★469 · 2026-09
 - [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) - Scalable, distributed multi-model database built in Rust that unifies document, graph, relational, time-series, and geospatial data with a built-in API and p… `BUSL-1.1` · Rust · ★33.4k · 2026-12
 - [agrinman/tunnelto](https://github.com/agrinman/tunnelto) - Expose your local web server to the internet with a public URL. `sans licence` · Rust · ★7.1k · 2026-11
@@ -105,6 +108,7 @@
 - [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) - A full featured Thermostat for Home Assistant: presets, window, motion, presence and overpowering management. `MIT` · Python · ★1.3k · 2026-12
 - [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer. `MPL-2.0` · C#/.NET · ★9.5k · 2026-11
 - [shmuelzon/home-assistant-floor-plan](https://github.com/shmuelzon/home-assistant-floor-plan) - Home Assistant Floor Plan Generator Plugin For Sweet Home 3D. `MIT` · Java · ★1.1k · 2026-10
+- [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) - Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and d… `MIT` · Python · ★788 · 2026-12
 - [PRBonn/rko_lio](https://github.com/PRBonn/rko_lio) - A Robust Approach for LiDAR-Inertial Odometry Without Sensor-Specific Modelling. `MIT` · C/C++ · ★705 · 2026-11
 - [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) - This aims to improve privacy and efficiency (energy, speed, memory) by removing unnecessary and obscure system apps. `GPL-3.0` · Rust · ★10.5k · 2026-12
 - [domoticz/domoticz](https://github.com/domoticz/domoticz) - Free open source home automation system for Linux, Windows, Raspberry Pi. Supports Z-Wave, Zigbee, MQTT, and 150+ devices. `GPL-3.0` · C/C++ · ★3.8k · 2026-12
