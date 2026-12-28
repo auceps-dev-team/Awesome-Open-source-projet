@@ -1,6 +1,6 @@
 # Productivité & collaboration
 
-[← Retour au README](../README.md) · 256 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 257 projets, triés par qualité (licence, activité, popularité).
 
 ## Notes, docs, gestion de projet
 
@@ -9,6 +9,7 @@
 - [usememos/memos](https://github.com/usememos/memos) - Memos is a timeline for your notes, and it belongs to you. Write in Markdown, post in seconds, and choose who sees each memo: just you, the people you invite… `MIT` · JavaScript/TypeScript · ★64.9k · 2026-12
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git h… `MIT` · Go · ★59.5k · 2026-12
 - [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - Advanced, open-source todo list app with timeboxing, time tracking, and issue-tracker integrations for Jira, GitHub, GitLab, and more — no account required. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
+- [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. `Apache-2.0` · Rust · ★18.6k · 2026-12
 - [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your… `MIT` · JavaScript/TypeScript · ★17k · 2026-12
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo) - ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud. `MIT` · JavaScript/TypeScript · ★10k · 2026-12
 - [basecamp/fizzy](https://github.com/basecamp/fizzy) - Kanban as it should be. Not as it has been. `MIT` · Ruby/Rails · ★8.3k · 2026-12
@@ -110,7 +111,6 @@
 - [lay295/TwitchDownloader](https://github.com/lay295/TwitchDownloader) - Twitch VOD/Clip Downloader - Chat Download/Render/Replay. `MIT` · C#/.NET · ★4.2k · 2026-12
 - [nkanaev/yarr](https://github.com/nkanaev/yarr) - Yet another rss reader. `MIT` · Go · ★4.1k · 2026-12
 - [hyperion-project/hyperion.ng](https://github.com/hyperion-project/hyperion.ng) - The successor to Hyperion aka Hyperion Next Generation. `MIT` · C/C++ · ★4k · 2026-12
-- [remvze/moodist](https://github.com/remvze/moodist) - Ambient sounds for focus and calm. `MIT` · JavaScript/TypeScript/Astro · ★4k · 2026-09
 - [shaarli/Shaarli](https://github.com/shaarli/Shaarli) - Personal, minimalist, database-free bookmarking service you self-host to save and share the links you discover. `MIT` · PHP · ★3.9k · 2026-12
 - [reactjs/react-docgen](https://github.com/reactjs/react-docgen) - A CLI and library to extract information from React component files for documentation generation purposes. `MIT` · JavaScript/TypeScript · ★3.8k · 2026-12
 - [duongductrong/Snapzy](https://github.com/duongductrong/Snapzy) - An open-source native macOS screenshot and screen recording app. A CleanShot X alternative. `BSD-3-Clause` · Swift/iOS · ★3.7k · 2026-12
@@ -152,6 +152,7 @@
 - [pawelmalak/flame](https://github.com/pawelmalak/flame) - Flame is self-hosted startpage for your server. Easily manage your apps and bookmarks with built-in editors. `MIT` · JavaScript/TypeScript · ★6.7k · 2026-06
 - [berbyte/sinkzone](https://github.com/berbyte/sinkzone) - Block everything. Allow only what matters. A DNS tool for productivity, focus, and child safety. Allowlist-only internet for distraction-free work. `MIT` · Go · ★347 · 2026-12
 - [OmniRise/LinkBreeze](https://github.com/OmniRise/LinkBreeze) - Self-hosted Linktree alternative with unlimited links, multi-page support, privacy-first analytics, QR codes, and a full theme system — free, deployable with… `MIT` · JavaScript/TypeScript · ★279 · 2026-12
+- [remvze/moodist](https://github.com/remvze/moodist) - Ambient sounds for focus and calm. `MIT` · JavaScript/TypeScript/Astro · ★4k · 2026-09
 - [alexistb2904/DashHub](https://github.com/alexistb2904/DashHub) - Free, MIT-licensed control deck that turns an old Android phone, tablet, Nest Hub or any browser into a touch dashboard and remote for your PC. No account, r… `MIT` · Python · ★246 · 2026-12
 - [t4t5/rencal](https://github.com/t4t5/rencal) - A modern desktop calendar. Built for Omarchy. `MIT` · JavaScript/TypeScript · ★239 · 2026-12
 - [TurboDocx/html-to-docx](https://github.com/TurboDocx/html-to-docx) - HTML to DOCX converter. `MIT` · JavaScript/TypeScript · ★238 · 2026-11
@@ -190,7 +191,6 @@
 - [jarun/buku](https://github.com/jarun/buku) - Privacy-aware command-line bookmark manager with a portable, mergeable database, powerful search, and an optional local web UI. `GPL-3.0` · Python · ★7.3k · 2026-12
 - [mastodon/mastodon](https://github.com/mastodon/mastodon) - Mastodon is a decentralized social network made up of independently run servers. `AGPL-3.0` · Ruby/Rails · ★50.7k · 2026-12
 - [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) - Turn your spare Apple devices into second monitors for your Mac, free, open source, no subscription. `GPL-3.0` · Rust · ★6.7k · 2026-12
-- [OWASP/Top10](https://github.com/OWASP/Top10) - Official OWASP Top 10 Document Repository. `CC-BY-SA` · JavaScript/TypeScript · ★6.7k · 2026-09
 - [ejbills/DockDoor](https://github.com/ejbills/DockDoor) - Window peeking, alt-tab and other enhancements for macOS. `GPL-3.0` · Swift/iOS · ★6.7k · 2026-12
 - [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) - Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, an… `GPL-3.0` · Rust · ★6.6k · 2026-11
 - [1Remote/1Remote](https://github.com/1Remote/1Remote) - 1Remote is a modern personal remote session manager and launcher. It is a single place to manage all your remote sessions supporting number of different prot… `GPL-3.0` · C#/.NET · ★6.2k · 2026-12
@@ -228,6 +228,7 @@
 - [bramble-sh/bramble](https://github.com/bramble-sh/bramble) - Local-first password manager with direct device-to-device sync. `GPL-3.0` · JavaScript/TypeScript · ★721 · 2026-12
 - [nisrulz/app-privacy-policy-generator](https://github.com/nisrulz/app-privacy-policy-generator) - Generate a customized Privacy Policy and Terms of Use document for your mobile apps. `AGPL-3.0` · JavaScript/TypeScript · ★5k · 2026-11
 - [estebanarosemena/StellarHub](https://github.com/estebanarosemena/StellarHub) - StellarHub brings together the tools that are usually spread across half a dozen programs: a system monitor, a driver and app updater, an uninstaller that re… `GPL-3.0` · Python · ★571 · 2026-12
+- [OWASP/Top10](https://github.com/OWASP/Top10) - Official OWASP Top 10 Document Repository. `CC-BY-SA` · JavaScript/TypeScript · ★6.7k · 2026-09
 - [Timmoth/RackPeek](https://github.com/Timmoth/RackPeek) - CLI tool to discover, manage, and document your IT infrastructure and home lab. `AGPL-3.0` · C#/.NET · ★1.9k · 2026-10
 - [ridafkih/keeper.sh](https://github.com/ridafkih/keeper.sh) - Open-source calendar syncing tool. Pull events from Google, Outlook, iCloud, Fastmail, CalDAV, or iCal/ICS links and push them to one or many calendars so ti… `AGPL-3.0` · JavaScript/TypeScript · ★1.5k · 2026-12
 - [AutomaApp/automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks. `AGPL-3.0` · JavaScript/TypeScript · ★21.7k · 2026-03
@@ -254,8 +255,8 @@
 - [V4bel/dirtyfrag](https://github.com/V4bel/dirtyfrag) - This document describes the Dirty Frag vulnerability class, first discovered and reported by Hyunwoo Kim (@v4bel), which can obtain root privileges on major… `sans licence` · C/C++ · ★5.4k · 2026-05
 - [designsbymuzeer/Bye-Mac-App](https://github.com/designsbymuzeer/Bye-Mac-App) - Close your running apps easily. One click, and they're gone. Say Bye to the mess. `GPL-3.0` · Swift/iOS · ★94 · 2025-11
 - [KiwiCanopy/KiwiDesk](https://github.com/KiwiCanopy/KiwiDesk) - Tiling that feels like it shipped with macOS. Works out of the Box, settings menu, in-app updates, native Desktops kept intact, Lua underneath. Accessibility… `BUSL-1.1` · Swift/iOS · ★302 · 2026-12
-- [Brramble/Homie](https://github.com/Brramble/Homie) - The house homie. `sans licence` · JavaScript/TypeScript · ★176 · 2025-12
 - [SoulNaturalist/zero_password_manager](https://github.com/SoulNaturalist/zero_password_manager) - Self-hosted, zero-knowledge password manager with AES-256-GCM client-side encryption, mandatory TOTP 2FA, blind URL hashing, and a Flutter app across Android… `PolyForm` · Dart/Flutter/Flutter · ★174 · 2026-07
+- [Brramble/Homie](https://github.com/Brramble/Homie) - The house homie. `sans licence` · JavaScript/TypeScript · ★176 · 2025-12
 
 ## Maison, cuisine, courses
 

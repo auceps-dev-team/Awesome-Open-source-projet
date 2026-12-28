@@ -19,7 +19,6 @@
 - [apache/casbin](https://github.com/apache/casbin) - Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. `Apache-2.0` · Go · ★20.5k · 2026-11
 - [cure53/DOMPurify](https://github.com/cure53/DOMPurify) - DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configur… `Apache-2.0` · JavaScript/TypeScript · ★17.6k · 2026-12
 - [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) - The Zephyr Project is a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, an… `Apache-2.0` · C/C++ · ★17.3k · 2026-12
-- [ffuf/ffuf](https://github.com/ffuf/ffuf) - Ffuf: the fast Go web fuzzer bug bounty hunters keep in their toolbox. `MIT` · Go · ★17.2k · 2026-09
 - [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) - Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and… `MIT` · Go · ★15k · 2026-12
 - [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) - Small and highly portable detection tests based on MITRE's ATT&CK. `MIT` · C/C++ · ★13k · 2026-11
 - [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) - VeraCrypt is a widely trusted open-source encryption tool that allows users to encrypt files, folders, and entire disks using strong cryptographic algorithms… `Apache-2.0` · C/C++ · ★12.3k · 2026-11
@@ -61,6 +60,7 @@
 - [containers/bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and similar projects. `LGPL-2.1` · C/C++ · ★9.7k · 2026-11
 - [openbao/openbao](https://github.com/openbao/openbao) - OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys. `MPL-2.0` · Go · ★9.5k · 2026-12
 - [wasi-master/wmkeyboard](https://github.com/wasi-master/wmkeyboard) - A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem. `MIT` · Kotlin/Android/Gradle · ★1.2k · 2026-12
+- [ffuf/ffuf](https://github.com/ffuf/ffuf) - Ffuf: the fast Go web fuzzer bug bounty hunters keep in their toolbox. `MIT` · Go · ★17.2k · 2026-09
 - [DroneBridge/ESP32](https://github.com/DroneBridge/ESP32) - DroneBridge for ESP32. A secure & transparent telemetry link with support for WiFi and ESP-NOW. Supporting MAVLink, MSP, LTM or any other protocol. `Apache-2.0` · C/C++ · ★1.2k · 2026-12
 - [peazip/PeaZip](https://github.com/peazip/PeaZip) - PeaZip is an open-source file archiver that supports strong AES-256 encryption. It allows users to compress, encrypt, and securely manage archives with a gra… `LGPL-3.0` · Non précisé · ★8.2k · 2026-12
 - [TypeError/secure](https://github.com/TypeError/secure) - Modern Python library for HTTP security headers with safe defaults, configurable presets, and first-class ASGI/WSGI middleware (FastAPI, Django, Flask, Shiny… `MIT` · Python · ★1.1k · 2026-11

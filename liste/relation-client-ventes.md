@@ -1,6 +1,6 @@
 # Relation client & ventes
 
-[← Retour au README](../README.md) · 337 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 342 projets, triés par qualité (licence, activité, popularité).
 
 ## Messagerie (WhatsApp, SMS, e-mail)
 
@@ -27,6 +27,7 @@
 - [forwardemail/supertest](https://github.com/forwardemail/supertest) - 🕷 Super-agent driven library for testing node.js HTTP servers using a fluent API.   Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, an… `MIT` · JavaScript/TypeScript · ★14.4k · 2026-12
 - [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) - K-9 Mail is a long-standing open-source email client for Android focused on security, transparency, and user control. It supports IMAP and POP3 accounts, int… `Apache-2.0` · Kotlin/Android/Gradle · ★14.3k · 2026-12
 - [dreamhunter2333/cloudflare_temp_email](https://github.com/dreamhunter2333/cloudflare_temp_email) - CloudFlare free temp domain email 免费收发 临时域名邮箱 支持附件 IMAP SMTP TelegramBot. `MIT` · JavaScript/TypeScript · ★12.2k · 2026-12
+- [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) - Socket-based TS/JavaScript API for WhatsApp Web. `MIT` · JavaScript/TypeScript · ★12.1k · 2026-12
 - [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) - Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket.io, Phoenix.PubSub, SignalR. Set up o… `Apache-2.0` · Go · ★11.1k · 2026-12
 - [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) - Check if an email address exists without sending any email, written in Rust. Comes with a ⚙️ HTTP backend. `MIT` · Rust · ★10.6k · 2026-11
 - [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) - Evolution API is an open-source WhatsApp integration API. `Apache-2.0` · JavaScript/TypeScript · ★10.3k · 2026-12
@@ -37,6 +38,7 @@
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) - Notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows, between Android and Windows 10 (2004+) or 11. Free and… `CC-BY` · Rust · ★8.6k · 2026-12
 - [mumble-voip/mumble](https://github.com/mumble-voip/mumble) - Open-source, low-latency voice chat software with encrypted communication, built on Qt and Opus for gaming and general use. `BSD-3-Clause` · C/C++ · ★8.5k · 2026-12
 - [devlikeapro/waha](https://github.com/devlikeapro/waha) - WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available! `Apache-2.0` · JavaScript/TypeScript/NestJS · ★8k · 2026-12
+- [pimalaya/himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails. `Apache-2.0` · Rust · ★8k · 2026-12
 - [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa) - A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and… `Apache-2.0` · JavaScript/TypeScript · ★7.9k · 2026-11
 - [Mailu/Mailu](https://github.com/Mailu/Mailu) - Open-source, Docker-based mail server providing a full-featured, self-hosted email solution with IMAP, SMTP, webmail, and strong security features. `MIT` · Python · ★7.7k · 2026-12
 - [di-sukharev/opencommit](https://github.com/di-sukharev/opencommit) - Top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports… `MIT` · JavaScript/TypeScript · ★7.6k · 2026-12
@@ -208,6 +210,7 @@
 - [leaperone/MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) - A browser extension that helps users publish content to multiple social media platforms with one click. `Apache-2.0` · JavaScript/TypeScript · ★4k · 2026-10
 - [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 120 agent skills as one plugin, as portable skills on 70+ hosts, or as an 8-bot AI Staff on Grok Bot and Hermes Bot Mode. Skills and commands are plain Markd… `Apache-2.0` · Python · ★3.2k · 2026-12
 - [Nutlope/self.so](https://github.com/Nutlope/self.so) - LinkedIn - personal site generator. `MIT` · JavaScript/TypeScript/Next.js · ★3.1k · 2026-10
+- [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) - One SEO / GEO workbench Skill: seo-suite, instructions, reference notes and output templates. No model calls, no bundled provider, no API key, no runtime dep… `Apache-2.0` · Python · ★2.5k · 2026-12
 - [LeoYeAI/agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) - 🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, G… `MIT` · Python · ★2.2k · 2026-12
 - [supreme-gg-gg/instagram-cli](https://github.com/supreme-gg-gg/instagram-cli) - Instagram's CLI and TUI client -- The ultimate weapon against brainrot. `MIT` · JavaScript/TypeScript · ★2.2k · 2026-11
 - [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) - AI agent skills for image/video generation and complete visual brand systems via Higgsfield AI, including Marketing Studio and Virality Predictor video scori… `MIT` · Python · ★2.1k · 2026-11
@@ -258,6 +261,7 @@
 - [alexknowshtml/smaug](https://github.com/alexknowshtml/smaug) - Archive your Twitter/X bookmarks to markdown with AI-powered analysis. Supports Claude Code and OpenCode for multi-model flexibility. Like a dragon hoarding… `MIT` · JavaScript/TypeScript · ★956 · 2026-02
 - [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) - Android app that patches YouTube, YouTube Music, and Reddit at the bytecode level to strip ads and unlock extra features, entirely on-device with no root req… `GPL-3.0` · Kotlin/Android/Gradle · ★11.2k · 2026-12
 - [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) - Open-source, self-hosted DNS server that blocks ads and malware network-wide and supports encrypted DNS (DoT, DoH, DoQ) with DNSSEC and a web console. `GPL-3.0` · C#/.NET · ★10.5k · 2026-12
+- [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) - 众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。. `GPL-3.0` · Python · ★7.6k · 2026-12
 - [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) - SponsorBlock client for all YouTube for TV clients. `GPL-3.0` · Python · ★7.4k · 2026-11
 - [gokadzev/Musify](https://github.com/gokadzev/Musify) - Open-source Android music streaming app with online search, offline listening, custom playlists, built-in equalizer, SponsorBlock, lyrics, and no ads. `GPL-3.0` · Dart/Flutter/Flutter · ★4.5k · 2026-12
 - [ardia-browser/ardia](https://github.com/ardia-browser/ardia) - Arc’s sidebar and Dia’s polish on real Chromium. Free and open source. Ads and trackers stay out. `GPL-3.0` · Rust · ★3.7k · 2026-12
@@ -283,6 +287,7 @@
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬. `MIT` · Ruby/Rails · ★41k · 2026-12
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... `MIT` · Rust · ★33.9k · 2026-12
 - [krayin/laravel-crm](https://github.com/krayin/laravel-crm) - Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. `MIT` · PHP/Laravel · ★24.3k · 2026-12
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins. `MIT` · JavaScript/TypeScript · ★15k · 2026-12
 - [trycompai/crm](https://github.com/trycompai/crm) - Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. `MIT` · JavaScript/TypeScript · ★12.4k · 2026-11
 - [clearml/clearml](https://github.com/clearml/clearml) - ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLO… `Apache-2.0` · Python · ★7k · 2026-12
 - [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - Open-source self-hosted Wake-on-LAN web app with one-click device wake-up, cron automation, network scanning, and multi-user access control. `MIT` · Go · ★6.5k · 2026-11

@@ -1,6 +1,6 @@
 # Santé, agriculture & secteurs
 
-[← Retour au README](../README.md) · 114 projets, triés par qualité (licence, activité, popularité).
+[← Retour au README](../README.md) · 116 projets, triés par qualité (licence, activité, popularité).
 
 ## Santé, agriculture, géo, énergie
 
@@ -12,6 +12,7 @@
 - [simplifaisoul/osiris](https://github.com/simplifaisoul/osiris) - Real-time OSINT intelligence platform for monitoring flights, maritime activity, CCTV networks, earthquakes, conflicts, weather, cyber threats, and global news. `MIT` · JavaScript/TypeScript/Next.js · ★12.1k · 2026-12
 - [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) - One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up w… `MIT` · JavaScript/TypeScript · ★11.7k · 2026-12
 - [healthchecks/healthchecks](https://github.com/healthchecks/healthchecks) - Open-source cron job and background task monitoring service, written in Python & Django. `BSD-3-Clause` · Python/Django · ★10.6k · 2026-12
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. `MIT` · Python · ★10k · 2026-12
 - [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, an… `MIT` · JavaScript/TypeScript · ★9.2k · 2026-12
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples.… `MIT` · Python · ★9.1k · 2026-12
 - [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) - 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database. `MIT` · JavaScript/TypeScript/Next.js · ★8.7k · 2026-11
@@ -41,7 +42,6 @@
 - [bilde2910/Hauk](https://github.com/bilde2910/Hauk) - Open-source realtime location sharing. `Apache-2.0` · Java · ★954 · 2026-11
 - [Fields2Cover/Fields2Cover](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.  A modular and extensible Coverage Path Planning library. `BSD-3-Clause` · C/C++ · ★940 · 2026-12
 - [microsoft/farmvibes-ai](https://github.com/microsoft/farmvibes-ai) - FarmVibes.AI: Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability. `MIT` · Python · ★917 · 2026-11
-- [ashish0kumar/stormy](https://github.com/ashish0kumar/stormy) - Neofetch-style weather cli. `MIT` · Go · ★744 · 2026-09
 - [cristipufu/strata-files](https://github.com/cristipufu/strata-files) - Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. `MIT` · Swift/iOS · ★707 · 2026-12
 - [Azure/azure-dev](https://github.com/Azure/azure-dev) - A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor. `MIT` · Go · ★581 · 2026-12
 - [geezacoleman/OpenWeedLocator](https://github.com/geezacoleman/OpenWeedLocator) - An open-source, low-cost, image-based weed detection device for in-crop and fallow scenarios. `MIT` · Python · ★513 · 2026-12
@@ -53,10 +53,11 @@
 - [ItsRiprod/DeskThing](https://github.com/ItsRiprod/DeskThing) - Desk Thing: The Discord Thing, Trello Thing, The Weather Thing, The Macro Thing, Just not The Car Thing anymore. `MIT` · JavaScript/TypeScript · ★1.2k · 2026-08
 - [qgis/QGIS](https://github.com/qgis/QGIS) - QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS). `GPL-2.0` · C/C++ · ★14.9k · 2026-12
 - [usetania/tania-core](https://github.com/usetania/tania-core) - Tania is a farm management software for the hobbyist and smallholder farmer. `Apache-2.0` · Go · ★827 · 2026-03
+- [ashish0kumar/stormy](https://github.com/ashish0kumar/stormy) - Neofetch-style weather cli. `MIT` · Go · ★744 · 2026-09
 - [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) - An interactive historical atlas of China from the Warring States (403 BCE) to the present. `GPL-3.0` · JavaScript/TypeScript · ★10k · 2026-12
 - [timmbogner/Farm-Data-Relay-System](https://github.com/timmbogner/Farm-Data-Relay-System) - A system that uses ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi. `MIT` · C/C++ · ★634 · 2026-01
 - [mrgoonie/winshot](https://github.com/mrgoonie/winshot) - WinShot - A Windows screenshot tool with annotation, crop, and export features built with Wails (Go + React/TypeScript). `BSD-3-Clause` · JavaScript/TypeScript · ★592 · 2026-03
-- [openemr/openemr](https://github.com/openemr/openemr) - The most popular open source electronic health records and medical practice management solution. `GPL-3.0` · PHP · ★5.7k · 2026-12
+- [openemr/openemr](https://github.com/openemr/openemr) - Open-source electronic health records and medical practice management software for clinics and healthcare providers. `GPL-3.0` · PHP · ★5.7k · 2026-12
 - [freeplane/freeplane](https://github.com/freeplane/freeplane) - Free, open-source desktop mind-mapping and knowledge-management app for Windows, macOS and Linux, with maps stored in local files. `GPL-2.0` · Java/Gradle · ★4.6k · 2026-12
 - [seanmorley15/AdventureLog](https://github.com/seanmorley15/AdventureLog) - Open-source travel companion for tracking adventures, planning trips, mapping visited locations, and collaborating on itineraries with friends and family. `GPL-3.0` · Python · ★3.9k · 2026-12
 - [borgmatic-collective/borgmatic](https://github.com/borgmatic-collective/borgmatic) - Mirror of borgmatic: Simple, configuration-driven backup software for servers and workstations. `GPL-3.0` · Python · ★2.4k · 2026-12
@@ -87,6 +88,7 @@
 - [vanzan01/cursor-memory-bank](https://github.com/vanzan01/cursor-memory-bank) - A modular, documentation-driven framework using Cursor custom modes (VAN, PLAN, CREATIVE, IMPLEMENT) to provide persistent memory and guide AI through a stru… `sans licence` · Non précisé · ★3.1k · 2026-05
 - [home-assistant/core](https://github.com/home-assistant/core) - Open-source home automation platform that puts local control and privacy first, powered by a worldwide community of DIY enthusiasts. `Apache-2.0` · Python · ★92.7k · 2026-12
 - [exelban/stats](https://github.com/exelban/stats) - MacOS system monitor in your menu bar. `MIT` · Swift/iOS · ★43.8k · 2026-12
+- [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) - Cross-platform, customizable ML solutions for live and streaming media. `Apache-2.0` · C/C++ · ★38.4k · 2026-12
 - [saltstack/salt](https://github.com/saltstack/salt) - Software to automate the management and configuration of infrastructure and applications at scale. `Apache-2.0` · Python · ★15.8k · 2026-12
 - [esphome/esphome](https://github.com/esphome/esphome) - ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automati… `MIT` · C/C++ · ★12.2k · 2026-12
 - [WasmEdge/WasmEdge](https://github.com/WasmEdge/WasmEdge) - WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless… `Apache-2.0` · C/C++ · ★10.9k · 2026-12

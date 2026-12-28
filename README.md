@@ -1,8 +1,8 @@
 # Awesome Open Source Projet [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Ne jamais commencer un projet de zéro. 5375 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
+> Ne jamais commencer un projet de zéro. 5472 dépôts open source repérés par [opensourceprojects.dev](https://www.opensourceprojects.dev), [bestgithubrepositories.com](https://bestgithubrepositories.com) et [awesome-digital-escape-tools](https://github.com/abdomk1998/awesome-digital-escape-tools), complétés par des topics GitHub choisis besoin par besoin, classés par **besoin**, **technologie** et **licence**, avec un moteur de recherche en ligne de commande pour trouver la meilleure référence de départ.
 
-Catalogue mis à jour le 2026-12-21 · 5375 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 377/2 377 sur bestgithubrepositories.com et 3 318/3 318 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
+Catalogue mis à jour le 2026-12-28 · 5472 dépôts vérifiés (licence, dernier commit) · fiches des sitemaps lues : 2 444/2 444 sur bestgithubrepositories.com et 3 376/3 376 sur opensourceprojects.dev · tri par défaut : licence utilisable, activité, popularité.
 
 ## Trouver une référence en 10 secondes
 
@@ -33,16 +33,16 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 - [Par besoin](liste/par-besoin.md)
 - [Commerce & finance](#commerce--finance) (197)
-- [Relation client & ventes](#relation-client--ventes) (337)
-- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (114)
-- [Éducation & savoirs](#éducation--savoirs) (349)
-- [Contenu & médias](#contenu--médias) (679)
-- [Productivité & collaboration](#productivité--collaboration) (256)
-- [Données & infrastructure](#données--infrastructure) (632)
+- [Relation client & ventes](#relation-client--ventes) (342)
+- [Santé, agriculture & secteurs](#santé-agriculture--secteurs) (116)
+- [Éducation & savoirs](#éducation--savoirs) (353)
+- [Contenu & médias](#contenu--médias) (701)
+- [Productivité & collaboration](#productivité--collaboration) (257)
+- [Données & infrastructure](#données--infrastructure) (644)
 - [Sécurité](#sécurité) (124)
-- [IA & agents](#ia--agents) (1474)
-- [Développement logiciel](#développement-logiciel) (811)
-- [Divers & expérimental](#divers--expérimental) (294)
+- [IA & agents](#ia--agents) (1504)
+- [Développement logiciel](#développement-logiciel) (829)
+- [Divers & expérimental](#divers--expérimental) (297)
 - [Méthode et limites](docs/METHODE.md)
 - [Contribuer](CONTRIBUTING.md)
 
@@ -108,7 +108,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Relation client & ventes
 
-337 projets · [liste complète](liste/relation-client-ventes.md)
+342 projets · [liste complète](liste/relation-client-ventes.md)
 
 ### Messagerie (WhatsApp, SMS, e-mail)
 
@@ -138,14 +138,14 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬. `MIT` · Ruby/Rails · ★41k · 2026-12
 - [tokio-rs/tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ... `MIT` · Rust · ★33.9k · 2026-12
 - [krayin/laravel-crm](https://github.com/krayin/laravel-crm) - Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. `MIT` · PHP/Laravel · ★24.3k · 2026-12
+- [botpress/botpress](https://github.com/botpress/botpress) - Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins. `MIT` · JavaScript/TypeScript · ★15k · 2026-12
 - [trycompai/crm](https://github.com/trycompai/crm) - Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM. `MIT` · JavaScript/TypeScript · ★12.4k · 2026-11
 - [clearml/clearml](https://github.com/clearml/clearml) - ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLO… `Apache-2.0` · Python · ★7k · 2026-12
 - [seriousm4x/UpSnap](https://github.com/seriousm4x/UpSnap) - Open-source self-hosted Wake-on-LAN web app with one-click device wake-up, cron automation, network scanning, and multi-user access control. `MIT` · Go · ★6.5k · 2026-11
-- [pixlcore/xyops](https://github.com/pixlcore/xyops) - The next generation of Cronicle: open-source job scheduling, visual workflows, server monitoring, alerting, and incident response. `BSD-3-Clause` · JavaScript/TypeScript · ★6.4k · 2026-12
 
 ## Santé, agriculture & secteurs
 
-114 projets · [liste complète](liste/sante-agriculture-secteurs.md)
+116 projets · [liste complète](liste/sante-agriculture-secteurs.md)
 
 ### Santé, agriculture, géo, énergie
 
@@ -160,7 +160,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Éducation & savoirs
 
-349 projets · [liste complète](liste/education-savoirs.md)
+353 projets · [liste complète](liste/education-savoirs.md)
 
 ### Ressources, guides, listes
 
@@ -186,7 +186,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Contenu & médias
 
-679 projets · [liste complète](liste/contenu-medias.md)
+701 projets · [liste complète](liste/contenu-medias.md)
 
 ### Vidéo, audio, image
 
@@ -194,10 +194,10 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - MoneyPrinterTurbo generates HD short videos from a keyword using AI. `MIT` · Python · ★147.6k · 2026-12
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, a… `Apache-2.0` · JavaScript/TypeScript · ★111.1k · 2026-12
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader. `Unlicense` · Python · ★213k · 2026-12
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) - Free and open-source privacy-focused video editor for web, desktop, and mobile platforms. `MIT` · JavaScript/TypeScript · ★99.9k · 2026-09
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. `MIT` · JavaScript/TypeScript/Gradle · ★98.1k · 2026-12
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - HyperFrames: write HTML, render video, no React needed. `Apache-2.0` · JavaScript/TypeScript · ★95.9k · 2026-12
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Suppo… `Apache-2.0` · Python · ★93.8k · 2026-12
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) - AI turns documents or topics into real, native PowerPoint decks,with native shapes, transitions and animations, data-backed charts and tables on demand, audi… `MIT` · Python · ★82.4k · 2026-12
 
 ### Sites, CMS, no-code
 
@@ -212,7 +212,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Productivité & collaboration
 
-256 projets · [liste complète](liste/productivite-collaboration.md)
+257 projets · [liste complète](liste/productivite-collaboration.md)
 
 ### Notes, docs, gestion de projet
 
@@ -221,9 +221,9 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 - [usememos/memos](https://github.com/usememos/memos) - Memos is a timeline for your notes, and it belongs to you. Write in Markdown, post in seconds, and choose who sees each memo: just you, the people you invite… `MIT` · JavaScript/TypeScript · ★64.9k · 2026-12
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - The goal of Gitea is to make the easiest, fastest, and most painless way of setting up a self-hosted all-in-one software development service, including Git h… `MIT` · Go · ★59.5k · 2026-12
 - [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) - Advanced, open-source todo list app with timeboxing, time tracking, and issue-tracker integrations for Jira, GitHub, GitLab, and more — no account required. `MIT` · JavaScript/TypeScript · ★24.4k · 2026-12
+- [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. `Apache-2.0` · Rust · ★18.6k · 2026-12
 - [suitenumerique/docs](https://github.com/suitenumerique/docs) - Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full ownership of your… `MIT` · JavaScript/TypeScript · ★17k · 2026-12
 - [usekaneo/kaneo](https://github.com/usekaneo/kaneo) - ⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud. `MIT` · JavaScript/TypeScript · ★10k · 2026-12
-- [basecamp/fizzy](https://github.com/basecamp/fizzy) - Kanban as it should be. Not as it has been. `MIT` · Ruby/Rails · ★8.3k · 2026-12
 
 ### Maison, cuisine, courses
 
@@ -234,7 +234,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Données & infrastructure
 
-632 projets · [liste complète](liste/donnees-infrastructure.md)
+644 projets · [liste complète](liste/donnees-infrastructure.md)
 
 ### Auto-hébergement, DevOps, réseau
 
@@ -275,7 +275,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## IA & agents
 
-1474 projets · [liste complète](liste/ia-agents.md)
+1504 projets · [liste complète](liste/ia-agents.md)
 
 ### Agents, assistants, LLM
 
@@ -290,7 +290,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Développement logiciel
 
-811 projets · [liste complète](liste/developpement-logiciel.md)
+829 projets · [liste complète](liste/developpement-logiciel.md)
 
 ### Outils dev, CLI, frameworks
 
@@ -305,7 +305,7 @@ Ce dépôt contient un [CLAUDE.md](CLAUDE.md), un skill [`find-reference`](.clau
 
 ## Divers & expérimental
 
-294 projets · [liste complète](liste/divers-experimental.md)
+297 projets · [liste complète](liste/divers-experimental.md)
 
 ### Divers
 

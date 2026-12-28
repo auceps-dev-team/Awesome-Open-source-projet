@@ -25,7 +25,6 @@
 - [al1abb/invoify](https://github.com/al1abb/invoify) - An invoice generator app built using Next.js, Typescript, and Shadcn. `MIT` · JavaScript/TypeScript/Next.js · ★6.4k · 2026-08
 - [horilla/horilla-hr](https://github.com/horilla/horilla-hr) - Horilla is a free and open source HR software. `LGPL-2.1` · JavaScript/TypeScript/Django · ★1.5k · 2026-12
 - [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP). `GPL-3.0` · Python · ★41.9k · 2026-12
-- [FJ-OMS/oms-erp](https://github.com/FJ-OMS/oms-erp) - 一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLE… `Apache-2.0` · Java · ★1.9k · 2025-12
 - [andrewdwallo/erpsaas](https://github.com/andrewdwallo/erpsaas) - A Laravel and Filament-powered accounting platform featuring full double-entry accrual accounting, delivering modern automation for professional financial ma… `MIT` · PHP/Laravel · ★1.5k · 2026-03
 - [frappe/hrms](https://github.com/frappe/hrms) - Open Source HR and Payroll Software. `GPL-3.0` · Python · ★9.2k · 2026-12
 - [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) - Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, account… `GPL-3.0` · PHP · ★7.9k · 2026-12
@@ -45,6 +44,7 @@
 - [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) - Double-entry accounting & ERP for the web. `GPL-2.0` · Non précisé · ★582 · 2026-12
 - [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital) - 💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave. `AGPL-3.0` · JavaScript/TypeScript · ★4.3k · 2026-12
 - [rotki/rotki](https://github.com/rotki/rotki) - A portfolio tracking, analytics, accounting and management application that protects your privacy. `AGPL-3.0` · Python · ★4.1k · 2026-12
+- [FJ-OMS/oms-erp](https://github.com/FJ-OMS/oms-erp) - 一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLE… `Apache-2.0` · Java · ★1.9k · 2025-12
 - [fjykTec/ModernWMS](https://github.com/fjykTec/ModernWMS) - The open source simple and complete warehouse management system is derived from our many years of experience in implementing erp projects. We stripped the or… `Apache-2.0` · JavaScript/TypeScript · ★1.8k · 2025-06
 - [crbnos/carbon](https://github.com/crbnos/carbon) - Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API… `AGPL-3.0` · JavaScript/TypeScript · ★2.9k · 2026-12
 - [InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) - Open Source Invoicing Solution for Individuals & Businesses. `AGPL-3.0` · PHP/Laravel · ★2.1k · 2026-12
@@ -89,12 +89,12 @@
 - [juspay/hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) - One library  Many payment processors  Scale to multiple processors with few lines of code. `Apache-2.0` · Rust · ★1.4k · 2026-12
 - [kdeldycke/awesome-billing](https://github.com/kdeldycke/awesome-billing) - 💰 Billing & Payments knowledge for cloud platforms. `CC0-1.0` · Python · ★1.4k · 2026-12
 - [bitcart/bitcart](https://github.com/bitcart/bitcart) - Bitcart is a free and open-source self-hosted payment processor for BTC, LTC, BCH, XMR, ETH, TRX, USDT and more. `MIT` · Python · ★1k · 2026-12
-- [shetabit/payment](https://github.com/shetabit/payment) - Simple laravel payment package , supports multiple drivers. `MIT` · PHP · ★961 · 2026-09
 - [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) - 个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay. `CC-BY` · Non précisé · ★830 · 2026-12
 - [RushB-fr/freekiosk](https://github.com/RushB-fr/freekiosk) - FreeKiosk - Open-Source Android Kiosk Mode & Tablet Lockdown App for Digital Signage, Dashboards, POS & Single-Purpose Devices. Free Alternative to Fully Kio… `MIT` · JavaScript/TypeScript · ★786 · 2026-12
 - [silverstripe/silverstripe-framework](https://github.com/silverstripe/silverstripe-framework) - Silverstripe Framework, the MVC framework that powers Silverstripe CMS. `BSD-3-Clause` · PHP · ★728 · 2026-12
 - [ethers-io/ethers.js](https://github.com/ethers-io/ethers.js) - Complete Ethereum library and wallet implementation in JavaScript. `MIT` · JavaScript/TypeScript · ★8.7k · 2026-06
 - [coinbase/x402](https://github.com/coinbase/x402) - A payments protocol for the internet. Built on HTTP. `Apache-2.0` · JavaScript/TypeScript · ★188 · 2026-12
+- [shetabit/payment](https://github.com/shetabit/payment) - Simple laravel payment package , supports multiple drivers. `MIT` · PHP · ★961 · 2026-09
 - [billabear/billabear](https://github.com/billabear/billabear) - Subscription Management and Billing System. `Apache-2.0` · PHP · ★761 · 2026-09
 - [ali-zahedi/az-iranian-bank-gateways](https://github.com/ali-zahedi/az-iranian-bank-gateways) - درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با استفاده از پایتون. `MIT` · Python · ★620 · 2026-02
 - [Blair2004/NexoPOS](https://github.com/Blair2004/NexoPOS) - Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support. `GPL-3.0` · PHP/Laravel · ★1.3k · 2026-12
@@ -111,8 +111,8 @@
 - [LFDT-web3j/web3j](https://github.com/LFDT-web3j/web3j) - Lightweight Java and Android library for integration with Ethereum clients. `Apache-2.0` · Java/Gradle · ★5.4k · 2026-12
 - [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) - Nimbus: an Ethereum Execution Client for Resource-Restricted Devices. `Apache-2.0` · Swift/iOS · ★637 · 2026-12
 - [erigontech/erigon](https://github.com/erigontech/erigon) - Ethereum implementation on the efficiency frontier. `LGPL-3.0` · Go · ★3.6k · 2026-12
-- [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) - Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, u… `MIT` · Rust · ★5.2k · 2025-12
 - [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. `AGPL-3.0` · Go · ★13.4k · 2026-11
+- [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) - Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, u… `MIT` · Rust · ★5.2k · 2025-12
 - [ethereum/pm](https://github.com/ethereum/pm) - Project Management: Meeting notes and agenda items. `NOASSERTION` · Python · ★1.9k · 2026-12
 - [slowmist/Blockchain-dark-forest-selfguard-handbook](https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook) - Blockchain dark forest selfguard handbook. Master these, master the security of your cryptocurrency. `sans licence` · Non précisé · ★6.9k · 2025-10
 
